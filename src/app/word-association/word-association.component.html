@@ -17,7 +17,6 @@
         class="search-input"
         [(ngModel)]="searchPair"
         (input)="onSearch()"
-        (keydown.enter)="focusCustomInput()"
         placeholder="e.g. LK or ZQ"
         maxlength="2"
         autocomplete="off"
@@ -29,20 +28,20 @@
     </div>
 
     <div *ngIf="!searchError && !activePair && (!searchPair || searchPair.length !== 2)" class="search-hint">
-      Type a letter pair above (e.g. <code>LK</code> or <code>ZQ</code>) or pick a letter below to view & edit words
+      Type a letter pair above (e.g. <code>LK</code> or <code>ZQ</code>) or pick a letter below to view words & images
     </div>
 
-    <!-- Editor Panel -->
+    <!-- Pair Viewer Panel -->
     <div class="editor-panel" *ngIf="activePair">
       <div class="editor-header">
         <div class="pair-nav">
           <button class="nav-btn prev" (click)="prevPair()" title="Previous Pair (Left Arrow)">◀ Prev</button>
-          <h2>Editing Pair: <span class="highlight">{{ activePair }}</span>
+          <h2>Pair: <span class="highlight">{{ activePair }}</span>
             <span class="pair-counter" *ngIf="getPairIndexInfo().current">({{ getPairIndexInfo().current }} / {{ getPairIndexInfo().total }})</span>
           </h2>
           <button class="nav-btn next" (click)="nextPair()" title="Next Pair (Right Arrow)">Next ▶</button>
         </div>
-        <button class="close-btn" (click)="closeEditor()" title="Close editor">✖</button>
+        <button class="close-btn" (click)="closeEditor()" title="Close viewer">✖</button>
       </div>
 
       <div class="editor-body">
@@ -51,14 +50,13 @@
           <div class="priority-info">
             <div class="priority-label">Priority Word to Imagine:</div>
             <div class="priority-value-row">
-              <span class="priority-value" [class.fallback-word]="!dictionary.hasCustomWord(activePair) && !dictionary.hasDefaultWord(activePair)">
+              <span class="priority-value" [class.fallback-word]="!dictionary.hasDefaultWord(activePair)">
                 {{ dictionary.getWord(activePair) }}
               </span>
             </div>
             <div class="priority-source">
-              <span *ngIf="dictionary.hasCustomWord(activePair)" class="badge custom-badge">✓ Custom Word Active</span>
-              <span *ngIf="!dictionary.hasCustomWord(activePair) && dictionary.hasDefaultWord(activePair)" class="badge excel-badge">🖼️ Roman Room Word</span>
-              <span *ngIf="!dictionary.hasCustomWord(activePair) && !dictionary.hasDefaultWord(activePair)" class="badge fallback-badge">🔤 Pair Fallback (No Word)</span>
+              <span *ngIf="dictionary.hasDefaultWord(activePair)" class="badge excel-badge">🖼️ Roman Room Word</span>
+              <span *ngIf="!dictionary.hasDefaultWord(activePair)" class="badge fallback-badge">🔤 Pair Fallback (No Word)</span>
               <span class="nav-hint">Tip: Use ◀ / ▶ arrow keys or buttons to review pairs</span>
             </div>
           </div>
@@ -76,30 +74,6 @@
                 <span class="placeholder-text">No image yet</span>
               </div>
             </div>
-            <div class="image-actions">
-              <input #imageUploadInput type="file" accept="image/*" hidden (change)="onImageFileSelected($event)" />
-              <button type="button" class="img-action-btn" (click)="imageUploadInput.click()">
-                {{ getPairImageUrl(activePair) ? 'Change Image' : 'Upload Image' }}
-              </button>
-              <button
-                type="button"
-                class="img-action-btn reset"
-                *ngIf="pairImage.hasCustomImage(activePair)"
-                (click)="resetCustomImage()">
-                Reset
-              </button>
-            </div>
-            <div class="image-error" *ngIf="imageUploadError">{{ imageUploadError }}</div>
-          </div>
-        </div>
-
-        <!-- Custom Input Section -->
-        <div class="custom-section">
-          <label>Or Type Your Own Custom Word</label>
-          <div class="input-group">
-            <input type="text" [(ngModel)]="customInput" placeholder="Enter custom word..." (keyup.enter)="saveCustomWord()">
-            <button class="save-btn" (click)="saveCustomWord()">Save</button>
-            <button class="clear-btn" (click)="clearCustomWord()" *ngIf="dictionary.hasCustomWord(activePair)" title="Reset to default">Reset to Default</button>
           </div>
         </div>
       </div>
@@ -125,8 +99,7 @@
         <div class="pair-card"
              *ngFor="let second of getValidSecondLetters(selectedLetter)"
              [class.active-card]="activePair === selectedLetter + second"
-             [class.has-custom]="dictionary.hasCustomWord(selectedLetter + second)"
-             [class.is-fallback]="!dictionary.hasCustomWord(selectedLetter + second) && !dictionary.hasDefaultWord(selectedLetter + second)"
+             [class.is-fallback]="!dictionary.hasDefaultWord(selectedLetter + second)"
              (click)="selectPair(selectedLetter + second, true)">
           <div class="pair-letters">{{ selectedLetter }}{{ second }}</div>
           <div class="pair-word">{{ dictionary.getWord(selectedLetter + second) }}</div>

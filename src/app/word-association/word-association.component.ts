@@ -17,9 +17,7 @@ export class WordAssociationComponent implements OnInit {
   activePair: string | null = null;
   searchPair: string = '';
   searchError: string = '';
-  customInput: string = '';
   failedImages = new Set<string>();
-  imageUploadError: string = '';
 
   constructor(
     public dictionary: DictionaryService,
@@ -131,15 +129,6 @@ export class WordAssociationComponent implements OnInit {
     this.saveState();
   }
 
-  focusCustomInput() {
-    if (this.activePair) {
-      setTimeout(() => {
-        const input = document.querySelector('.custom-section input') as HTMLInputElement;
-        if (input) input.focus();
-      }, 50);
-    }
-  }
-
   selectLetter(letter: string) {
     if (this.selectedLetter === letter && !this.activePair) {
       this.selectedLetter = null;
@@ -158,9 +147,7 @@ export class WordAssociationComponent implements OnInit {
     this.activePair = pair;
     this.searchPair = pair;
     this.selectedLetter = pair[0];
-    this.customInput = this.dictionary.getCustomWord(pair);
     this.searchError = '';
-    this.imageUploadError = '';
     this.saveState();
     if (shouldScroll) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -171,21 +158,7 @@ export class WordAssociationComponent implements OnInit {
     this.activePair = null;
     this.searchPair = '';
     this.searchError = '';
-    this.imageUploadError = '';
     this.saveState();
-  }
-
-  saveCustomWord() {
-    if (this.activePair) {
-      this.dictionary.setCustomWord(this.activePair, this.customInput);
-    }
-  }
-
-  clearCustomWord() {
-    if (this.activePair) {
-      this.dictionary.setCustomWord(this.activePair, '');
-      this.customInput = '';
-    }
   }
 
   getPairImageUrl(pair: string): string | null {
@@ -195,28 +168,5 @@ export class WordAssociationComponent implements OnInit {
 
   onImageError(pair: string) {
     this.failedImages.add(pair);
-  }
-
-  async onImageFileSelected(event: Event) {
-    const input = event.target as HTMLInputElement;
-    const file = input.files?.[0];
-    if (!file || !this.activePair) return;
-
-    this.imageUploadError = '';
-    try {
-      this.failedImages.delete(this.activePair);
-      await this.pairImage.saveCustomImage(this.activePair, file);
-    } catch {
-      this.imageUploadError = 'Could not load that image file.';
-    } finally {
-      input.value = '';
-    }
-  }
-
-  async resetCustomImage() {
-    if (!this.activePair) return;
-    this.failedImages.delete(this.activePair);
-    this.imageUploadError = '';
-    await this.pairImage.removeCustomImage(this.activePair);
   }
 }

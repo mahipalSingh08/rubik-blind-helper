@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Subscription } from 'rxjs';
-import { MemoService } from '../memo-generator/memo.service';
+import { MemoService } from '../shared/memo.service';
 import { DictionaryService } from '../shared/dictionary.service';
 import { CommutatorService } from '../shared/commutator.service';
 import { CubeEngine } from '../shared/cube-engine';

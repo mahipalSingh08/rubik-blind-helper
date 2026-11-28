@@ -22,11 +22,17 @@ describe('WordAssociationComponent', () => {
     expect(component.getAllValidPairs().length).toBe(650);
   });
 
-  it('should return Excel word for LK and pair fallback for ZQ', () => {
+  it('should return curated words and pair fallback for ZQ', () => {
     expect(component.dictionary.getWord('LK')).toBe('Loki');
+    expect(component.dictionary.getWord('QA')).toBe('Qatil');
     expect(component.dictionary.hasDefaultWord('LK')).toBeTrue();
     expect(component.dictionary.getWord('ZQ')).toBe('ZQ');
     expect(component.dictionary.hasDefaultWord('ZQ')).toBeFalse();
+  });
+
+  it('should resolve pair image URLs from manifest', () => {
+    expect(component.getPairImageUrl('QA')).toBe('pair-images/QA.webp');
+    expect(component.getPairImageUrl('ZQ')).toBeNull();
   });
 
   it('should allow searching ZQ and reject same-letter pair ZZ', () => {
@@ -39,15 +45,5 @@ describe('WordAssociationComponent', () => {
     component.onSearch();
     expect(component.activePair).toBeNull();
     expect(component.searchError).toContain('ZZ');
-  });
-
-  it('should save and reset custom words', () => {
-    component.selectPair('ZQ');
-    component.customInput = 'Zebra Queen';
-    component.saveCustomWord();
-    expect(component.dictionary.getWord('ZQ')).toBe('Zebra Queen');
-
-    component.clearCustomWord();
-    expect(component.dictionary.getWord('ZQ')).toBe('ZQ');
   });
 });
