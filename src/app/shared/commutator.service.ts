@@ -1,6 +1,10 @@
 import { Injectable } from '@angular/core';
 import { DEFAULT_EDGES, DEFAULT_CORNERS, DEFAULT_SPECIAL, AlgDef } from './default-algs';
 import { DEFAULT_5STYLE_EDGES, DEFAULT_5STYLE_CORNERS, FiveStyleAlgDef } from './default5-algo';
+import { migrateTargetKeyXtoC } from './letter-scheme';
+
+const COMMUTATOR_SCHEME_VERSION_KEY = 'bld-commutator-scheme-version';
+const CURRENT_SCHEME_VERSION = 'custom-y-v1';
 
 export interface BaseAlg {
   id: string;
@@ -34,17 +38,20 @@ export class CommutatorService {
     this.fiveStyleEdges = { ...DEFAULT_5STYLE_EDGES };
     this.fiveStyleCorners = { ...DEFAULT_5STYLE_CORNERS };
 
+    const needsMigration = localStorage.getItem(COMMUTATOR_SCHEME_VERSION_KEY) !== CURRENT_SCHEME_VERSION;
+
     // Override with any user-saved ones
     const edges = localStorage.getItem('edgeCommutators');
     if (edges) {
       try { 
         const parsed = JSON.parse(edges); 
         for (const key of Object.keys(parsed)) {
+          const targetKey = needsMigration ? migrateTargetKeyXtoC(key) : key;
           const val = parsed[key];
           if (typeof val === 'string') {
-            this.edgeCommutators[key] = { short: val, long: '' };
+            this.edgeCommutators[targetKey] = { short: val, long: '' };
           } else {
-            this.edgeCommutators[key] = val;
+            this.edgeCommutators[targetKey] = val;
           }
         }
       } catch (e) {}
@@ -55,14 +62,22 @@ export class CommutatorService {
       try { 
         const parsed = JSON.parse(corners); 
         for (const key of Object.keys(parsed)) {
+          const targetKey = needsMigration ? migrateTargetKeyXtoC(key) : key;
           const val = parsed[key];
           if (typeof val === 'string') {
-            this.cornerCommutators[key] = { short: val, long: '' };
+            this.cornerCommutators[targetKey] = { short: val, long: '' };
           } else {
-            this.cornerCommutators[key] = val;
+            this.cornerCommutators[targetKey] = val;
           }
         }
       } catch (e) {}
+    }
+
+    if (needsMigration) {
+      localStorage.setItem(COMMUTATOR_SCHEME_VERSION_KEY, CURRENT_SCHEME_VERSION);
+      if (edges || corners) {
+        this.saveData();
+      }
     }
 
     const specials = localStorage.getItem('specialCommutators');

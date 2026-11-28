@@ -4,6 +4,12 @@ import { FormsModule } from '@angular/forms';
 import { MemoService } from '../shared/memo.service';
 import { CubeEngine } from '../shared/cube-engine';
 import { BldTracer } from '../shared/bld-tracer';
+import {
+  DEFAULT_CORNER_BUFFER,
+  DEFAULT_EDGE_BUFFER,
+  STICKER_COLOR_MAP,
+  getLetterIndex
+} from '../shared/letter-scheme';
 
 export interface MultiBlindCube {
   id: number;
@@ -32,14 +38,7 @@ export class MultiBlindComponent implements OnInit, OnDestroy {
   private copyTimeout: any = null;
   private copyCubeTimeouts: Map<number, any> = new Map();
 
-  private colorMap: Record<string, string> = {
-    A: '#ffffff', B: '#ffffff', C: '#ffffff', D: '#ffffff', // U (White)
-    E: '#ff9800', F: '#ff9800', G: '#ff9800', H: '#ff9800', // L (Orange)
-    I: '#4caf50', J: '#4caf50', K: '#4caf50', L: '#4caf50', // F (Green)
-    M: '#f44336', N: '#f44336', O: '#f44336', P: '#f44336', // R (Red)
-    Q: '#2196f3', R: '#2196f3', S: '#2196f3', T: '#2196f3', // B (Blue)
-    U: '#ffeb3b', V: '#ffeb3b', W: '#ffeb3b', X: '#ffeb3b', // D (Yellow)
-  };
+  private colorMap = STICKER_COLOR_MAP;
 
   constructor(public memoService: MemoService) {}
 
@@ -105,8 +104,8 @@ export class MultiBlindComponent implements OnInit, OnDestroy {
     this.onCubeCountChange();
     const count = this.cubeCount;
     const tracer = new BldTracer();
-    const edgeBuffer = (this.memoService.edgeBuffer || 'C').toUpperCase();
-    const cornerBuffer = (this.memoService.cornerBuffer || 'C').toUpperCase();
+    const edgeBuffer = (this.memoService.edgeBuffer || DEFAULT_EDGE_BUFFER).toUpperCase();
+    const cornerBuffer = (this.memoService.cornerBuffer || DEFAULT_CORNER_BUFFER).toUpperCase();
 
     const newCubes: MultiBlindCube[] = [];
 
@@ -190,7 +189,7 @@ export class MultiBlindComponent implements OnInit, OnDestroy {
   }
 
   private l(letter: string): number {
-    return letter.charCodeAt(0) - 65;
+    return getLetterIndex(letter);
   }
 
   private getColor(engine: CubeEngine, type: 'edge' | 'corner', pos: string): string {
@@ -203,7 +202,7 @@ export class MultiBlindComponent implements OnInit, OnDestroy {
       U: [
         this.getColor(engine, 'corner', 'A'), this.getColor(engine, 'edge', 'A'), this.getColor(engine, 'corner', 'B'),
         this.getColor(engine, 'edge', 'D'),   '#ffffff',                          this.getColor(engine, 'edge', 'B'),
-        this.getColor(engine, 'corner', 'D'), this.getColor(engine, 'edge', 'C'), this.getColor(engine, 'corner', 'C')
+        this.getColor(engine, 'corner', 'D'), this.getColor(engine, 'edge', 'Y'), this.getColor(engine, 'corner', 'Y')
       ],
       L: [
         this.getColor(engine, 'corner', 'E'), this.getColor(engine, 'edge', 'E'), this.getColor(engine, 'corner', 'F'),
@@ -227,8 +226,8 @@ export class MultiBlindComponent implements OnInit, OnDestroy {
       ],
       D: [
         this.getColor(engine, 'corner', 'U'), this.getColor(engine, 'edge', 'U'), this.getColor(engine, 'corner', 'V'),
-        this.getColor(engine, 'edge', 'X'),   '#ffeb3b',                          this.getColor(engine, 'edge', 'V'),
-        this.getColor(engine, 'corner', 'X'), this.getColor(engine, 'edge', 'W'), this.getColor(engine, 'corner', 'W')
+        this.getColor(engine, 'edge', 'C'),   '#ffeb3b',                          this.getColor(engine, 'edge', 'V'),
+        this.getColor(engine, 'corner', 'C'), this.getColor(engine, 'edge', 'W'), this.getColor(engine, 'corner', 'W')
       ]
     };
   }

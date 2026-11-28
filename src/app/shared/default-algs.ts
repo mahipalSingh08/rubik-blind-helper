@@ -86,7 +86,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M, U2]",
     "long": "M U2 M' U2"
   },
-  "AX": {
+  "AC": {
     "short": "[D : [U2, M']]",
     "long": "D U2 M' U2 M D'"
   },
@@ -166,7 +166,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[D' R2 D, M2]",
     "long": "D' R2 D M2 D' R2 D M2"
   },
-  "BX": {
+  "BC": {
     "short": "[l2 U : [M, U2]]",
     "long": "l2 U M U2 M' U l2"
   },
@@ -246,7 +246,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[D L2 D', M2]",
     "long": "D L2 D' M2 D L2 D' M2"
   },
-  "DX": {
+  "DC": {
     "short": "[L2, D' M2 D]",
     "long": "L2 D' M2 D L2 D' M2 D"
   },
@@ -326,7 +326,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M2, F' L F]",
     "long": "M2 F' L F M2 F' L' F"
   },
-  "EX": {
+  "EC": {
     "short": "[L F' L', S]",
     "long": "L F' L' S L F L' S'"
   },
@@ -406,7 +406,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M2, L F' L' F]",
     "long": "M2 L F' L' F M2 F' L F L'"
   },
-  "FX": {
+  "FC": {
     "short": "[D':[M2,D F D']]",
     "long": "D' M2 D F D' M2 D F'"
   },
@@ -566,7 +566,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "D2:[F' E F,F2]",
     "long": "D2 F' E F2 E' F' D2"
   },
-  "HX": {
+  "HC": {
     "short": "[u L' : [E, L2]]",
     "long": "u L' E L2 E' L' u'"
   },
@@ -646,7 +646,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M2,U' R U]",
     "long": "M2 U' R U M2 U' R' U"
   },
-  "JX": {
+  "JC": {
     "short": "R':[D M D',D2]",
     "long": "R' D M D2 M' D R"
   },
@@ -726,7 +726,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[D : [R F R', S']]",
     "long": "D R F R' S' R F' R' S D'"
   },
-  "KX": {
+  "KC": {
     "short": "[U L2 U',M']",
     "long": "U L2 U' M' U L2 U' M"
   },
@@ -806,7 +806,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M2, U L' U']",
     "long": "M2 U L' U' M2 U L U'"
   },
-  "LX": {
+  "LC": {
     "short": "[D' : [M2, U L' U']]",
     "long": "D' M2 U L' U' M2 U L U' D"
   },
@@ -886,7 +886,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M2,F R' F']",
     "long": "M2 F R' F' M2 F R F'"
   },
-  "MX": {
+  "MC": {
     "short": "[R' : [F, R' S' R]]",
     "long": "R' F R' S' R F' R' S R2"
   },
@@ -966,7 +966,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M : [U R' U', M2]]",
     "long": "M U R' U' M2 U R U' M"
   },
-  "NX": {
+  "NC": {
     "short": "[u L : [E', L2]]",
     "long": "u L E' L2 E L u'"
   },
@@ -1046,7 +1046,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M2, F R F']",
     "long": "M2 F R F' M2 F R' F'"
   },
-  "OX": {
+  "OC": {
     "short": "[S, U L2 U']",
     "long": "S U L2 U' S' U L2 U'"
   },
@@ -1126,7 +1126,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[d2 : [F' E F, F2]]",
     "long": "d2 F' E F2 E' F' d2"
   },
-  "PX": {
+  "PC": {
     "short": "[F, R' S' R]",
     "long": "F R' S' R F' R' S R"
   },
@@ -1206,7 +1206,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[D' : [U' R2 U, M]]",
     "long": "D' U' R2 U M U' R2 U M' D"
   },
-  "QX": {
+  "QC": {
     "short": "[U L2 U', M]",
     "long": "U L2 U' M U L2 U' M'"
   },
@@ -1286,7 +1286,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[D L' D', M2]",
     "long": "D L' D' M2 D L D' M2"
   },
-  "RX": {
+  "RC": {
     "short": "[D' : [D L' D', M2]]",
     "long": "L' D' M2 D L D' M2 D"
   },
@@ -1367,7 +1367,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[D' R' F : [R2, E]]",
     "long": "D' R' F R2 E R2 E' F' R D"
   },
-  "SX": {
+  "SC": {
     "short": "[B2 : [M', B L B']]",
     "long": "B2 M' B L B' M B L' B"
   },
@@ -1447,7 +1447,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M2, U' R' U]",
     "long": "M2 U' R' U M2 U' R U"
   },
-  "TX": {
+  "TC": {
     "short": "[R : [D M D', D2]]",
     "long": "R D M D2 M' D R'"
   },
@@ -1527,7 +1527,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "u2 M' u2 M'",
     "long": "u2 M' u2 M'"
   },
-  "UX": {
+  "UC": {
     "short": "[M' U2 M, D]",
     "long": "M' U2 M D M' U2 M D'"
   },
@@ -1607,7 +1607,7 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[M2, U' R2 U]",
     "long": "M2 U' R2 U M2 U' R2 U"
   },
-  "VX": {
+  "VC": {
     "short": "[U' : [S', R2]]",
     "long": "U' S' R2 S R2 U"
   },
@@ -1687,87 +1687,87 @@ export const DEFAULT_EDGES: Record<string, AlgDef> = {
     "short": "[U' R2 U, M2]",
     "long": "U' R2 U M2 U' R2 U M2"
   },
-  "WX": {
+  "WC": {
     "short": "[U L2 U', M2]",
     "long": "U L2 U' M2 U L2 U' M2"
   },
-  "XA": {
+  "CA": {
     "short": "[D : [M', U2]]",
     "long": "D M' U2 M U2 D'"
   },
-  "XB": {
+  "CB": {
     "short": "[l2 U : [U2, M]]",
     "long": "l2 U' M U2 M' U' l2"
   },
-  "XD": {
+  "CD": {
     "short": "[D' M2 D, L2]",
     "long": "D' M2 D L2 D' M2 D L2"
   },
-  "XE": {
+  "CE": {
     "short": "[S, L F' L']",
     "long": "S L F' L' S' L F L'"
   },
-  "XF": {
+  "CF": {
     "short": "[D':[D F D',M2]]",
     "long": "F D' M2 D F' D' M2 D"
   },
-  "XH": {
+  "CH": {
     "short": "[u L' : [L2, E]]",
     "long": "u L E L2 E' L u'"
   },
-  "XJ": {
+  "CJ": {
     "short": "R':[D2,D M D']",
     "long": "R' D' M D2 M' D' R"
   },
-  "XK": {
+  "CK": {
     "short": "[M',U L2 U']",
     "long": "M' U L2 U' M U L2 U'"
   },
-  "XL": {
+  "CL": {
     "short": "[D' : [U L' U', M2]]",
     "long": "D' U L' U' M2 U L U' M2 D"
   },
-  "XM": {
+  "CM": {
     "short": "[R' : [R' S' R, F]]",
     "long": "R2 S' R F R' S R F' R"
   },
-  "XN": {
+  "CN": {
     "short": "[u L : [L2, E']]",
     "long": "u L' E' L2 E L' u'"
   },
-  "XO": {
+  "CO": {
     "short": "[U L2 U', S]",
     "long": "U L2 U' S U L2 U' S'"
   },
-  "XP": {
+  "CP": {
     "short": "[R' S' R, F]",
     "long": "R' S' R F R' S R F'"
   },
-  "XQ": {
+  "CQ": {
     "short": "[M, U L2 U']",
     "long": "M U L2 U' M' U L2 U'"
   },
-  "XR": {
+  "CR": {
     "short": "[D' : [M2, D L' D']]",
     "long": "D' M2 D L' D' M2 D L"
   },
-  "XS": {
+  "CS": {
     "short": "[B2 : [B L B', M']]",
     "long": "B' L B' M' B L' B' M B2"
   },
-  "XT": {
+  "CT": {
     "short": "[R : [D2, D M D']]",
     "long": "R D' M D2 M' D' R'"
   },
-  "XU": {
+  "CU": {
     "short": "[D, M' U2 M]",
     "long": "D M' U2 M D' M' U2 M"
   },
-  "XV": {
+  "CV": {
     "short": "[U' : [R2, S']]",
     "long": "U' R2 S' R2 S U"
   },
-  "XW": {
+  "CW": {
     "short": "[M2, U L2 U']",
     "long": "M2 U L2 U' M2 U L2 U'"
   }
@@ -1842,7 +1842,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D' L2 D2 : [U L2 U', R2]]",
     "long": "D' L2 D2 U L2 U' R2 U L2 U' R2 D2 L2 D"
   },
-  "AX": {
+  "AC": {
     "short": "[D2 L2 D2 : [U L2 U', R2]]",
     "long": "D2 L2 D2 U L2 U' R2 U L2 U' R2 D2 L2 D2"
   },
@@ -1914,7 +1914,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D2 : [F2, R B R']]",
     "long": "D2 F2 R B R' F2 R B' R' D2"
   },
-  "BX": {
+  "BC": {
     "short": "[R' F' R, B2]",
     "long": "R' F' R B2 R' F R B2"
   },
@@ -1986,7 +1986,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D L2 D', R2]",
     "long": "D L2 D' R2 D L2 D' R2"
   },
-  "DX": {
+  "DC": {
     "short": "[F R F', L2]",
     "long": "F R F' L2 F R' F' L2"
   },
@@ -2058,7 +2058,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[R2, F' L F]",
     "long": "R2 F' L F R2 F' L' F"
   },
-  "EX": {
+  "EC": {
     "short": "[L F' L', B']",
     "long": "L F' L' B' L F L' B"
   },
@@ -2130,7 +2130,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[R2, U L U']",
     "long": "R2 U L U' R2 U L' U'"
   },
-  "FX": {
+  "FC": {
     "short": "[U' B2 U, F]",
     "long": "U' B2 U F U' B2 U F'"
   },
@@ -2202,7 +2202,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[B' L B, R2]",
     "long": "B' L B R2 B' L' B R2"
   },
-  "GX": {
+  "GC": {
     "short": "[B2: [B' D2 B, U']]",
     "long": "B D2 B U' B' D2 B U B2"
   },
@@ -2346,7 +2346,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D L2: [U', R' D2 R]]",
     "long": "D L2 U' R' D2 R U R' D2 R L2 D'"
   },
-  "IX": {
+  "IC": {
     "short": "[L2: [U', R' D2 R]]",
     "long": "L2 U' R' D2 R U R' D2 R L2"
   },
@@ -2418,7 +2418,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[u : [R', D L2 D']]",
     "long": "u R' D L2 D' R D L2 D' u'"
   },
-  "KX": {
+  "KC": {
     "short": "[U L2 U', R]",
     "long": "U L2 U' R U L2 U' R'"
   },
@@ -2490,7 +2490,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[R2, U L' U']",
     "long": "R2 U L' U' R2 U L U'"
   },
-  "LX": {
+  "LC": {
     "short": "[L, D' R2 D]",
     "long": "L D' R2 D L' D' R2 D"
   },
@@ -2562,7 +2562,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[F2 : [R' U' R, D2]]",
     "long": "F2 R' U' R D2 R' U R D2 F2"
   },
-  "NX": {
+  "NC": {
     "short": "[B : [U2, L' D L]]",
     "long": "B U2 L' D L U2 L' D' L B'"
   },
@@ -2634,7 +2634,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D2 B2 : [B' D2 B, U']]",
     "long": "D2 B D2 B U' B' D2 B U B2 D2"
   },
-  "OX": {
+  "OC": {
     "short": "[u : [D' R' D, L2]]",
     "long": "u D' R' D L2 D' R D L2 u'"
   },
@@ -2706,7 +2706,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[B2 : [U2, R' D' R]]",
     "long": "B2 U2 R' D' R U2 R' D R B2"
   },
-  "PX": {
+  "PC": {
     "short": "[R : [R D' R', U']]",
     "long": "R2 D' R' U' R D R' U R'"
   },
@@ -2778,7 +2778,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D : [U L2 U', R']]",
     "long": "D U L2 U' R' U L2 U' R D'"
   },
-  "QX": {
+  "QC": {
     "short": "[U L2 U', R']",
     "long": "U L2 U' R' U L2 U' R"
   },
@@ -2850,7 +2850,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D L' D', R2]",
     "long": "D L' D' R2 D L D' R2"
   },
-  "RX": {
+  "RC": {
     "short": "[B' R B, L]",
     "long": "B' R B L B' R' B L'"
   },
@@ -2994,7 +2994,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D : [D L D', R2]]",
     "long": "D2 L D' R2 D L' D' R2 D'"
   },
-  "TX": {
+  "TC": {
     "short": "[L2 : [L D2 L', U]]",
     "long": "L' D2 L' U L D2 L' U' L2"
   },
@@ -3066,7 +3066,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[R2, U' R2 D R2 U]",
     "long": "R2 U' R2 D R2 U R2 U' R2 D' R2 U"
   },
-  "UX": {
+  "UC": {
     "short": "[U' B2 U, F2]",
     "long": "U' B2 U F2 U' B2 U F2"
   },
@@ -3138,7 +3138,7 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D : [U L2 U', R2]]",
     "long": "D U L2 U' R2 U L2 U' R2 D'"
   },
-  "VX": {
+  "VC": {
     "short": "[D' : [R2, U' R2 D R2 U]]",
     "long": "D' R2 U' R2 D R2 U R2 U' R2 D' R2 U D"
   },
@@ -3210,79 +3210,79 @@ export const DEFAULT_CORNERS: Record<string, AlgDef> = {
     "short": "[D : [R2, U L2 U']]",
     "long": "D R2 U L2 U' R2 U L2 U' D'"
   },
-  "WX": {
+  "WC": {
     "short": "[U L2 U', R2]",
     "long": "U L2 U' R2 U L2 U' R2"
   },
-  "XA": {
+  "CA": {
     "short": "[D2 L2 D2 : [R2, U L2 U']]",
     "long": "D2 L2 D2 R2 U L2 U' R2 U L2 U' D2 L2 D2"
   },
-  "XB": {
+  "CB": {
     "short": "[B2, R' F' R]",
     "long": "B2 R' F' R B2 R' F R"
   },
-  "XD": {
+  "CD": {
     "short": "[L2, F R F']",
     "long": "L2 F R F' L2 F R' F'"
   },
-  "XE": {
+  "CE": {
     "short": "[B', L F' L']",
     "long": "B' L F' L' B L F L'"
   },
-  "XF": {
+  "CF": {
     "short": "[F, U' B2 U]",
     "long": "F U' B2 U F' U' B2 U"
   },
-  "XG": {
+  "CG": {
     "short": "[B2: [U', B' D2 B]]",
     "long": "B2 U' B' D2 B U B' D2 B'"
   },
-  "XI": {
+  "CI": {
     "short": "[L2: [R' D2 R, U']]",
     "long": "L2 R' D2 R U' R' D2 R U L2"
   },
-  "XK": {
+  "CK": {
     "short": "[R, U L2 U']",
     "long": "R U L2 U' R' U L2 U'"
   },
-  "XL": {
+  "CL": {
     "short": "[D' R2 D, L]",
     "long": "D' R2 D L D' R2 D L'"
   },
-  "XN": {
+  "CN": {
     "short": "[B : [L' D L, U2]]",
     "long": "B L' D L U2 L' D' L U2 B'"
   },
-  "XO": {
+  "CO": {
     "short": "[u : [L2, D' R' D]]",
     "long": "u L2 D' R' D L2 D' R D u'"
   },
-  "XP": {
+  "CP": {
     "short": "[R : [U', R D' R']]",
     "long": "R U' R D' R' U R D R2"
   },
-  "XQ": {
+  "CQ": {
     "short": "[R', U L2 U']",
     "long": "R' U L2 U' R U L2 U'"
   },
-  "XR": {
+  "CR": {
     "short": "[L, B' R B]",
     "long": "L B' R B L' B' R' B"
   },
-  "XT": {
+  "CT": {
     "short": "[L2 : [U, L D2 L']]",
     "long": "L2 U L D2 L' U' L D2 L"
   },
-  "XU": {
+  "CU": {
     "short": "[F2, U' B2 U]",
     "long": "F2 U' B2 U F2 U' B2 U"
   },
-  "XV": {
+  "CV": {
     "short": "[D' : [U' R2 D R2 U, R2]]",
     "long": "D' U' R2 D R2 U R2 U' R2 D' R2 U R2 D"
   },
-  "XW": {
+  "CW": {
     "short": "[R2, U L2 U']",
     "long": "R2 U L2 U' R2 U L2 U'"
   }

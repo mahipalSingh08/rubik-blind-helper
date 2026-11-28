@@ -1,8 +1,8 @@
 <div class="tab-container">
   <div class="header-section">
     <div>
-      <h1>🧊 Speffz Visualizer</h1>
-      <p class="subtitle">Standard lettering scheme (U-L-F-R-B-D)</p>
+      <h1>🧊 Custom Cube Visualizer</h1>
+      <p class="subtitle">Custom lettering scheme (Centers: U-L-F-R-B-D &bull; Y at UF/UFR &bull; C at DL/DBL &bull; No X)</p>
     </div>
     <button class="toggle-btn" (click)="is3D = !is3D">
       Switch to {{ is3D ? '2D Map' : 'Interactive 3D' }}
@@ -16,7 +16,7 @@
       <div class="face u-face">
         <div class="sticker tl corner">A</div><div class="sticker t edge">A</div><div class="sticker tr corner">B</div>
         <div class="sticker l edge">D</div><div class="sticker c center">U</div><div class="sticker r edge">B</div>
-        <div class="sticker bl corner">D</div><div class="sticker b edge">C</div><div class="sticker br corner">C</div>
+        <div class="sticker bl corner">D</div><div class="sticker b edge">Y</div><div class="sticker br corner">Y</div>
       </div>
     </div>
     <div class="empty"></div><div class="empty"></div>
@@ -59,8 +59,8 @@
       <div class="face-title">D (Down)</div>
       <div class="face d-face">
         <div class="sticker tl corner">U</div><div class="sticker t edge">U</div><div class="sticker tr corner">V</div>
-        <div class="sticker l edge">X</div><div class="sticker c center">D</div><div class="sticker r edge">V</div>
-        <div class="sticker bl corner">X</div><div class="sticker b edge">W</div><div class="sticker br corner">W</div>
+        <div class="sticker l edge">C</div><div class="sticker c center">D</div><div class="sticker r edge">V</div>
+        <div class="sticker bl corner">C</div><div class="sticker b edge">W</div><div class="sticker br corner">W</div>
       </div>
     </div>
     <div class="empty"></div><div class="empty"></div>
@@ -98,13 +98,13 @@
         <div class="cube__face cube__face--top u-face">
           <div class="sticker tl corner">A</div><div class="sticker t edge">A</div><div class="sticker tr corner">B</div>
           <div class="sticker l edge">D</div><div class="sticker c center">U</div><div class="sticker r edge">B</div>
-          <div class="sticker bl corner">D</div><div class="sticker b edge">C</div><div class="sticker br corner">C</div>
+          <div class="sticker bl corner">D</div><div class="sticker b edge">Y</div><div class="sticker br corner">Y</div>
         </div>
         
         <div class="cube__face cube__face--bottom d-face">
           <div class="sticker tl corner">U</div><div class="sticker t edge">U</div><div class="sticker tr corner">V</div>
-          <div class="sticker l edge">X</div><div class="sticker c center">D</div><div class="sticker r edge">V</div>
-          <div class="sticker bl corner">X</div><div class="sticker b edge">W</div><div class="sticker br corner">W</div>
+          <div class="sticker l edge">C</div><div class="sticker c center">D</div><div class="sticker r edge">V</div>
+          <div class="sticker bl corner">C</div><div class="sticker b edge">W</div><div class="sticker br corner">W</div>
         </div>
         
       </div>

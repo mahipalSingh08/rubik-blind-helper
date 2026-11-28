@@ -2,6 +2,7 @@ import { Component, OnInit, HostListener } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { CommutatorService } from '../shared/commutator.service';
+import { CUBE_LETTERS } from '../shared/letter-scheme';
 
 @Component({
   selector: 'app-algorithms',
@@ -19,7 +20,7 @@ export class AlgorithmsComponent implements OnInit {
   editAlgShort: string = '';
   editAlgLong: string = '';
 
-  letters = 'ABCDEFGHIJKLMNOPQRSTUVWX'.split('');
+  letters = CUBE_LETTERS;
   selectedLetter: string | null = null;
   filteredPairs: { pair: string, short: string, long: string }[] = [];
 

@@ -9,6 +9,13 @@ import { CommutatorService } from '../shared/commutator.service';
 import { CubeEngine } from '../shared/cube-engine';
 import { BldTracer } from '../shared/bld-tracer';
 import { FiveStyleAlgDef } from '../shared/default5-algo';
+import {
+  DEFAULT_CORNER_BUFFER,
+  DEFAULT_EDGE_BUFFER,
+  STICKER_COLOR_MAP,
+  getLetterIndex,
+  isValidCubeLetter
+} from '../shared/letter-scheme';
 
 export interface GroupedPair {
   type: '3-style' | '5-style';
@@ -54,14 +61,7 @@ export class PracticeComponent implements OnInit, OnDestroy {
     U: [], L: [], F: [], R: [], B: [], D: []
   };
 
-  private colorMap: Record<string, string> = {
-    A: '#ffffff', B: '#ffffff', C: '#ffffff', D: '#ffffff', // U
-    E: '#ff9800', F: '#ff9800', G: '#ff9800', H: '#ff9800', // L
-    I: '#4caf50', J: '#4caf50', K: '#4caf50', L: '#4caf50', // F
-    M: '#f44336', N: '#f44336', O: '#f44336', P: '#f44336', // R
-    Q: '#2196f3', R: '#2196f3', S: '#2196f3', T: '#2196f3', // B
-    U: '#ffeb3b', V: '#ffeb3b', W: '#ffeb3b', X: '#ffeb3b', // D
-  };
+  private colorMap = STICKER_COLOR_MAP;
 
   constructor(
     public memoService: MemoService, 
@@ -142,7 +142,7 @@ export class PracticeComponent implements OnInit, OnDestroy {
   }
   
   private l(letter: string): number {
-    return letter.charCodeAt(0) - 65;
+    return getLetterIndex(letter);
   }
   
   private getColor(type: 'edge' | 'corner', pos: string): string {
@@ -158,7 +158,7 @@ export class PracticeComponent implements OnInit, OnDestroy {
     this.faces['U'] = [
       this.getColor('corner', 'A'), this.getColor('edge', 'A'), this.getColor('corner', 'B'),
       this.getColor('edge', 'D'),   '#ffffff',                  this.getColor('edge', 'B'),
-      this.getColor('corner', 'D'), this.getColor('edge', 'C'), this.getColor('corner', 'C')
+      this.getColor('corner', 'D'), this.getColor('edge', 'Y'), this.getColor('corner', 'Y')
     ];
     this.faces['L'] = [
       this.getColor('corner', 'E'), this.getColor('edge', 'E'), this.getColor('corner', 'F'),
@@ -182,8 +182,8 @@ export class PracticeComponent implements OnInit, OnDestroy {
     ];
     this.faces['D'] = [
       this.getColor('corner', 'U'), this.getColor('edge', 'U'), this.getColor('corner', 'V'),
-      this.getColor('edge', 'X'),   '#ffeb3b',                  this.getColor('edge', 'V'),
-      this.getColor('corner', 'X'), this.getColor('edge', 'W'), this.getColor('corner', 'W')
+      this.getColor('edge', 'C'),   '#ffeb3b',                  this.getColor('edge', 'V'),
+      this.getColor('corner', 'C'), this.getColor('edge', 'W'), this.getColor('corner', 'W')
     ];
   }
 
@@ -266,6 +266,12 @@ export class PracticeComponent implements OnInit, OnDestroy {
   }
 
   retrace() {
+    this.memoService.edgeBuffer = isValidCubeLetter(this.memoService.edgeBuffer)
+      ? this.memoService.edgeBuffer.toUpperCase()
+      : DEFAULT_EDGE_BUFFER;
+    this.memoService.cornerBuffer = isValidCubeLetter(this.memoService.cornerBuffer)
+      ? this.memoService.cornerBuffer.toUpperCase()
+      : DEFAULT_CORNER_BUFFER;
     // Save updated buffer choices
     this.memoService.saveState();
     // Reload the current scramble to re-trace solutions
@@ -285,11 +291,11 @@ export class PracticeComponent implements OnInit, OnDestroy {
     let corners: string[] = [];
 
     if (this.practiceMode === 'both' || this.practiceMode === 'edges') {
-      edges = tracer.traceEdges(this.engine.edges, (this.memoService.edgeBuffer || 'C').toUpperCase());
+      edges = tracer.traceEdges(this.engine.edges, (this.memoService.edgeBuffer || DEFAULT_EDGE_BUFFER).toUpperCase());
     }
     
     if (this.practiceMode === 'both' || this.practiceMode === 'corners') {
-      corners = tracer.traceCorners(this.engine.corners, (this.memoService.cornerBuffer || 'C').toUpperCase());
+      corners = tracer.traceCorners(this.engine.corners, (this.memoService.cornerBuffer || DEFAULT_CORNER_BUFFER).toUpperCase());
     }
     
     this.edgePairs = this.toPairs(edges);
