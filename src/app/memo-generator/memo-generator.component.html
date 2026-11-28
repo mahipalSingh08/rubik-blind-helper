@@ -53,9 +53,6 @@
             <span class="pair-tag">{{ p }}</span> 
             <span class="word-name" *ngIf="showWords">
               {{ getWord(p) }}
-              <span class="word-devanagari" *ngIf="dictionary.isHindiMode() && dictionary.getHindiEntry(p) as h">
-                ({{ h.devanagari }})
-              </span>
             </span>
           </div>
           <div class="alg-section" *ngIf="showCommutators">
@@ -76,9 +73,6 @@
             <span class="pair-tag">{{ p }}</span> 
             <span class="word-name" *ngIf="showWords">
               {{ getWord(p) }}
-              <span class="word-devanagari" *ngIf="dictionary.isHindiMode() && dictionary.getHindiEntry(p) as h">
-                ({{ h.devanagari }})
-              </span>
             </span>
           </div>
           <div class="alg-section" *ngIf="showCommutators">

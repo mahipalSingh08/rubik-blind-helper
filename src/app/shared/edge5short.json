@@ -1,0 +1,4082 @@
+{
+  "AUFW": {
+    "algorithm": "M2 F M' F2 M' F",
+    "moves": 6,
+    "setupCommutator": "[B L' U F2 R': [U, S]]",
+    "setupAlgorithm": "B L' U F2 R' U S U' S' R F2 U' L B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QMDG",
+    "inverse": "WFUA"
+  },
+  "AUHW": {
+    "algorithm": "B M' B2 M' B M2",
+    "moves": 6,
+    "setupCommutator": "[B D L' D R2: [F', M']]",
+    "setupAlgorithm": "B D L' D R2 F' M' F M R2 D' L D' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWLP",
+    "inverse": "WHUA"
+  },
+  "AUNW": {
+    "algorithm": "B' M' B2 M' B' M2",
+    "moves": 6,
+    "setupCommutator": "[B R D' B2 R: [D', M]]",
+    "setupAlgorithm": "B R D' B2 R D' M D M' R' B2 D R' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "OXWK",
+    "inverse": "WNUA"
+  },
+  "AUPW": {
+    "algorithm": "M2 F' M' F2 M' F'",
+    "moves": 6,
+    "setupCommutator": "[B' R U B' R2: [M', U]]",
+    "setupAlgorithm": "B' R U B' R2 M' U M U' R2 B U' R' B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QEBK",
+    "inverse": "WPUA"
+  },
+  "BUAW": {
+    "algorithm": "M2 U' M' U2 M' U'",
+    "moves": 6,
+    "setupCommutator": "[B D U R' B: [U', M]]",
+    "setupAlgorithm": "B D U R' B U' M U M' B' R U' D' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QWMD",
+    "inverse": "WAUB"
+  },
+  "BVAX": {
+    "algorithm": "U' S2 U' S' U2 S'",
+    "moves": 6,
+    "setupCommutator": "[B L U2 L F: [S', U']]",
+    "setupAlgorithm": "B L U2 L F S' U' S U F' L' U2 L' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "OBEQ",
+    "inverse": "XAVB"
+  },
+  "BXDV": {
+    "algorithm": "U' S U2 S U' S2",
+    "moves": 6,
+    "setupCommutator": "[D' F' L F' R2: [D, M]]",
+    "setupAlgorithm": "D' F' L F' R2 D M D' M' R2 F L' F D",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "GVWK",
+    "inverse": "VDXB"
+  },
+  "DUAW": {
+    "algorithm": "M2 U M' U2 M' U",
+    "moves": 6,
+    "setupCommutator": "[B' D' U' L B': [U, M]]",
+    "setupAlgorithm": "B' D' U' L B' U M U' M' B L' U D B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QWEB",
+    "inverse": "WAUD"
+  },
+  "DVBX": {
+    "algorithm": "U S' U2 S' U S2",
+    "moves": 6,
+    "setupCommutator": "[D F L F' R2: [M, D]]",
+    "setupAlgorithm": "D F L F' R2 M D M' D' R2 F L' F' D'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWVG",
+    "inverse": "XBVD"
+  },
+  "DXAV": {
+    "algorithm": "U S2 U S U2 S",
+    "moves": 6,
+    "setupCommutator": "[B R' D' B L': [B', M']]",
+    "setupAlgorithm": "B R' D' B L' B' M' B M L B' D R B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "RNWQ",
+    "inverse": "VAXD"
+  },
+  "EAOG": {
+    "algorithm": "S' U S2 U S' U2",
+    "moves": 6,
+    "setupCommutator": "[D' B2 D L2 R2: [S, U]]",
+    "setupAlgorithm": "D' B2 D L2 R2 S U S' U' R2 L2 D' B2 D",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "GDMQ",
+    "inverse": "GOAE"
+  },
+  "FAUW": {
+    "algorithm": "M2 F' M F2 M F'",
+    "moves": 6,
+    "setupCommutator": "[B' L D B' L2: [M, D]]",
+    "setupAlgorithm": "B' L D B' L2 M D M' D' L2 B D' L' B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWVG",
+    "inverse": "WUAF"
+  },
+  "FHUN": {
+    "algorithm": "F' E2 F' E F2 E",
+    "moves": 6,
+    "setupCommutator": "[B D' B' R D': [M', F]]",
+    "setupAlgorithm": "B D' B' R D' M' F M F' D R' B D B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "FJWK",
+    "inverse": "NUHF"
+  },
+  "FNPH": {
+    "algorithm": "F' E' F2 E' F' E2",
+    "moves": 6,
+    "setupCommutator": "[B' L2 U' R U': [B, M']]",
+    "setupAlgorithm": "B' L2 U' R U' B M' B' M U R' U L2 B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "THWQ",
+    "inverse": "HPNF"
+  },
+  "GOAE": {
+    "algorithm": "U2 S U' S2 U' S",
+    "moves": 6,
+    "setupCommutator": "[D' B2 D L2 R2: [U, S]]",
+    "setupAlgorithm": "D' B2 D L2 R2 U S U' S' R2 L2 D' B2 D",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QMDG",
+    "inverse": "EAOG"
+  },
+  "HAUW": {
+    "algorithm": "B' M B2 M B' M2",
+    "moves": 6,
+    "setupCommutator": "[B L U' B2 L: [U', M']]",
+    "setupAlgorithm": "B L U' B2 L U' M' U M L' B2 U L' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KDMQ",
+    "inverse": "WUAH"
+  },
+  "HFUN": {
+    "algorithm": "E' F2 E' F' E2 F'",
+    "moves": 6,
+    "setupCommutator": "[B' U B R' U: [F', M]]",
+    "setupAlgorithm": "B' U B R' U F' M F M' U' R B' U' B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QPLK",
+    "inverse": "NUFH"
+  },
+  "HPNF": {
+    "algorithm": "E2 F E F2 E F",
+    "moves": 6,
+    "setupCommutator": "[B' L2 U' R U': [M', B]]",
+    "setupAlgorithm": "B' L2 U' R U' M' B M B' U R' U L2 B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QWHT",
+    "inverse": "FNPH"
+  },
+  "HUNP": {
+    "algorithm": "E F2 E F' E2 F'",
+    "moves": 6,
+    "setupCommutator": "[B' D B L' D: [F', M']]",
+    "setupAlgorithm": "B' D B L' D F' M' F M D' L B' D' B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWLP",
+    "inverse": "PNUH"
+  },
+  "HUPN": {
+    "algorithm": "F' E2 F' E' F2 E'",
+    "moves": 6,
+    "setupCommutator": "[B U' B' L U': [M, F]]",
+    "setupAlgorithm": "B U' B' L U' M F M' F' U L' B U B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KJFQ",
+    "inverse": "NPUH"
+  },
+  "JURT": {
+    "algorithm": "E F E2 F E F2",
+    "moves": 6,
+    "setupCommutator": "[B' D2 B L2 R2: [E', F]]",
+    "setupAlgorithm": "B' D2 B L2 R2 E' F E F' R2 L2 B' D2 B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "TPLK",
+    "inverse": "TRUJ"
+  },
+  "LUTR": {
+    "algorithm": "E' F' E2 F' E' F2",
+    "moves": 6,
+    "setupCommutator": "[B D2 B' L2 R2: [E, F']]",
+    "setupAlgorithm": "B D2 B' L2 R2 E F' E' F R2 L2 B D2 B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "RFJK",
+    "inverse": "RTUL"
+  },
+  "MAGO": {
+    "algorithm": "S U' S2 U' S U2",
+    "moves": 6,
+    "setupCommutator": "[D B2 D' L2 R2: [S', U']]",
+    "setupAlgorithm": "D B2 D' L2 R2 S' U' S U R2 L2 D B2 D'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "OBEQ",
+    "inverse": "OGAM"
+  },
+  "NAUW": {
+    "algorithm": "B M B2 M B M2",
+    "moves": 6,
+    "setupCommutator": "[B L2 U R' U: [F', M]]",
+    "setupAlgorithm": "B L2 U R' U F' M F M' U' R U' L2 B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QPLK",
+    "inverse": "WUAN"
+  },
+  "NFHP": {
+    "algorithm": "E2 F' E' F2 E' F'",
+    "moves": 6,
+    "setupCommutator": "[B L2 U R U': [B, M']]",
+    "setupAlgorithm": "B L2 U R U' B M' B' M U R' U' L2 B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "THWQ",
+    "inverse": "PHFN"
+  },
+  "NPUH": {
+    "algorithm": "E F2 E F E2 F",
+    "moves": 6,
+    "setupCommutator": "[B U' B' L U': [F, M]]",
+    "setupAlgorithm": "B U' B' L U' F M F' M' U L' B U B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QFJK",
+    "inverse": "HUPN"
+  },
+  "NUFH": {
+    "algorithm": "F E2 F E F2 E",
+    "moves": 6,
+    "setupCommutator": "[B' U B R' U: [M, F']]",
+    "setupAlgorithm": "B' U B R' U M F' M' F U' R B' U' B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KLPQ",
+    "inverse": "HFUN"
+  },
+  "NUHF": {
+    "algorithm": "E' F2 E' F E2 F",
+    "moves": 6,
+    "setupCommutator": "[B D' B' R D': [F, M']]",
+    "setupAlgorithm": "B D' B' R D' F M' F' M D R' B D B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWJF",
+    "inverse": "FHUN"
+  },
+  "OGAM": {
+    "algorithm": "U2 S' U S2 U S'",
+    "moves": 6,
+    "setupCommutator": "[D B2 D' L2 R2: [U', S']]",
+    "setupAlgorithm": "D B2 D' L2 R2 U' S' U S R2 L2 D B2 D'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QEBO",
+    "inverse": "MAGO"
+  },
+  "PAUW": {
+    "algorithm": "M2 F M F2 M F",
+    "moves": 6,
+    "setupCommutator": "[B R' D' B R2: [M, D']]",
+    "setupAlgorithm": "B R' D' B R2 M D' M' D R2 B' D R B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWXO",
+    "inverse": "WUAP"
+  },
+  "PHFN": {
+    "algorithm": "F E F2 E F E2",
+    "moves": 6,
+    "setupCommutator": "[B L2 U R U': [M', B]]",
+    "setupAlgorithm": "B L2 U R U' M' B M B' U R' U' L2 B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QWHT",
+    "inverse": "NFHP"
+  },
+  "PNUH": {
+    "algorithm": "F E2 F E' F2 E'",
+    "moves": 6,
+    "setupCommutator": "[B' D B L' D: [M', F']]",
+    "setupAlgorithm": "B' D B L' D M' F' M F D' L B' D' B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "PLWK",
+    "inverse": "HUNP"
+  },
+  "RTUL": {
+    "algorithm": "F2 E F E2 F E",
+    "moves": 6,
+    "setupCommutator": "[B D2 B' L2 R2: [F', E]]",
+    "setupAlgorithm": "B D2 B' L2 R2 F' E F E' R2 L2 B D2 B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KJFR",
+    "inverse": "LUTR"
+  },
+  "TRUJ": {
+    "algorithm": "F2 E' F' E2 F' E'",
+    "moves": 6,
+    "setupCommutator": "[B' D2 B L2 R2: [F, E']]",
+    "setupAlgorithm": "B' D2 B L2 R2 F E' F' E R2 L2 B' D2 B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KLPT",
+    "inverse": "JURT"
+  },
+  "UABW": {
+    "algorithm": "M2 U M U2 M U",
+    "moves": 6,
+    "setupCommutator": "[B' L' R' U L': [F, E]]",
+    "setupAlgorithm": "B' L' R' U L' F E F' E' L U' R L B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "PLHK",
+    "inverse": "WBAU"
+  },
+  "UADW": {
+    "algorithm": "M2 U' M U2 M U'",
+    "moves": 6,
+    "setupCommutator": "[B L R U' R: [F', E']]",
+    "setupAlgorithm": "B L R U' R F' E' F E R' U R' L' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "FJNK",
+    "inverse": "WDAU"
+  },
+  "UAVW": {
+    "algorithm": "D M D2 M D M2",
+    "moves": 6,
+    "setupCommutator": "[B D U R' U': [B, M']]",
+    "setupAlgorithm": "B D U R' U' B M' B' M U R U' D' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "THWQ",
+    "inverse": "WVAU"
+  },
+  "UAXW": {
+    "algorithm": "D' M D2 M D' M2",
+    "moves": 6,
+    "setupCommutator": "[B' D' U' L U: [B', M']]",
+    "setupAlgorithm": "B' D' U' L U B' M' B M U' L' U D B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "RNWQ",
+    "inverse": "WXAU"
+  },
+  "VADX": {
+    "algorithm": "U' S2 U' S U2 S",
+    "moves": 6,
+    "setupCommutator": "[B2 L B' L R2: [U', S]]",
+    "setupAlgorithm": "B2 L B' L R2 U' S U S' R2 L' B L' B2",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "BEXQ",
+    "inverse": "XDAV"
+  },
+  "VAXD": {
+    "algorithm": "S' U2 S' U' S2 U'",
+    "moves": 6,
+    "setupCommutator": "[B R' D' B L': [M', B']]",
+    "setupAlgorithm": "B R' D' B L' M' B' M B L B' D R B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QWNR",
+    "inverse": "DXAV"
+  },
+  "VBAX": {
+    "algorithm": "S U2 S U' S2 U'",
+    "moves": 6,
+    "setupCommutator": "[B2 L2 R' B R': [S', U]]",
+    "setupAlgorithm": "B2 L2 R' B R' S' U S U' R B' R L2 B2",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QVMD",
+    "inverse": "XABV"
+  },
+  "VDXB": {
+    "algorithm": "S2 U S' U2 S' U",
+    "moves": 6,
+    "setupCommutator": "[D' F' L F' R2: [M, D]]",
+    "setupAlgorithm": "D' F' L F' R2 M D M' D' R2 F L' F D",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWVG",
+    "inverse": "BXDV"
+  },
+  "VUAW": {
+    "algorithm": "D' M' D2 M' D' M2",
+    "moves": 6,
+    "setupCommutator": "[B' L' D B' L': [D, M]]",
+    "setupAlgorithm": "B' L' D B' L' D M D' M' L B D' L B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "GVWK",
+    "inverse": "WAUV"
+  },
+  "WAUB": {
+    "algorithm": "U M U2 M U M2",
+    "moves": 6,
+    "setupCommutator": "[B D U R' B: [M, U']]",
+    "setupAlgorithm": "B D U R' B M U' M' U B' R U' D' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "DMWQ",
+    "inverse": "BUAW"
+  },
+  "WAUD": {
+    "algorithm": "U' M U2 M U' M2",
+    "moves": 6,
+    "setupCommutator": "[B' D' U' L B': [M, U]]",
+    "setupAlgorithm": "B' D' U' L B' M U M' U' B L' U D B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "BEWQ",
+    "inverse": "DUAW"
+  },
+  "WAUV": {
+    "algorithm": "M2 D M D2 M D",
+    "moves": 6,
+    "setupCommutator": "[B' L' D B' L': [M, D]]",
+    "setupAlgorithm": "B' L' D B' L' M D M' D' L B D' L B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWVG",
+    "inverse": "VUAW"
+  },
+  "WAUX": {
+    "algorithm": "M2 D' M D2 M D'",
+    "moves": 6,
+    "setupCommutator": "[B L B' D' R2: [U', S]]",
+    "setupAlgorithm": "B L B' D' R2 U' S U S' R2 D B L' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "BEXQ",
+    "inverse": "XUAW"
+  },
+  "WBAU": {
+    "algorithm": "U' M' U2 M' U' M2",
+    "moves": 6,
+    "setupCommutator": "[B' L' R' U L': [E, F]]",
+    "setupAlgorithm": "B' L' R' U L' E F E' F' L U' R L B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KHLP",
+    "inverse": "UABW"
+  },
+  "WDAU": {
+    "algorithm": "U M' U2 M' U M2",
+    "moves": 6,
+    "setupCommutator": "[B L R U' R: [E', F']]",
+    "setupAlgorithm": "B L R U' R E' F' E F R' U R' L' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KNJF",
+    "inverse": "UADW"
+  },
+  "WFUA": {
+    "algorithm": "F' M F2 M F' M2",
+    "moves": 6,
+    "setupCommutator": "[B L' U F2 R': [S, U]]",
+    "setupAlgorithm": "B L' U F2 R' S U S' U' R F2 U' L B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "GDMQ",
+    "inverse": "AUFW"
+  },
+  "WHUA": {
+    "algorithm": "M2 B' M B2 M B'",
+    "moves": 6,
+    "setupCommutator": "[B D L' D R2: [M', F']]",
+    "setupAlgorithm": "B D L' D R2 M' F' M F R2 D' L D' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "PLWK",
+    "inverse": "AUHW"
+  },
+  "WNUA": {
+    "algorithm": "M2 B M B2 M B",
+    "moves": 6,
+    "setupCommutator": "[B R D' B2 R: [M, D']]",
+    "setupAlgorithm": "B R D' B2 R M D' M' D R' B2 D R' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KWXO",
+    "inverse": "AUNW"
+  },
+  "WPUA": {
+    "algorithm": "F M F2 M F M2",
+    "moves": 6,
+    "setupCommutator": "[B' R U B' R2: [U, M']]",
+    "setupAlgorithm": "B' R U B' R2 U M' U' M R2 B U' R' B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KBEQ",
+    "inverse": "AUPW"
+  },
+  "WUAF": {
+    "algorithm": "F M' F2 M' F M2",
+    "moves": 6,
+    "setupCommutator": "[B' L D B' L2: [D, M]]",
+    "setupAlgorithm": "B' L D B' L2 D M D' M' L2 B D' L' B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "GVWK",
+    "inverse": "FAUW"
+  },
+  "WUAH": {
+    "algorithm": "M2 B M' B2 M' B",
+    "moves": 6,
+    "setupCommutator": "[B L U' B2 L: [M', U']]",
+    "setupAlgorithm": "B L U' B2 L M' U' M U L' B2 U L' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QMDK",
+    "inverse": "HAUW"
+  },
+  "WUAN": {
+    "algorithm": "M2 B' M' B2 M' B'",
+    "moves": 6,
+    "setupCommutator": "[B L2 U R' U: [M, F']]",
+    "setupAlgorithm": "B L2 U R' U M F' M' F U' R U' L2 B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "KLPQ",
+    "inverse": "NAUW"
+  },
+  "WUAP": {
+    "algorithm": "F' M' F2 M' F' M2",
+    "moves": 6,
+    "setupCommutator": "[B R' D' B R2: [D', M]]",
+    "setupAlgorithm": "B R' D' B R2 D' M D M' R2 B' D R B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "OXWK",
+    "inverse": "PAUW"
+  },
+  "WVAU": {
+    "algorithm": "M2 D' M' D2 M' D'",
+    "moves": 6,
+    "setupCommutator": "[B D U R' U': [M', B]]",
+    "setupAlgorithm": "B D U R' U' M' B M B' U R U' D' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QWHT",
+    "inverse": "UAVW"
+  },
+  "WXAU": {
+    "algorithm": "M2 D M' D2 M' D",
+    "moves": 6,
+    "setupCommutator": "[B' D' U' L U: [M', B']]",
+    "setupAlgorithm": "B' D' U' L U M' B' M B U' L' U D B",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QWNR",
+    "inverse": "UAXW"
+  },
+  "XABV": {
+    "algorithm": "U S2 U S' U2 S'",
+    "moves": 6,
+    "setupCommutator": "[B2 L2 R' B R': [U, S']]",
+    "setupAlgorithm": "B2 L2 R' B R' U S' U' S R B' R L2 B2",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "DMVQ",
+    "inverse": "VBAX"
+  },
+  "XAVB": {
+    "algorithm": "S U2 S U S2 U",
+    "moves": 6,
+    "setupCommutator": "[B L U2 L F: [U', S']]",
+    "setupAlgorithm": "B L U2 L F U' S' U S F' L' U2 L' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QEBO",
+    "inverse": "BVAX"
+  },
+  "XBVD": {
+    "algorithm": "S2 U' S U2 S U'",
+    "moves": 6,
+    "setupCommutator": "[D F L F' R2: [D, M]]",
+    "setupAlgorithm": "D F L F' R2 D M D' M' R2 F L' F' D'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "GVWK",
+    "inverse": "DVBX"
+  },
+  "XDAV": {
+    "algorithm": "S' U2 S' U S2 U",
+    "moves": 6,
+    "setupCommutator": "[B2 L B' L R2: [S, U']]",
+    "setupAlgorithm": "B2 L B' L R2 S U' S' U R2 L' B L' B2",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QXEB",
+    "inverse": "VADX"
+  },
+  "XUAW": {
+    "algorithm": "D M' D2 M' D M2",
+    "moves": 6,
+    "setupCommutator": "[B L B' D' R2: [S, U']]",
+    "setupAlgorithm": "B L B' D' R2 S U' S' U R2 D B L' B'",
+    "setupMoves": 14,
+    "saving": 8,
+    "basealgo": "QXEB",
+    "inverse": "WAUX"
+  },
+  "AGUO": {
+    "algorithm": "D2 M D M2 D M",
+    "moves": 6,
+    "setupCommutator": "[R F2 D R F': [F', M]]",
+    "setupAlgorithm": "R F2 D R F2 M F M' F R' D' F2 R'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QPLK",
+    "inverse": "OUGA"
+  },
+  "AGWO": {
+    "algorithm": "M D' M2 D' M D2",
+    "moves": 6,
+    "setupCommutator": "[L B2 D L B': [M', B']]",
+    "setupAlgorithm": "L B2 D L B' M' B' M B2 L' D' B2 L'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QWNR",
+    "inverse": "OWGA"
+  },
+  "AOUG": {
+    "algorithm": "D2 M D' M2 D' M",
+    "moves": 6,
+    "setupCommutator": "[L' F2 D' L' F: [F, M]]",
+    "setupAlgorithm": "L' F2 D' L' F2 M F' M' F' L D F2 L",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QFJK",
+    "inverse": "GUOA"
+  },
+  "AOWG": {
+    "algorithm": "M D M2 D M D2",
+    "moves": 6,
+    "setupCommutator": "[R' B2 D' R' B: [M', B]]",
+    "setupAlgorithm": "R' B2 D' R' B M' B M B2 R D B2 R",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QWHT",
+    "inverse": "GWOA"
+  },
+  "EAGO": {
+    "algorithm": "U2 S U S2 U S",
+    "moves": 6,
+    "setupCommutator": "[B2 L D' R F: [E, F]]",
+    "setupAlgorithm": "B2 L D' R F E F E' F2 R' D L' B2",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KHLP",
+    "inverse": "OGAE"
+  },
+  "EUWM": {
+    "algorithm": "U2 M' U M2 U M'",
+    "moves": 6,
+    "setupCommutator": "[L F2 U L F': [F', M']]",
+    "setupAlgorithm": "L F2 U L F2 M' F M F L' U' F2 L'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KWLP",
+    "inverse": "MWUE"
+  },
+  "EWUM": {
+    "algorithm": "M U M2 U M U2",
+    "moves": 6,
+    "setupCommutator": "[R' F2 U' R' F: [M', F]]",
+    "setupAlgorithm": "R' F2 U' R' F M' F M F2 R U F2 R",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "FJWK",
+    "inverse": "MUWE"
+  },
+  "GOAM": {
+    "algorithm": "S U S2 U S U2",
+    "moves": 6,
+    "setupCommutator": "[B2 R' D L' F': [F', E']]",
+    "setupAlgorithm": "B2 R' D L' F2 E' F E F L D' R B2",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "FJNK",
+    "inverse": "MAOG"
+  },
+  "GUOA": {
+    "algorithm": "M' D M2 D M' D2",
+    "moves": 6,
+    "setupCommutator": "[L' F2 D' L' F: [M, F]]",
+    "setupAlgorithm": "L' F2 D' L' F M F M' F2 L D F2 L",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KJFQ",
+    "inverse": "AOUG"
+  },
+  "GWOA": {
+    "algorithm": "D2 M' D' M2 D' M'",
+    "moves": 6,
+    "setupCommutator": "[R' B2 D' R' B: [B, M']]",
+    "setupAlgorithm": "R' B2 D' R' B2 M' B' M B' R D B2 R",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "THWQ",
+    "inverse": "AOWG"
+  },
+  "JAWL": {
+    "algorithm": "F2 M F M2 F M",
+    "moves": 6,
+    "setupCommutator": "[R U2 F R U': [U', M]]",
+    "setupAlgorithm": "R U2 F R U2 M U M' U R' F' U2 R'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QWMD",
+    "inverse": "LWAJ"
+  },
+  "JUTR": {
+    "algorithm": "F2 E' F E2 F E'",
+    "moves": 6,
+    "setupCommutator": "[D2 R B' L U: [S', U]]",
+    "setupAlgorithm": "D2 R B' L U S' U S U2 L' B R' D2",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QVMD",
+    "inverse": "RTUJ"
+  },
+  "JWAL": {
+    "algorithm": "M' F M2 F M' F2",
+    "moves": 6,
+    "setupCommutator": "[L' U2 F' L' U: [M, U]]",
+    "setupAlgorithm": "L' U2 F' L' U M U M' U2 L F U2 L",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "BEWQ",
+    "inverse": "LAWJ"
+  },
+  "LAWJ": {
+    "algorithm": "F2 M F' M2 F' M",
+    "moves": 6,
+    "setupCommutator": "[L' U2 F' L' U: [U, M]]",
+    "setupAlgorithm": "L' U2 F' L' U2 M U' M' U' L F U2 L",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QWEB",
+    "inverse": "JWAL"
+  },
+  "LURT": {
+    "algorithm": "F2 E F' E2 F' E",
+    "moves": 6,
+    "setupCommutator": "[D2 L' B R' U': [S, U']]",
+    "setupAlgorithm": "D2 L' B R' U' S U' S' U2 R B' L D2",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QXEB",
+    "inverse": "TRUL"
+  },
+  "LWAJ": {
+    "algorithm": "M' F' M2 F' M' F2",
+    "moves": 6,
+    "setupCommutator": "[R U2 F R U': [M, U']]",
+    "setupAlgorithm": "R U2 F R U' M U' M' U2 R' F' U2 R'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "DMWQ",
+    "inverse": "JAWL"
+  },
+  "MAOG": {
+    "algorithm": "U2 S' U' S2 U' S'",
+    "moves": 6,
+    "setupCommutator": "[B2 R' D L' F': [E', F']]",
+    "setupAlgorithm": "B2 R' D L' F' E' F' E F2 L D' R B2",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KNJF",
+    "inverse": "GOAM"
+  },
+  "MUWE": {
+    "algorithm": "U2 M' U' M2 U' M'",
+    "moves": 6,
+    "setupCommutator": "[R' F2 U' R' F: [F, M']]",
+    "setupAlgorithm": "R' F2 U' R' F2 M' F' M F' R U F2 R",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KWJF",
+    "inverse": "EWUM"
+  },
+  "MWUE": {
+    "algorithm": "M U' M2 U' M U2",
+    "moves": 6,
+    "setupCommutator": "[L F2 U L F': [M', F']]",
+    "setupAlgorithm": "L F2 U L F' M' F' M F2 L' U' F2 L'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "PLWK",
+    "inverse": "EUWM"
+  },
+  "OGAE": {
+    "algorithm": "S' U' S2 U' S' U2",
+    "moves": 6,
+    "setupCommutator": "[B2 L D' R F: [F, E]]",
+    "setupAlgorithm": "B2 L D' R F2 E F' E' F' R' D L' B2",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "PLHK",
+    "inverse": "EAGO"
+  },
+  "OUGA": {
+    "algorithm": "M' D' M2 D' M' D2",
+    "moves": 6,
+    "setupCommutator": "[R F2 D R F': [M, F']]",
+    "setupAlgorithm": "R F2 D R F' M F' M' F2 R' D' F2 R'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KLPQ",
+    "inverse": "AGUO"
+  },
+  "OWGA": {
+    "algorithm": "D2 M' D M2 D M'",
+    "moves": 6,
+    "setupCommutator": "[L B2 D L B': [B', M']]",
+    "setupAlgorithm": "L B2 D L B2 M' B M B L' D' B2 L'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "RNWQ",
+    "inverse": "AGWO"
+  },
+  "RATU": {
+    "algorithm": "M B' M2 B' M B2",
+    "moves": 6,
+    "setupCommutator": "[L U2 B L U': [M', U']]",
+    "setupAlgorithm": "L U2 B L U' M' U' M U2 L' B' U2 L'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QMDK",
+    "inverse": "UTAR"
+  },
+  "RTUJ": {
+    "algorithm": "E F' E2 F' E F2",
+    "moves": 6,
+    "setupCommutator": "[D2 R B' L U: [U, S']]",
+    "setupAlgorithm": "D2 R B' L U2 S' U' S U' L' B R' D2",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "DMVQ",
+    "inverse": "JUTR"
+  },
+  "RWTU": {
+    "algorithm": "B2 M B M2 B M",
+    "moves": 6,
+    "setupCommutator": "[R D2 B R D': [D', M]]",
+    "setupAlgorithm": "R D2 B R D2 M D M' D R' B' D2 R'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "OXWK",
+    "inverse": "UTWR"
+  },
+  "TARU": {
+    "algorithm": "M B M2 B M B2",
+    "moves": 6,
+    "setupCommutator": "[R' U2 B' R' U: [M', U]]",
+    "setupAlgorithm": "R' U2 B' R' U M' U M U2 R B U2 R",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "QEBK",
+    "inverse": "URAT"
+  },
+  "TRUL": {
+    "algorithm": "E' F E2 F E' F2",
+    "moves": 6,
+    "setupCommutator": "[D2 L' B R' U': [U', S]]",
+    "setupAlgorithm": "D2 L' B R' U2 S U S' U R B' L D2",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "BEXQ",
+    "inverse": "LURT"
+  },
+  "TWRU": {
+    "algorithm": "B2 M B' M2 B' M",
+    "moves": 6,
+    "setupCommutator": "[L' D2 B' L' D: [D, M]]",
+    "setupAlgorithm": "L' D2 B' L' D2 M D' M' D' L B D2 L",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "GVWK",
+    "inverse": "URWT"
+  },
+  "URAT": {
+    "algorithm": "B2 M' B' M2 B' M'",
+    "moves": 6,
+    "setupCommutator": "[R' U2 B' R' U: [U, M']]",
+    "setupAlgorithm": "R' U2 B' R' U2 M' U' M U' R B U2 R",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KBEQ",
+    "inverse": "TARU"
+  },
+  "URWT": {
+    "algorithm": "M' B M2 B M' B2",
+    "moves": 6,
+    "setupCommutator": "[L' D2 B' L' D: [M, D]]",
+    "setupAlgorithm": "L' D2 B' L' D M D M' D2 L B D2 L",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KWVG",
+    "inverse": "TWRU"
+  },
+  "UTAR": {
+    "algorithm": "B2 M' B M2 B M'",
+    "moves": 6,
+    "setupCommutator": "[L U2 B L U': [U', M']]",
+    "setupAlgorithm": "L U2 B L U2 M' U M U L' B' U2 L'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KDMQ",
+    "inverse": "RATU"
+  },
+  "UTWR": {
+    "algorithm": "M' B' M2 B' M' B2",
+    "moves": 6,
+    "setupCommutator": "[R D2 B R D': [M, D']]",
+    "setupAlgorithm": "R D2 B R D' M D' M' D2 R' B' D2 R'",
+    "setupMoves": 13,
+    "saving": 7,
+    "basealgo": "KWXO",
+    "inverse": "RWTU"
+  },
+  "AFWP": {
+    "algorithm": "F' M2 F' M F2 M",
+    "moves": 6,
+    "setupCommutator": "[L2 U R U': [B, M']]",
+    "setupAlgorithm": "L2 U R U' B M' B' M U R' U' L2",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "THWQ",
+    "inverse": "PWFA"
+  },
+  "AHUN": {
+    "algorithm": "M B2 M B M2 B",
+    "moves": 6,
+    "setupCommutator": "[L2 U R' U: [F', M]]",
+    "setupAlgorithm": "L2 U R' U F' M F M' U' R U' L2",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QPLK",
+    "inverse": "NUHA"
+  },
+  "ANUH": {
+    "algorithm": "M B2 M B' M2 B'",
+    "moves": 6,
+    "setupCommutator": "[L2 U' R' U: [M, F']]",
+    "setupAlgorithm": "L2 U' R' U M F' M' F U' R U L2",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KLPQ",
+    "inverse": "HUNA"
+  },
+  "APWF": {
+    "algorithm": "F M2 F M F2 M",
+    "moves": 6,
+    "setupCommutator": "[L2 U' R U': [M', B]]",
+    "setupAlgorithm": "L2 U' R U' M' B M B' U R' U L2",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QWHT",
+    "inverse": "FWPA"
+  },
+  "BWDU": {
+    "algorithm": "M U2 M U' M2 U'",
+    "moves": 6,
+    "setupCommutator": "[F' L F' R2: [D, M]]",
+    "setupAlgorithm": "F' L F' R2 D M D' M' R2 F L' F",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "GVWK",
+    "inverse": "UDWB"
+  },
+  "BXWV": {
+    "algorithm": "M S D M' S' D'",
+    "moves": 6,
+    "setupCommutator": "[L' F' L U: [M, D]]",
+    "setupAlgorithm": "L' F' L U M D M' D' U' L' F L",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KWVG",
+    "inverse": "VWXB"
+  },
+  "DVWX": {
+    "algorithm": "M S' D' M' S D",
+    "moves": 6,
+    "setupCommutator": "[R F R' U': [M, D']]",
+    "setupAlgorithm": "R F R' U' M D' M' D U R F' R'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KWXO",
+    "inverse": "XWVD"
+  },
+  "DWBU": {
+    "algorithm": "M U2 M U M2 U",
+    "moves": 6,
+    "setupCommutator": "[F L F' R2: [M, D]]",
+    "setupAlgorithm": "F L F' R2 M D M' D' R2 F L' F'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KWVG",
+    "inverse": "UBWD"
+  },
+  "EUAO": {
+    "algorithm": "M' D' M' S' D S",
+    "moves": 6,
+    "setupCommutator": "[B L U' R': [E', F]]",
+    "setupAlgorithm": "B L U' R' E' F E F' R U L' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "TPLK",
+    "inverse": "OAUE"
+  },
+  "EWMG": {
+    "algorithm": "M D M' S' D' S'",
+    "moves": 6,
+    "setupCommutator": "[D' B2 D2 L2: [S, U]]",
+    "setupAlgorithm": "D' B2 D2 L2 S U S' U' L2 D2 B2 D",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "GDMQ",
+    "inverse": "GMWE"
+  },
+  "FNWH": {
+    "algorithm": "E' M' B E M B'",
+    "moves": 6,
+    "setupCommutator": "[R' U' F L: [U, M]]",
+    "setupAlgorithm": "R' U' F L U M U' M' L' F' U R",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QWEB",
+    "inverse": "HWNF"
+  },
+  "FWPA": {
+    "algorithm": "M' F2 M' F' M2 F'",
+    "moves": 6,
+    "setupCommutator": "[L2 U' R U': [B, M']]",
+    "setupAlgorithm": "L2 U' R U' B M' B' M U R' U L2",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "THWQ",
+    "inverse": "APWF"
+  },
+  "GAMW": {
+    "algorithm": "M D' M S D S'",
+    "moves": 6,
+    "setupCommutator": "[B U R' B': [U', S]]",
+    "setupAlgorithm": "B U R' B' U' S U S' B R U' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "BEXQ",
+    "inverse": "WMAG"
+  },
+  "GAUM": {
+    "algorithm": "S D M S' D' M",
+    "moves": 6,
+    "setupCommutator": "[B' R' U L: [F', E]]",
+    "setupAlgorithm": "B' R' U L F' E F E' L' U' R B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KJFR",
+    "inverse": "MUAG"
+  },
+  "GMWE": {
+    "algorithm": "S D M S D' M'",
+    "moves": 6,
+    "setupCommutator": "[D' B2 D2 L2: [U, S]]",
+    "setupAlgorithm": "D' B2 D2 L2 U S U' S' L2 D2 B2 D",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QMDG",
+    "inverse": "EWMG"
+  },
+  "GUMW": {
+    "algorithm": "S D M S' D' M'",
+    "moves": 6,
+    "setupCommutator": "[B' L' D R: [F', E']]",
+    "setupAlgorithm": "B' L' D R F' E' F E R' D' L B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "FJNK",
+    "inverse": "WMUG"
+  },
+  "HUNA": {
+    "algorithm": "B M2 B M' B2 M'",
+    "moves": 6,
+    "setupCommutator": "[L2 U' R' U: [F', M]]",
+    "setupAlgorithm": "L2 U' R' U F' M F M' U' R U L2",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QPLK",
+    "inverse": "ANUH"
+  },
+  "HUWN": {
+    "algorithm": "M' B2 M' B M2 B",
+    "moves": 6,
+    "setupCommutator": "[D L' D R2: [F', M']]",
+    "setupAlgorithm": "D L' D R2 F' M' F M R2 D' L D'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KWLP",
+    "inverse": "NWUH"
+  },
+  "HWNF": {
+    "algorithm": "B E' M' B' E M",
+    "moves": 6,
+    "setupCommutator": "[R' U' F L: [M, U]]",
+    "setupAlgorithm": "R' U' F L M U M' U' L' F' U R",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "BEWQ",
+    "inverse": "FNWH"
+  },
+  "HWUN": {
+    "algorithm": "B M2 B M B2 M",
+    "moves": 6,
+    "setupCommutator": "[D' L' D R2: [F', M']]",
+    "setupAlgorithm": "D' L' D R2 F' M' F M R2 D' L D",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KWLP",
+    "inverse": "NUWH"
+  },
+  "JAUR": {
+    "algorithm": "M B' E M B E'",
+    "moves": 6,
+    "setupCommutator": "[B L2 B2 U2: [F', M]]",
+    "setupAlgorithm": "B L2 B2 U2 F' M F M' U2 B2 L2 B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QPLK",
+    "inverse": "RUAJ"
+  },
+  "JWLT": {
+    "algorithm": "M' B E M B' E",
+    "moves": 6,
+    "setupCommutator": "[B' D2 B2 R2: [E', F]]",
+    "setupAlgorithm": "B' D2 B2 R2 E' F E F' R2 B2 D2 B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "TPLK",
+    "inverse": "TLWJ"
+  },
+  "LAUT": {
+    "algorithm": "M B E' M B' E",
+    "moves": 6,
+    "setupCommutator": "[B L D2 R2: [M, U]]",
+    "setupAlgorithm": "B L D2 R2 M U M' U' R2 D2 L' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "BEWQ",
+    "inverse": "TUAL"
+  },
+  "LWJR": {
+    "algorithm": "M' B' E' M B E'",
+    "moves": 6,
+    "setupCommutator": "[B D2 B2 L2: [E, F']]",
+    "setupAlgorithm": "B D2 B2 L2 E F' E' F L2 B2 D2 B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "RFJK",
+    "inverse": "RJWL"
+  },
+  "MUAG": {
+    "algorithm": "M' D M' S D' S'",
+    "moves": 6,
+    "setupCommutator": "[B' R' U L: [E, F']]",
+    "setupAlgorithm": "B' R' U L E F' E' F L' U' R B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "RFJK",
+    "inverse": "GAUM"
+  },
+  "MWEO": {
+    "algorithm": "M D' M' S D S",
+    "moves": 6,
+    "setupCommutator": "[D B2 D2 R2: [S', U']]",
+    "setupAlgorithm": "D B2 D2 R2 S' U' S U R2 D2 B2 D'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "OBEQ",
+    "inverse": "OEWM"
+  },
+  "NUHA": {
+    "algorithm": "B' M2 B' M' B2 M'",
+    "moves": 6,
+    "setupCommutator": "[L2 U R' U: [M, F']]",
+    "setupAlgorithm": "L2 U R' U M F' M' F U' R U' L2",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KLPQ",
+    "inverse": "AHUN"
+  },
+  "NUWH": {
+    "algorithm": "M' B2 M' B' M2 B'",
+    "moves": 6,
+    "setupCommutator": "[D' L' D R2: [M', F']]",
+    "setupAlgorithm": "D' L' D R2 M' F' M F R2 D' L D",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "PLWK",
+    "inverse": "HWUN"
+  },
+  "NWHP": {
+    "algorithm": "B' E M' B E' M",
+    "moves": 6,
+    "setupCommutator": "[L U F' L': [B', M']]",
+    "setupAlgorithm": "L U F' L' B' M' B M L F U' L'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "RNWQ",
+    "inverse": "PHWN"
+  },
+  "NWUH": {
+    "algorithm": "B' M2 B' M B2 M",
+    "moves": 6,
+    "setupCommutator": "[D L' D R2: [M', F']]",
+    "setupAlgorithm": "D L' D R2 M' F' M F R2 D' L D'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "PLWK",
+    "inverse": "HUWN"
+  },
+  "OAEW": {
+    "algorithm": "M D M S' D' S",
+    "moves": 6,
+    "setupCommutator": "[B' U' L B: [U, S']]",
+    "setupAlgorithm": "B' U' L B U S' U' S B' L' U B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "DMVQ",
+    "inverse": "WEAO"
+  },
+  "OAUE": {
+    "algorithm": "S' D' M S D M",
+    "moves": 6,
+    "setupCommutator": "[B L U' R': [F, E']]",
+    "setupAlgorithm": "B L U' R' F E' F' E R U L' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KLPT",
+    "inverse": "EUAO"
+  },
+  "OEWM": {
+    "algorithm": "S' D' M S' D M'",
+    "moves": 6,
+    "setupCommutator": "[D B2 D2 R2: [U', S']]",
+    "setupAlgorithm": "D B2 D2 R2 U' S' U S R2 D2 B2 D'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QEBO",
+    "inverse": "MWEO"
+  },
+  "OUEW": {
+    "algorithm": "S' D' M S D M'",
+    "moves": 6,
+    "setupCommutator": "[B R D' L': [F, E]]",
+    "setupAlgorithm": "B R D' L' F E F' E' L D R' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "PLHK",
+    "inverse": "WEUO"
+  },
+  "PHWN": {
+    "algorithm": "E M' B' E' M B",
+    "moves": 6,
+    "setupCommutator": "[L U F' L': [M', B']]",
+    "setupAlgorithm": "L U F' L' M' B' M B L F U' L'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QWNR",
+    "inverse": "NWHP"
+  },
+  "PWFA": {
+    "algorithm": "M' F2 M' F M2 F",
+    "moves": 6,
+    "setupCommutator": "[L2 U R U': [M', B]]",
+    "setupAlgorithm": "L2 U R U' M' B M B' U R' U' L2",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QWHT",
+    "inverse": "AFWP"
+  },
+  "RAJW": {
+    "algorithm": "E B' E' M' B M",
+    "moves": 6,
+    "setupCommutator": "[B D2 B2 L2: [E', F']]",
+    "setupAlgorithm": "B D2 B2 L2 E' F' E F L2 B2 D2 B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KNJF",
+    "inverse": "WJAR"
+  },
+  "RJWL": {
+    "algorithm": "E B' E M' B M",
+    "moves": 6,
+    "setupCommutator": "[B D2 B2 L2: [F', E]]",
+    "setupAlgorithm": "B D2 B2 L2 F' E F E' L2 B2 D2 B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KJFR",
+    "inverse": "LWJR"
+  },
+  "RUAJ": {
+    "algorithm": "E B' E' M' B M'",
+    "moves": 6,
+    "setupCommutator": "[B L2 B2 U2: [M, F']]",
+    "setupAlgorithm": "B L2 B2 U2 M F' M' F U2 B2 L2 B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KLPQ",
+    "inverse": "JAUR"
+  },
+  "RUJW": {
+    "algorithm": "M' B E M' B' E'",
+    "moves": 6,
+    "setupCommutator": "[B R D2 R2: [M, D]]",
+    "setupAlgorithm": "B R D2 R2 M D M' D' R2 D2 R' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KWVG",
+    "inverse": "WJUR"
+  },
+  "TALW": {
+    "algorithm": "E' B E M' B' M",
+    "moves": 6,
+    "setupCommutator": "[B' D2 B2 R2: [E, F]]",
+    "setupAlgorithm": "B' D2 B2 R2 E F E' F' R2 B2 D2 B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KHLP",
+    "inverse": "WLAT"
+  },
+  "TLWJ": {
+    "algorithm": "E' B E' M' B' M",
+    "moves": 6,
+    "setupCommutator": "[B' D2 B2 R2: [F, E']]",
+    "setupAlgorithm": "B' D2 B2 R2 F E' F' E R2 B2 D2 B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KLPT",
+    "inverse": "JWLT"
+  },
+  "TUAL": {
+    "algorithm": "E' B E M' B' M'",
+    "moves": 6,
+    "setupCommutator": "[B L D2 R2: [U, M]]",
+    "setupAlgorithm": "B L D2 R2 U M U' M' R2 D2 L' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QWEB",
+    "inverse": "LAUT"
+  },
+  "TULW": {
+    "algorithm": "M' B' E' M' B E",
+    "moves": 6,
+    "setupCommutator": "[B L2 F2 D2: [B', M']]",
+    "setupAlgorithm": "B L2 F2 D2 B' M' B M D2 F2 L2 B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "RNWQ",
+    "inverse": "WLUT"
+  },
+  "UBWD": {
+    "algorithm": "U' M2 U' M' U2 M'",
+    "moves": 6,
+    "setupCommutator": "[F L F' R2: [D, M]]",
+    "setupAlgorithm": "F L F' R2 D M D' M' R2 F L' F'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "GVWK",
+    "inverse": "DWBU"
+  },
+  "UDWB": {
+    "algorithm": "U M2 U M' U2 M'",
+    "moves": 6,
+    "setupCommutator": "[F' L F' R2: [M, D]]",
+    "setupAlgorithm": "F' L F' R2 M D M' D' R2 F L' F",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KWVG",
+    "inverse": "BWDU"
+  },
+  "UVAX": {
+    "algorithm": "M' D2 M' D M2 D",
+    "moves": 6,
+    "setupCommutator": "[F L' F R2: [U', M']]",
+    "setupAlgorithm": "F L' F R2 U' M' U M R2 F' L F'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KDMQ",
+    "inverse": "XAVU"
+  },
+  "UXAV": {
+    "algorithm": "M' D2 M' D' M2 D'",
+    "moves": 6,
+    "setupCommutator": "[F' L' F R2: [M', U']]",
+    "setupAlgorithm": "F' L' F R2 M' U' M U R2 F' L F",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QMDK",
+    "inverse": "VAXU"
+  },
+  "VAWX": {
+    "algorithm": "M D2 M D M2 D",
+    "moves": 6,
+    "setupCommutator": "[B L B' R2: [M, U]]",
+    "setupAlgorithm": "B L B' R2 M U M' U' R2 B L' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "BEWQ",
+    "inverse": "XWAV"
+  },
+  "VAXU": {
+    "algorithm": "D M2 D M D2 M",
+    "moves": 6,
+    "setupCommutator": "[F' L' F R2: [U', M']]",
+    "setupAlgorithm": "F' L' F R2 U' M' U M R2 F' L F",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KDMQ",
+    "inverse": "UXAV"
+  },
+  "VWAX": {
+    "algorithm": "D M2 D M' D2 M'",
+    "moves": 6,
+    "setupCommutator": "[B' L B' R2: [M, U]]",
+    "setupAlgorithm": "B' L B' R2 M U M' U' R2 B L' B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "BEWQ",
+    "inverse": "XAWV"
+  },
+  "VWXB": {
+    "algorithm": "D M S D' M' S'",
+    "moves": 6,
+    "setupCommutator": "[L' F' L U: [D, M]]",
+    "setupAlgorithm": "L' F' L U D M D' M' U' L' F L",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "GVWK",
+    "inverse": "BXWV"
+  },
+  "WEAO": {
+    "algorithm": "S' D M' S D' M'",
+    "moves": 6,
+    "setupCommutator": "[B' U' L B: [S', U]]",
+    "setupAlgorithm": "B' U' L B S' U S U' B' L' U B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QVMD",
+    "inverse": "OAEW"
+  },
+  "WEUO": {
+    "algorithm": "M D' M' S' D S",
+    "moves": 6,
+    "setupCommutator": "[B R D' L': [E, F]]",
+    "setupAlgorithm": "B R D' L' E F E' F' L D R' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KHLP",
+    "inverse": "OUEW"
+  },
+  "WJAR": {
+    "algorithm": "M' B' E M B E'",
+    "moves": 6,
+    "setupCommutator": "[B D2 B2 L2: [F', E']]",
+    "setupAlgorithm": "B D2 B2 L2 F' E' F E L2 B2 D2 B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "FJNK",
+    "inverse": "RAJW"
+  },
+  "WJUR": {
+    "algorithm": "E B E' M B' M",
+    "moves": 6,
+    "setupCommutator": "[B R D2 R2: [D, M]]",
+    "setupAlgorithm": "B R D2 R2 D M D' M' R2 D2 R' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "GVWK",
+    "inverse": "RUJW"
+  },
+  "WLAT": {
+    "algorithm": "M' B E' M B' E",
+    "moves": 6,
+    "setupCommutator": "[B' D2 B2 R2: [F, E]]",
+    "setupAlgorithm": "B' D2 B2 R2 F E F' E' R2 B2 D2 B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "PLHK",
+    "inverse": "TALW"
+  },
+  "WLUT": {
+    "algorithm": "E' B' E M B M",
+    "moves": 6,
+    "setupCommutator": "[B L2 F2 D2: [M', B']]",
+    "setupAlgorithm": "B L2 F2 D2 M' B' M B D2 F2 L2 B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QWNR",
+    "inverse": "TULW"
+  },
+  "WMAG": {
+    "algorithm": "S D' M' S' D M'",
+    "moves": 6,
+    "setupCommutator": "[B U R' B': [S, U']]",
+    "setupAlgorithm": "B U R' B' S U' S' U B R U' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QXEB",
+    "inverse": "GAMW"
+  },
+  "WMUG": {
+    "algorithm": "M D M' S D' S'",
+    "moves": 6,
+    "setupCommutator": "[B' L' D R: [E', F']]",
+    "setupAlgorithm": "B' L' D R E' F' E F R' D' L B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "KNJF",
+    "inverse": "GUMW"
+  },
+  "XAVU": {
+    "algorithm": "D' M2 D' M D2 M",
+    "moves": 6,
+    "setupCommutator": "[F L' F R2: [M', U']]",
+    "setupAlgorithm": "F L' F R2 M' U' M U R2 F' L F'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QMDK",
+    "inverse": "UVAX"
+  },
+  "XAWV": {
+    "algorithm": "M D2 M D' M2 D'",
+    "moves": 6,
+    "setupCommutator": "[B' L B' R2: [U, M]]",
+    "setupAlgorithm": "B' L B' R2 U M U' M' R2 B L' B",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QWEB",
+    "inverse": "VWAX"
+  },
+  "XWAV": {
+    "algorithm": "D' M2 D' M' D2 M'",
+    "moves": 6,
+    "setupCommutator": "[B L B' R2: [U, M]]",
+    "setupAlgorithm": "B L B' R2 U M U' M' R2 B L' B'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "QWEB",
+    "inverse": "VAWX"
+  },
+  "XWVD": {
+    "algorithm": "D' M S' D M' S",
+    "moves": 6,
+    "setupCommutator": "[R F R' U': [D', M]]",
+    "setupAlgorithm": "R F R' U' D' M D M' U R F' R'",
+    "setupMoves": 12,
+    "saving": 6,
+    "basealgo": "OXWK",
+    "inverse": "DVWX"
+  },
+  "BAUX": {
+    "algorithm": "D' M S D M S'",
+    "moves": 6,
+    "setupCommutator": "[B L B' U': [U', M']]",
+    "setupAlgorithm": "B L B' U2 M' U M U B L' B'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KDMQ",
+    "inverse": "XUAB"
+  },
+  "BAXW": {
+    "algorithm": "M S D M S' D'",
+    "moves": 6,
+    "setupCommutator": "[F' L' F U: [M, U]]",
+    "setupAlgorithm": "F' L' F U M U M' U2 F' L F",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "BEWQ",
+    "inverse": "WXAB"
+  },
+  "BOWK": {
+    "algorithm": "S D' M D M' S'",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 L2 U': [U', M']]",
+    "setupAlgorithm": "D2 B2 L2 U2 M' U M U L2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KDMQ",
+    "inverse": "KWOB"
+  },
+  "BUXW": {
+    "algorithm": "D' M S D M' S'",
+    "moves": 6,
+    "setupCommutator": "[B R B' D': [D', M]]",
+    "setupAlgorithm": "B R B' D2 M D M' D B R' B'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "OXWK",
+    "inverse": "WXUB"
+  },
+  "BWVD": {
+    "algorithm": "M S' D M' S' D'",
+    "moves": 6,
+    "setupCommutator": "[L' B' L U: [S', U]]",
+    "setupAlgorithm": "L' B' L U S' U S U2 L' B L",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QVMD",
+    "inverse": "DVWB"
+  },
+  "BXWD": {
+    "algorithm": "D' M S' D M' S'",
+    "moves": 6,
+    "setupCommutator": "[R B R' U': [U', S]]",
+    "setupAlgorithm": "R B R' U2 S U S' U R B' R'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "BEXQ",
+    "inverse": "DWXB"
+  },
+  "DAUV": {
+    "algorithm": "D M S' D' M S",
+    "moves": 6,
+    "setupCommutator": "[B' R' B U: [U, M']]",
+    "setupAlgorithm": "B' R' B U2 M' U' M U' B' R B",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KBEQ",
+    "inverse": "VUAD"
+  },
+  "DAVW": {
+    "algorithm": "M S' D' M S D",
+    "moves": 6,
+    "setupCommutator": "[F R F' U': [M, U']]",
+    "setupAlgorithm": "F R F' U' M U' M' U2 F R' F'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "DMWQ",
+    "inverse": "WVAD"
+  },
+  "DGWK": {
+    "algorithm": "S' D M D' M' S",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 R2 U: [U, M']]",
+    "setupAlgorithm": "D2 B2 R2 U2 M' U' M U' R2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KBEQ",
+    "inverse": "KWGD"
+  },
+  "DUVW": {
+    "algorithm": "D M S' D' M' S",
+    "moves": 6,
+    "setupCommutator": "[B' L' B D: [D, M]]",
+    "setupAlgorithm": "B' L' B D2 M D' M' D' B' L B",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "GVWK",
+    "inverse": "WVUD"
+  },
+  "DVWB": {
+    "algorithm": "D M S D' M' S",
+    "moves": 6,
+    "setupCommutator": "[L' B' L U: [U, S']]",
+    "setupAlgorithm": "L' B' L U2 S' U' S U' L' B L",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "DMVQ",
+    "inverse": "BWVD"
+  },
+  "DWXB": {
+    "algorithm": "M S D' M' S D",
+    "moves": 6,
+    "setupCommutator": "[R B R' U': [S, U']]",
+    "setupAlgorithm": "R B R' U' S U' S' U2 R B' R'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QXEB",
+    "inverse": "BXWD"
+  },
+  "EXWQ": {
+    "algorithm": "M S D S' D' S'",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 L2 D: [M, D]]",
+    "setupAlgorithm": "D2 B2 L2 D M D M' D2 L2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KWVG",
+    "inverse": "QWXE"
+  },
+  "FANW": {
+    "algorithm": "B' E' M' B E M",
+    "moves": 6,
+    "setupCommutator": "[D L D' B': [B', M']]",
+    "setupAlgorithm": "D L D' B2 M' B M B D L' D'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "RNWQ",
+    "inverse": "WNAF"
+  },
+  "FNWP": {
+    "algorithm": "B' E M' B E M",
+    "moves": 6,
+    "setupCommutator": "[L D L' F': [F', E']]",
+    "setupAlgorithm": "L D L' F2 E' F E F L D' L'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "FJNK",
+    "inverse": "PWNF"
+  },
+  "FRWQ": {
+    "algorithm": "E' B' M' B E M",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 R2 F': [F', M]]",
+    "setupAlgorithm": "B2 D2 R2 F2 M F M' F R2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QPLK",
+    "inverse": "QWRF"
+  },
+  "FUAN": {
+    "algorithm": "B' E' M' B E M'",
+    "moves": 6,
+    "setupCommutator": "[D R D' F': [F', M]]",
+    "setupAlgorithm": "D R D' F2 M F M' F D R' D'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QPLK",
+    "inverse": "NAUF"
+  },
+  "FUNW": {
+    "algorithm": "E' M' B E M' B'",
+    "moves": 6,
+    "setupCommutator": "[U' R' U F: [M', F]]",
+    "setupAlgorithm": "U' R' U F M' F M F2 U' R U",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "FJWK",
+    "inverse": "WNUF"
+  },
+  "FWHP": {
+    "algorithm": "E M' B E M B'",
+    "moves": 6,
+    "setupCommutator": "[R' D' R F: [E, F]]",
+    "setupAlgorithm": "R' D' R F E F E' F2 R' D R",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KHLP",
+    "inverse": "PHWF"
+  },
+  "GMWO": {
+    "algorithm": "M D' M' S D S'",
+    "moves": 6,
+    "setupCommutator": "[R D L' F': [F', E']]",
+    "setupAlgorithm": "R D L' F2 E' F E F L D' R'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "FJNK",
+    "inverse": "OWMG"
+  },
+  "GWEO": {
+    "algorithm": "S' D M S D' M'",
+    "moves": 6,
+    "setupCommutator": "[L' D' R F: [E, F]]",
+    "setupAlgorithm": "L' D' R F E F E' F2 R' D L",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KHLP",
+    "inverse": "OEWG"
+  },
+  "HAUP": {
+    "algorithm": "E M B E' M B'",
+    "moves": 6,
+    "setupCommutator": "[D' L' D F: [M, F]]",
+    "setupAlgorithm": "D' L' D F M F M' F2 D' L D",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KJFQ",
+    "inverse": "PUAH"
+  },
+  "HLWQ": {
+    "algorithm": "E' B M' B' E M",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 R2 F: [F, M]]",
+    "setupAlgorithm": "B2 D2 R2 F2 M F' M' F' R2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QFJK",
+    "inverse": "QWLH"
+  },
+  "JNWK": {
+    "algorithm": "E' M' B E B' E",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 R2 B: [M', B]]",
+    "setupAlgorithm": "B2 D2 R2 B M' B M B2 R2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QWHT",
+    "inverse": "KWNJ"
+  },
+  "KFRQ": {
+    "algorithm": "E M B E' B' E'",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 R2 F': [M', F']]",
+    "setupAlgorithm": "B2 D2 R2 F' M' F' M F2 R2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "PLWK",
+    "inverse": "QRFK"
+  },
+  "KGDQ": {
+    "algorithm": "S D' S D M S'",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 R2 U: [U, M]]",
+    "setupAlgorithm": "D2 B2 R2 U2 M U' M' U' R2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QWEB",
+    "inverse": "QDGK"
+  },
+  "KOBQ": {
+    "algorithm": "S' D S' D' M S",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 L2 U': [U', M]]",
+    "setupAlgorithm": "D2 B2 L2 U2 M U M' U L2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QWMD",
+    "inverse": "QBOK"
+  },
+  "KPTQ": {
+    "algorithm": "E' M B' E B E",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 L2 F: [M', F]]",
+    "setupAlgorithm": "B2 D2 L2 F M' F M F2 L2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "FJWK",
+    "inverse": "QTPK"
+  },
+  "KWEX": {
+    "algorithm": "M S' D' M' D S",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 R2 U': [M', U']]",
+    "setupAlgorithm": "D2 B2 R2 U' M' U' M U2 R2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QMDK",
+    "inverse": "XEWK"
+  },
+  "KWGD": {
+    "algorithm": "M S' D M' D' S",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 R2 U: [M', U]]",
+    "setupAlgorithm": "D2 B2 R2 U M' U M U2 R2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QEBK",
+    "inverse": "DGWK"
+  },
+  "KWHL": {
+    "algorithm": "E B' E B E' M",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 L2 B': [B', M']]",
+    "setupAlgorithm": "B2 D2 L2 B2 M' B M B L2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "RNWQ",
+    "inverse": "LHWK"
+  },
+  "KWMV": {
+    "algorithm": "M S D M' D' S'",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 L2 U: [M', U]]",
+    "setupAlgorithm": "D2 B2 L2 U M' U M U2 L2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QEBK",
+    "inverse": "VMWK"
+  },
+  "KWNJ": {
+    "algorithm": "E' B E' B' E M",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 R2 B: [B, M']]",
+    "setupAlgorithm": "B2 D2 R2 B2 M' B' M B' R2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "THWQ",
+    "inverse": "JNWK"
+  },
+  "KWOB": {
+    "algorithm": "M S D' M' D S'",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 L2 U': [M', U']]",
+    "setupAlgorithm": "D2 B2 L2 U' M' U' M U2 L2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QMDK",
+    "inverse": "BOWK"
+  },
+  "LHWK": {
+    "algorithm": "E M' B' E' B E'",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 L2 B': [M', B']]",
+    "setupAlgorithm": "B2 D2 L2 B' M' B' M B2 L2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QWNR",
+    "inverse": "KWHL"
+  },
+  "MVWQ": {
+    "algorithm": "M S' D' S D S",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 R2 D': [M, D']]",
+    "setupAlgorithm": "D2 B2 R2 D' M D' M' D2 R2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KWXO",
+    "inverse": "QWVM"
+  },
+  "NAUF": {
+    "algorithm": "E' M B' E M B",
+    "moves": 6,
+    "setupCommutator": "[D R D' F': [M, F']]",
+    "setupAlgorithm": "D R D' F' M F' M' F2 D R' D'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KLPQ",
+    "inverse": "FUAN"
+  },
+  "NJWQ": {
+    "algorithm": "E B' M' B E' M",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 L2 F': [F', M]]",
+    "setupAlgorithm": "B2 D2 L2 F2 M F M' F L2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QPLK",
+    "inverse": "QWJN"
+  },
+  "OEWG": {
+    "algorithm": "M D M' S' D' S",
+    "moves": 6,
+    "setupCommutator": "[L' D' R F: [F, E]]",
+    "setupAlgorithm": "L' D' R F2 E F' E' F' R' D L",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "PLHK",
+    "inverse": "GWEO"
+  },
+  "OWMG": {
+    "algorithm": "S D' M S' D M'",
+    "moves": 6,
+    "setupCommutator": "[R D L' F': [E', F']]",
+    "setupAlgorithm": "R D L' F' E' F' E F2 L D' R'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KNJF",
+    "inverse": "GMWO"
+  },
+  "PAHW": {
+    "algorithm": "B E M' B' E' M",
+    "moves": 6,
+    "setupCommutator": "[D' R' D B: [B, M']]",
+    "setupAlgorithm": "D' R' D B2 M' B' M B' D' R D",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "THWQ",
+    "inverse": "WHAP"
+  },
+  "PHWF": {
+    "algorithm": "B E' M' B' E' M",
+    "moves": 6,
+    "setupCommutator": "[R' D' R F: [F, E]]",
+    "setupAlgorithm": "R' D' R F2 E F' E' F' R' D R",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "PLHK",
+    "inverse": "FWHP"
+  },
+  "PTWQ": {
+    "algorithm": "E B M' B' E' M",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 L2 F: [F, M]]",
+    "setupAlgorithm": "B2 D2 L2 F2 M F' M' F' L2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QFJK",
+    "inverse": "QWTP"
+  },
+  "PUAH": {
+    "algorithm": "B E M' B' E' M'",
+    "moves": 6,
+    "setupCommutator": "[D' L' D F: [F, M]]",
+    "setupAlgorithm": "D' L' D F2 M F' M' F' D' L D",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QFJK",
+    "inverse": "HAUP"
+  },
+  "PUHW": {
+    "algorithm": "E M' B' E' M' B",
+    "moves": 6,
+    "setupCommutator": "[U L U' F': [M', F']]",
+    "setupAlgorithm": "U L U' F' M' F' M F2 U L' U'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "PLWK",
+    "inverse": "WHUP"
+  },
+  "PWNF": {
+    "algorithm": "E' M' B' E' M B",
+    "moves": 6,
+    "setupCommutator": "[L D L' F': [E', F']]",
+    "setupAlgorithm": "L D L' F' E' F' E F2 L D' L'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KNJF",
+    "inverse": "FNWP"
+  },
+  "QBOK": {
+    "algorithm": "M' S' D S D' S",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 L2 U': [M, U']]",
+    "setupAlgorithm": "D2 B2 L2 U' M U' M' U2 L2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "DMWQ",
+    "inverse": "KOBQ"
+  },
+  "QDGK": {
+    "algorithm": "M' S D' S' D S'",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 R2 U: [M, U]]",
+    "setupAlgorithm": "D2 B2 R2 U M U M' U2 R2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "BEWQ",
+    "inverse": "KGDQ"
+  },
+  "QRFK": {
+    "algorithm": "E B E B' E' M'",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 R2 F': [F', M']]",
+    "setupAlgorithm": "B2 D2 R2 F2 M' F M F R2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KWLP",
+    "inverse": "KFRQ"
+  },
+  "QTPK": {
+    "algorithm": "E' B' E' B E M'",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 L2 F: [F, M']]",
+    "setupAlgorithm": "B2 D2 L2 F2 M' F' M F' L2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KWJF",
+    "inverse": "KPTQ"
+  },
+  "QWJN": {
+    "algorithm": "E M' B' M B E'",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 L2 F': [M, F']]",
+    "setupAlgorithm": "B2 D2 L2 F' M F' M' F2 L2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KLPQ",
+    "inverse": "NJWQ"
+  },
+  "QWLH": {
+    "algorithm": "E' M' B M B' E",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 R2 F: [M, F]]",
+    "setupAlgorithm": "B2 D2 R2 F M F M' F2 R2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KJFQ",
+    "inverse": "HLWQ"
+  },
+  "QWRF": {
+    "algorithm": "E' M' B' M B E",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 R2 F': [M, F']]",
+    "setupAlgorithm": "B2 D2 R2 F' M F' M' F2 R2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KLPQ",
+    "inverse": "FRWQ"
+  },
+  "QWTP": {
+    "algorithm": "E M' B M B' E'",
+    "moves": 6,
+    "setupCommutator": "[B2 D2 L2 F: [M, F]]",
+    "setupAlgorithm": "B2 D2 L2 F M F M' F2 L2 D2 B2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KJFQ",
+    "inverse": "PTWQ"
+  },
+  "QWVM": {
+    "algorithm": "S' D' S' D M' S",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 R2 D': [D', M]]",
+    "setupAlgorithm": "D2 B2 R2 D2 M D M' D R2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "OXWK",
+    "inverse": "MVWQ"
+  },
+  "QWXE": {
+    "algorithm": "S D S D' M' S'",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 L2 D: [D, M]]",
+    "setupAlgorithm": "D2 B2 L2 D2 M D' M' D' L2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "GVWK",
+    "inverse": "EXWQ"
+  },
+  "RJWT": {
+    "algorithm": "M' B E M B' E'",
+    "moves": 6,
+    "setupCommutator": "[R' B' L U: [U, S']]",
+    "setupAlgorithm": "R' B' L U2 S' U' S U' L' B R",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "DMVQ",
+    "inverse": "TWJR"
+  },
+  "RWLT": {
+    "algorithm": "E' B' E M' B M",
+    "moves": 6,
+    "setupCommutator": "[L B R' U': [S, U']]",
+    "setupAlgorithm": "L B R' U' S U' S' U2 R B' L'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QXEB",
+    "inverse": "TLWR"
+  },
+  "TLWR": {
+    "algorithm": "M' B' E' M B E",
+    "moves": 6,
+    "setupCommutator": "[L B R' U': [U', S]]",
+    "setupAlgorithm": "L B R' U2 S U S' U R B' L'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "BEXQ",
+    "inverse": "RWLT"
+  },
+  "TWJR": {
+    "algorithm": "E B E' M' B' M",
+    "moves": 6,
+    "setupCommutator": "[R' B' L U: [S', U]]",
+    "setupAlgorithm": "R' B' L U S' U S U2 L' B R",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QVMD",
+    "inverse": "RJWT"
+  },
+  "VMWK": {
+    "algorithm": "S D M D' M' S'",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 L2 U: [U, M']]",
+    "setupAlgorithm": "D2 B2 L2 U2 M' U' M U' L2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KBEQ",
+    "inverse": "KWMV"
+  },
+  "VUAD": {
+    "algorithm": "M' S' D M' S D'",
+    "moves": 6,
+    "setupCommutator": "[B' R' B U: [M', U]]",
+    "setupAlgorithm": "B' R' B U M' U M U2 B' R B",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QEBK",
+    "inverse": "DAUV"
+  },
+  "WHAP": {
+    "algorithm": "E M' B E' M B'",
+    "moves": 6,
+    "setupCommutator": "[D' R' D B: [M', B]]",
+    "setupAlgorithm": "D' R' D B M' B M B2 D' R D",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QWHT",
+    "inverse": "PAHW"
+  },
+  "WHUP": {
+    "algorithm": "B' E M B E' M",
+    "moves": 6,
+    "setupCommutator": "[U L U' F': [F', M']]",
+    "setupAlgorithm": "U L U' F2 M' F M F U L' U'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KWLP",
+    "inverse": "PUHW"
+  },
+  "WNAF": {
+    "algorithm": "E' M' B' E M B",
+    "moves": 6,
+    "setupCommutator": "[D L D' B': [M', B']]",
+    "setupAlgorithm": "D L D' B' M' B' M B2 D L' D'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QWNR",
+    "inverse": "FANW"
+  },
+  "WNUF": {
+    "algorithm": "B E' M B' E M",
+    "moves": 6,
+    "setupCommutator": "[U' R' U F: [F, M']]",
+    "setupAlgorithm": "U' R' U F2 M' F' M F' U' R U",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KWJF",
+    "inverse": "FUNW"
+  },
+  "WVAD": {
+    "algorithm": "D' M' S' D M' S",
+    "moves": 6,
+    "setupCommutator": "[F R F' U': [U', M]]",
+    "setupAlgorithm": "F R F' U2 M U M' U F R' F'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QWMD",
+    "inverse": "DAVW"
+  },
+  "WVUD": {
+    "algorithm": "M S' D M' S D'",
+    "moves": 6,
+    "setupCommutator": "[B' L' B D: [M, D]]",
+    "setupAlgorithm": "B' L' B D M D M' D2 B' L B",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KWVG",
+    "inverse": "DUVW"
+  },
+  "WXAB": {
+    "algorithm": "D M' S D' M' S'",
+    "moves": 6,
+    "setupCommutator": "[F' L' F U: [U, M]]",
+    "setupAlgorithm": "F' L' F U2 M U' M' U' F' L F",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QWEB",
+    "inverse": "BAXW"
+  },
+  "WXUB": {
+    "algorithm": "M S D' M' S' D",
+    "moves": 6,
+    "setupCommutator": "[B R B' D': [M, D']]",
+    "setupAlgorithm": "B R B' D' M D' M' D2 B R' B'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KWXO",
+    "inverse": "BUXW"
+  },
+  "XEWK": {
+    "algorithm": "S' D' M D M' S",
+    "moves": 6,
+    "setupCommutator": "[D2 B2 R2 U': [U', M']]",
+    "setupAlgorithm": "D2 B2 R2 U2 M' U M U R2 B2 D2",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "KDMQ",
+    "inverse": "KWEX"
+  },
+  "XUAB": {
+    "algorithm": "M' S D' M' S' D",
+    "moves": 6,
+    "setupCommutator": "[B L B' U': [M', U']]",
+    "setupAlgorithm": "B L B' U' M' U' M U2 B L' B'",
+    "setupMoves": 11,
+    "saving": 5,
+    "basealgo": "QMDK",
+    "inverse": "BAUX"
+  },
+  "BONK": {
+    "algorithm": "F' R' E R E' F",
+    "moves": 6,
+    "setupCommutator": "[F' D' U: [E', F']]",
+    "setupAlgorithm": "F' D' U E' F' E F U' D F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KNJF",
+    "inverse": "KNOB"
+  },
+  "DGHK": {
+    "algorithm": "F L E' L' E F'",
+    "moves": 6,
+    "setupCommutator": "[F D U': [E, F]]",
+    "setupAlgorithm": "F D U' E F E' F' U D' F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KHLP",
+    "inverse": "KHGD"
+  },
+  "EXNR": {
+    "algorithm": "F' E L E' L' F",
+    "moves": 6,
+    "setupCommutator": "[R' B' L2: [S, U]]",
+    "setupAlgorithm": "R' B' L2 S U S' U' L2 B R",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "GDMQ",
+    "inverse": "RNXE"
+  },
+  "EXOR": {
+    "algorithm": "F' L' S L F S'",
+    "moves": 6,
+    "setupCommutator": "[B F2 U': [D, M]]",
+    "setupAlgorithm": "B F2 U' D M D' M' U F2 B'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "GVWK",
+    "inverse": "ROXE"
+  },
+  "FRXQ": {
+    "algorithm": "U' L' S' L S U",
+    "moves": 6,
+    "setupCommutator": "[U' B' F: [S, U']]",
+    "setupAlgorithm": "U' B' F S U' S' U F' B U",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QXEB",
+    "inverse": "QXRF"
+  },
+  "GDWQ": {
+    "algorithm": "M S D' S D S'",
+    "moves": 6,
+    "setupCommutator": "[B R' B': [S, U]]",
+    "setupAlgorithm": "B R' B' S U S' U' B R B'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "GDMQ",
+    "inverse": "QWDG"
+  },
+  "GFRN": {
+    "algorithm": "U L' E L U' E'",
+    "moves": 6,
+    "setupCommutator": "[D L2 R2: [E, F]]",
+    "setupAlgorithm": "D L2 R2 E F E' F' R2 L2 D'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KHLP",
+    "inverse": "NRFG"
+  },
+  "GFRQ": {
+    "algorithm": "U S' L S L' U'",
+    "moves": 6,
+    "setupCommutator": "[U B' F: [U, S]]",
+    "setupAlgorithm": "U B' F U S U' S' F' B U'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QMDG",
+    "inverse": "QRFG"
+  },
+  "GHLQ": {
+    "algorithm": "U S' L' S L U'",
+    "moves": 6,
+    "setupCommutator": "[L U' B': [S, U]]",
+    "setupAlgorithm": "L U' B' S U S' U' B U L'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "GDMQ",
+    "inverse": "QLHG"
+  },
+  "GTHL": {
+    "algorithm": "U E L E' L' U'",
+    "moves": 6,
+    "setupCommutator": "[D L2 R2: [F', E]]",
+    "setupAlgorithm": "D L2 R2 F' E F E' R2 L2 D'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KJFR",
+    "inverse": "LHTG"
+  },
+  "GVHL": {
+    "algorithm": "U L' S L S' U'",
+    "moves": 6,
+    "setupCommutator": "[R D L2: [F', E]]",
+    "setupAlgorithm": "R D L2 F' E F E' L2 D' R'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KJFR",
+    "inverse": "LHVG"
+  },
+  "HLXQ": {
+    "algorithm": "U' L S' L' S U",
+    "moves": 6,
+    "setupCommutator": "[L' U F: [U', S]]",
+    "setupAlgorithm": "L' U F U' S U S' F' U' L",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "BEXQ",
+    "inverse": "QXLH"
+  },
+  "HTPO": {
+    "algorithm": "U' E' R E R' U",
+    "moves": 6,
+    "setupCommutator": "[D' L2 R2: [F', E']]",
+    "setupAlgorithm": "D' L2 R2 F' E' F E R2 L2 D",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "FJNK",
+    "inverse": "OPTH"
+  },
+  "JNRO": {
+    "algorithm": "U' R' E' R U E",
+    "moves": 6,
+    "setupCommutator": "[D U2 F': [B, M']]",
+    "setupAlgorithm": "D U2 F' B M' B' M F U2 D'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "THWQ",
+    "inverse": "ORNJ"
+  },
+  "JNXO": {
+    "algorithm": "U' S' R S R' U",
+    "moves": 6,
+    "setupCommutator": "[L' D' R2: [E', F]]",
+    "setupAlgorithm": "L' D' R2 E' F E F' R2 D L",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "TPLK",
+    "inverse": "OXNJ"
+  },
+  "KEXQ": {
+    "algorithm": "S D S' D' M S'",
+    "moves": 6,
+    "setupCommutator": "[F' R F: [U', S]]",
+    "setupAlgorithm": "F' R F U' S U S' F' R' F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "BEXQ",
+    "inverse": "QXEK"
+  },
+  "KEXR": {
+    "algorithm": "F' L E' L' E F",
+    "moves": 6,
+    "setupCommutator": "[F' D U': [E, F]]",
+    "setupAlgorithm": "F' D U' E F E' F' U D' F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KHLP",
+    "inverse": "RXEK"
+  },
+  "KGDR": {
+    "algorithm": "F' L' E' L E F",
+    "moves": 6,
+    "setupCommutator": "[F' D U': [E, F']]",
+    "setupAlgorithm": "F' D U' E F' E' F U D' F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "RFJK",
+    "inverse": "RDGK"
+  },
+  "KHEX": {
+    "algorithm": "F E' L' E L F'",
+    "moves": 6,
+    "setupCommutator": "[F D U': [F', E]]",
+    "setupAlgorithm": "F D U' F' E F E' U D' F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KJFR",
+    "inverse": "XEHK"
+  },
+  "KHGD": {
+    "algorithm": "F E' L E L' F'",
+    "moves": 6,
+    "setupCommutator": "[F D U': [F, E]]",
+    "setupAlgorithm": "F D U' F E F' E' U D' F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "PLHK",
+    "inverse": "DGHK"
+  },
+  "KHLQ": {
+    "algorithm": "E M B' E B E'",
+    "moves": 6,
+    "setupCommutator": "[U R' U': [E, F]]",
+    "setupAlgorithm": "U R' U' E F E' F' U R U'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KHLP",
+    "inverse": "QLHK"
+  },
+  "KMVQ": {
+    "algorithm": "S' D' S D M S",
+    "moves": 6,
+    "setupCommutator": "[F L' F': [U, S']]",
+    "setupAlgorithm": "F L' F' U S' U' S F L F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "DMVQ",
+    "inverse": "QVMK"
+  },
+  "KMVT": {
+    "algorithm": "F R' E R E' F'",
+    "moves": 6,
+    "setupCommutator": "[F D' U: [E', F']]",
+    "setupAlgorithm": "F D' U E' F' E F U' D F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KNJF",
+    "inverse": "TVMK"
+  },
+  "KNJQ": {
+    "algorithm": "E' M B E' B' E",
+    "moves": 6,
+    "setupCommutator": "[U' L U: [E', F']]",
+    "setupAlgorithm": "U' L U E' F' E F U' L' U",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KNJF",
+    "inverse": "QJNK"
+  },
+  "KNMV": {
+    "algorithm": "F' E R E' R' F",
+    "moves": 6,
+    "setupCommutator": "[F' D' U: [F, E']]",
+    "setupAlgorithm": "F' D' U F E' F' E U' D F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KLPT",
+    "inverse": "VMNK"
+  },
+  "KNOB": {
+    "algorithm": "F' E R' E' R F",
+    "moves": 6,
+    "setupCommutator": "[F' D' U: [F', E']]",
+    "setupAlgorithm": "F' D' U F' E' F E U' D F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "FJNK",
+    "inverse": "BONK"
+  },
+  "KOBT": {
+    "algorithm": "F R E R' E' F'",
+    "moves": 6,
+    "setupCommutator": "[F D' U: [E', F]]",
+    "setupAlgorithm": "F D' U E' F E F' U' D F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "TPLK",
+    "inverse": "TBOK"
+  },
+  "KWFR": {
+    "algorithm": "E B E' B' E' M",
+    "moves": 6,
+    "setupCommutator": "[D' R D: [F', E]]",
+    "setupAlgorithm": "D' R D F' E F E' D' R' D",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KJFR",
+    "inverse": "RFWK"
+  },
+  "KWPT": {
+    "algorithm": "E' B' E B E M",
+    "moves": 6,
+    "setupCommutator": "[D L' D': [F, E']]",
+    "setupAlgorithm": "D L' D' F E' F' E D L D'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KLPT",
+    "inverse": "TPWK"
+  },
+  "LHTG": {
+    "algorithm": "U L E L' U' E'",
+    "moves": 6,
+    "setupCommutator": "[D L2 R2: [E, F']]",
+    "setupAlgorithm": "D L2 R2 E F' E' F R2 L2 D'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "RFJK",
+    "inverse": "GTHL"
+  },
+  "LHVG": {
+    "algorithm": "U S L' S' L U'",
+    "moves": 6,
+    "setupCommutator": "[R D L2: [E, F']]",
+    "setupAlgorithm": "R D L2 E F' E' F L2 D' R'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "RFJK",
+    "inverse": "GVHL"
+  },
+  "MVGT": {
+    "algorithm": "F R S' R' F' S",
+    "moves": 6,
+    "setupCommutator": "[B L2 R2: [S', U']]",
+    "setupAlgorithm": "B L2 R2 S' U' S U R2 L2 B'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "OBEQ",
+    "inverse": "TGVM"
+  },
+  "MVHT": {
+    "algorithm": "F E' R' E R F'",
+    "moves": 6,
+    "setupCommutator": "[L B R2: [S', U']]",
+    "setupAlgorithm": "L B R2 S' U' S U R2 B' L'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "OBEQ",
+    "inverse": "THVM"
+  },
+  "NJVQ": {
+    "algorithm": "U R' S R S' U'",
+    "moves": 6,
+    "setupCommutator": "[R U' F': [U, S']]",
+    "setupAlgorithm": "R U' F' U S' U' S F U R'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "DMVQ",
+    "inverse": "QVJN"
+  },
+  "NRFG": {
+    "algorithm": "U E L' E' L U'",
+    "moves": 6,
+    "setupCommutator": "[D L2 R2: [F, E]]",
+    "setupAlgorithm": "D L2 R2 F E F' E' R2 L2 D'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "PLHK",
+    "inverse": "GFRN"
+  },
+  "OBWQ": {
+    "algorithm": "M S' D S' D' S",
+    "moves": 6,
+    "setupCommutator": "[B' L B: [S', U']]",
+    "setupAlgorithm": "B' L B S' U' S U B' L' B",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "OBEQ",
+    "inverse": "QWBO"
+  },
+  "ONJQ": {
+    "algorithm": "U' S R S' R' U",
+    "moves": 6,
+    "setupCommutator": "[R' U B: [S', U']]",
+    "setupAlgorithm": "R' U B S' U' S U B' U' R",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "OBEQ",
+    "inverse": "QJNO"
+  },
+  "OPTH": {
+    "algorithm": "U' R E' R' U E",
+    "moves": 6,
+    "setupCommutator": "[D' L2 R2: [E', F']]",
+    "setupAlgorithm": "D' L2 R2 E' F' E F R2 L2 D",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KNJF",
+    "inverse": "HTPO"
+  },
+  "OPTQ": {
+    "algorithm": "U' S R' S' R U",
+    "moves": 6,
+    "setupCommutator": "[U' B F': [U', S']]",
+    "setupAlgorithm": "U' B F' U' S' U S F B' U",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QEBO",
+    "inverse": "QTPO"
+  },
+  "ORNJ": {
+    "algorithm": "U' E' R' E R U",
+    "moves": 6,
+    "setupCommutator": "[D U2 F': [M', B]]",
+    "setupAlgorithm": "D U2 F' M' B M B' F U2 D'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QWHT",
+    "inverse": "JNRO"
+  },
+  "OXNJ": {
+    "algorithm": "U' R S' R' S U",
+    "moves": 6,
+    "setupCommutator": "[L' D' R2: [F, E']]",
+    "setupAlgorithm": "L' D' R2 F E' F' E R2 D L",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KLPT",
+    "inverse": "JNXO"
+  },
+  "PTVQ": {
+    "algorithm": "U R S R' S' U'",
+    "moves": 6,
+    "setupCommutator": "[U B F': [S', U]]",
+    "setupAlgorithm": "U B F' S' U S U' F B' U'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QVMD",
+    "inverse": "QVTP"
+  },
+  "QJNK": {
+    "algorithm": "E' B E B' E M'",
+    "moves": 6,
+    "setupCommutator": "[U' L U: [F', E']]",
+    "setupAlgorithm": "U' L U F' E' F E U' L' U",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "FJNK",
+    "inverse": "KNJQ"
+  },
+  "QJNO": {
+    "algorithm": "U' R S R' S' U",
+    "moves": 6,
+    "setupCommutator": "[R' U B: [U', S']]",
+    "setupAlgorithm": "R' U B U' S' U S B' U' R",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QEBO",
+    "inverse": "ONJQ"
+  },
+  "QLHG": {
+    "algorithm": "U L' S' L S U'",
+    "moves": 6,
+    "setupCommutator": "[L U' B': [U, S]]",
+    "setupAlgorithm": "L U' B' U S U' S' B U L'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QMDG",
+    "inverse": "GHLQ"
+  },
+  "QLHK": {
+    "algorithm": "E B' E' B E' M'",
+    "moves": 6,
+    "setupCommutator": "[U R' U': [F, E]]",
+    "setupAlgorithm": "U R' U' F E F' E' U R U'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "PLHK",
+    "inverse": "KHLQ"
+  },
+  "QRFG": {
+    "algorithm": "U L S' L' S U'",
+    "moves": 6,
+    "setupCommutator": "[U B' F: [S, U]]",
+    "setupAlgorithm": "U B' F S U S' U' F' B U'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "GDMQ",
+    "inverse": "GFRQ"
+  },
+  "QTPO": {
+    "algorithm": "U' R' S R S' U",
+    "moves": 6,
+    "setupCommutator": "[U' B F': [S', U']]",
+    "setupAlgorithm": "U' B F' S' U' S U F B' U",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "OBEQ",
+    "inverse": "OPTQ"
+  },
+  "QVJN": {
+    "algorithm": "U S R' S' R U'",
+    "moves": 6,
+    "setupCommutator": "[R U' F': [S', U]]",
+    "setupAlgorithm": "R U' F' S' U S U' F U R'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QVMD",
+    "inverse": "NJVQ"
+  },
+  "QVMK": {
+    "algorithm": "M' S' D' S' D S",
+    "moves": 6,
+    "setupCommutator": "[F L' F': [S', U]]",
+    "setupAlgorithm": "F L' F' S' U S U' F L F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QVMD",
+    "inverse": "KMVQ"
+  },
+  "QVTP": {
+    "algorithm": "U S R S' R' U'",
+    "moves": 6,
+    "setupCommutator": "[U B F': [U, S']]",
+    "setupAlgorithm": "U B F' U S' U' S F B' U'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "DMVQ",
+    "inverse": "PTVQ"
+  },
+  "QWBO": {
+    "algorithm": "S' D S D' M' S",
+    "moves": 6,
+    "setupCommutator": "[B' L B: [U', S']]",
+    "setupAlgorithm": "B' L B U' S' U S B' L' B",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QEBO",
+    "inverse": "OBWQ"
+  },
+  "QWDG": {
+    "algorithm": "S D' S' D M' S'",
+    "moves": 6,
+    "setupCommutator": "[B R' B': [U, S]]",
+    "setupAlgorithm": "B R' B' U S U' S' B R B'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QMDG",
+    "inverse": "GDWQ"
+  },
+  "QXEK": {
+    "algorithm": "M' S D S D' S'",
+    "moves": 6,
+    "setupCommutator": "[F' R F: [S, U']]",
+    "setupAlgorithm": "F' R F S U' S' U F' R' F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QXEB",
+    "inverse": "KEXQ"
+  },
+  "QXLH": {
+    "algorithm": "U' S' L S L' U",
+    "moves": 6,
+    "setupCommutator": "[L' U F: [S, U']]",
+    "setupAlgorithm": "L' U F S U' S' U F' U' L",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QXEB",
+    "inverse": "HLXQ"
+  },
+  "QXRF": {
+    "algorithm": "U' S' L' S L U",
+    "moves": 6,
+    "setupCommutator": "[U' B' F: [U', S]]",
+    "setupAlgorithm": "U' B' F U' S U S' F' B U",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "BEXQ",
+    "inverse": "FRXQ"
+  },
+  "RDGK": {
+    "algorithm": "F' E' L' E L F",
+    "moves": 6,
+    "setupCommutator": "[F' D U': [F', E]]",
+    "setupAlgorithm": "F' D U' F' E F E' U D' F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KJFR",
+    "inverse": "KGDR"
+  },
+  "RDGV": {
+    "algorithm": "F' L S L' F S'",
+    "moves": 6,
+    "setupCommutator": "[B' L2 R2: [S, U']]",
+    "setupAlgorithm": "B' L2 R2 S U' S' U R2 L2 B",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QXEB",
+    "inverse": "VGDR"
+  },
+  "RFWK": {
+    "algorithm": "E M' B E B' E'",
+    "moves": 6,
+    "setupCommutator": "[D' R D: [E, F']]",
+    "setupAlgorithm": "D' R D E F' E' F D' R' D",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "RFJK",
+    "inverse": "KWFR"
+  },
+  "RNXE": {
+    "algorithm": "F' L E L' E' F",
+    "moves": 6,
+    "setupCommutator": "[R' B' L2: [U, S]]",
+    "setupAlgorithm": "R' B' L2 U S U' S' L2 B R",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QMDG",
+    "inverse": "EXNR"
+  },
+  "ROXE": {
+    "algorithm": "F' S L' S' L F",
+    "moves": 6,
+    "setupCommutator": "[B F2 U': [M, D]]",
+    "setupAlgorithm": "B F2 U' M D M' D' U F2 B'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KWVG",
+    "inverse": "EXOR"
+  },
+  "RXEK": {
+    "algorithm": "F' E' L E L' F",
+    "moves": 6,
+    "setupCommutator": "[F' D U': [F, E]]",
+    "setupAlgorithm": "F' D U' F E F' E' U D' F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "PLHK",
+    "inverse": "KEXR"
+  },
+  "TBOK": {
+    "algorithm": "F E R E' R' F'",
+    "moves": 6,
+    "setupCommutator": "[F D' U: [F, E']]",
+    "setupAlgorithm": "F D' U F E' F' E U' D F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "KLPT",
+    "inverse": "KOBT"
+  },
+  "TBOX": {
+    "algorithm": "F R' S' R F' S",
+    "moves": 6,
+    "setupCommutator": "[B L2 R2: [S', U]]",
+    "setupAlgorithm": "B L2 R2 S' U S U' R2 L2 B'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QVMD",
+    "inverse": "XOBT"
+  },
+  "TGVM": {
+    "algorithm": "F S' R S R' F'",
+    "moves": 6,
+    "setupCommutator": "[B L2 R2: [U', S']]",
+    "setupAlgorithm": "B L2 R2 U' S' U S R2 L2 B'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QEBO",
+    "inverse": "MVGT"
+  },
+  "THVM": {
+    "algorithm": "F R' E' R E F'",
+    "moves": 6,
+    "setupCommutator": "[L B R2: [U', S']]",
+    "setupAlgorithm": "L B R2 U' S' U S R2 B' L'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "QEBO",
+    "inverse": "MVHT"
+  },
+  "TPWK": {
+    "algorithm": "E' M' B' E' B E",
+    "moves": 6,
+    "setupCommutator": "[D L' D': [E', F]]",
+    "setupAlgorithm": "D L' D' E' F E F' D L D'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "TPLK",
+    "inverse": "KWPT"
+  },
+  "TVMK": {
+    "algorithm": "F E R' E' R F'",
+    "moves": 6,
+    "setupCommutator": "[F D' U: [F', E']]",
+    "setupAlgorithm": "F D' U F' E' F E U' D F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "FJNK",
+    "inverse": "KMVT"
+  },
+  "VGDR": {
+    "algorithm": "F' S L S' L' F",
+    "moves": 6,
+    "setupCommutator": "[B' L2 R2: [U', S]]",
+    "setupAlgorithm": "B' L2 R2 U' S U S' R2 L2 B",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "BEXQ",
+    "inverse": "RDGV"
+  },
+  "VMNK": {
+    "algorithm": "F' R E R' E' F",
+    "moves": 6,
+    "setupCommutator": "[F' D' U: [E', F]]",
+    "setupAlgorithm": "F' D' U E' F E F' U' D F",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "TPLK",
+    "inverse": "KNMV"
+  },
+  "XEHK": {
+    "algorithm": "F L' E' L E F'",
+    "moves": 6,
+    "setupCommutator": "[F D U': [E, F']]",
+    "setupAlgorithm": "F D U' E F' E' F U D' F'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "RFJK",
+    "inverse": "KHEX"
+  },
+  "XOBT": {
+    "algorithm": "F S' R' S R F'",
+    "moves": 6,
+    "setupCommutator": "[B L2 R2: [U, S']]",
+    "setupAlgorithm": "B L2 R2 U S' U' S R2 L2 B'",
+    "setupMoves": 10,
+    "saving": 4,
+    "basealgo": "DMVQ",
+    "inverse": "TBOX"
+  },
+  "EBWK": {
+    "algorithm": "M2 U M U' M",
+    "moves": 5,
+    "setupCommutator": "[B2 F2: [U', M']]",
+    "setupAlgorithm": "B2 F2 U' M' U M F2 B2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KDMQ",
+    "inverse": "KWBE"
+  },
+  "EXOQ": {
+    "algorithm": "S U' S U S2",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [S, U]]",
+    "setupAlgorithm": "L2 R2 S U S' U' R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "GDMQ",
+    "inverse": "QOXE"
+  },
+  "HTPK": {
+    "algorithm": "E2 F E F' E",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [F', E']]",
+    "setupAlgorithm": "L2 R2 F' E' F E R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "FJNK",
+    "inverse": "KPTH"
+  },
+  "HTWK": {
+    "algorithm": "M B M B' M2",
+    "moves": 5,
+    "setupCommutator": "[L' R: [D, M]]",
+    "setupAlgorithm": "L' R D M D' M' R' L",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "GVWK",
+    "inverse": "KWTH"
+  },
+  "JFWQ": {
+    "algorithm": "M2 F M' F' M'",
+    "moves": 5,
+    "setupCommutator": "[D2 U2: [F', M]]",
+    "setupAlgorithm": "D2 U2 F' M F M' U2 D2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QPLK",
+    "inverse": "QWFJ"
+  },
+  "JNRK": {
+    "algorithm": "E' F' E' F E2",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [E', F]]",
+    "setupAlgorithm": "L2 R2 E' F E F' R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "TPLK",
+    "inverse": "KRNJ"
+  },
+  "KFRN": {
+    "algorithm": "E F' E F E2",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [E, F]]",
+    "setupAlgorithm": "L2 R2 E F E' F' R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KHLP",
+    "inverse": "NRFK"
+  },
+  "KPTH": {
+    "algorithm": "E' F E' F' E2",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [E', F']]",
+    "setupAlgorithm": "L2 R2 E' F' E F R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KNJF",
+    "inverse": "HTPK"
+  },
+  "KRNJ": {
+    "algorithm": "E2 F' E F E",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [F, E']]",
+    "setupAlgorithm": "L2 R2 F E' F' E R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KLPT",
+    "inverse": "JNRK"
+  },
+  "KRNQ": {
+    "algorithm": "M' B' M' B M2",
+    "moves": 5,
+    "setupCommutator": "[D2 U2: [M', B]]",
+    "setupAlgorithm": "D2 U2 M' B M B' U2 D2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QWHT",
+    "inverse": "QNRK"
+  },
+  "KTHL": {
+    "algorithm": "E2 F E' F' E'",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [F', E]]",
+    "setupAlgorithm": "L2 R2 F' E F E' R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KJFR",
+    "inverse": "LHTK"
+  },
+  "KTHQ": {
+    "algorithm": "M' B M' B' M2",
+    "moves": 5,
+    "setupCommutator": "[D2 U2: [M', B']]",
+    "setupAlgorithm": "D2 U2 M' B' M B U2 D2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QWNR",
+    "inverse": "QHTK"
+  },
+  "KVGQ": {
+    "algorithm": "M2 D M' D' M'",
+    "moves": 5,
+    "setupCommutator": "[B2 F2: [D', M]]",
+    "setupAlgorithm": "B2 F2 D' M D M' F2 B2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "OXWK",
+    "inverse": "QGVK"
+  },
+  "KWBE": {
+    "algorithm": "M' U M' U' M2",
+    "moves": 5,
+    "setupCommutator": "[B2 F2: [M', U']]",
+    "setupAlgorithm": "B2 F2 M' U' M U F2 B2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QMDK",
+    "inverse": "EBWK"
+  },
+  "KWDM": {
+    "algorithm": "M' U' M' U M2",
+    "moves": 5,
+    "setupCommutator": "[B2 F2: [M', U]]",
+    "setupAlgorithm": "B2 F2 M' U M U' F2 B2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QEBK",
+    "inverse": "MDWK"
+  },
+  "KWRN": {
+    "algorithm": "M2 B' M' B M'",
+    "moves": 5,
+    "setupCommutator": "[L' R: [M, D']]",
+    "setupAlgorithm": "L' R M D' M' D R' L",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KWXO",
+    "inverse": "NRWK"
+  },
+  "KWTH": {
+    "algorithm": "M2 B M' B' M'",
+    "moves": 5,
+    "setupCommutator": "[L' R: [M, D]]",
+    "setupAlgorithm": "L' R M D M' D' R' L",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KWVG",
+    "inverse": "HTWK"
+  },
+  "KXOQ": {
+    "algorithm": "M2 D' M' D M'",
+    "moves": 5,
+    "setupCommutator": "[B2 F2: [D, M]]",
+    "setupAlgorithm": "B2 F2 D M D' M' F2 B2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "GVWK",
+    "inverse": "QOXK"
+  },
+  "LHTK": {
+    "algorithm": "E F E F' E2",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [E, F']]",
+    "setupAlgorithm": "L2 R2 E F' E' F R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "RFJK",
+    "inverse": "KTHL"
+  },
+  "LPWQ": {
+    "algorithm": "M2 F' M' F M'",
+    "moves": 5,
+    "setupCommutator": "[D2 U2: [F, M]]",
+    "setupAlgorithm": "D2 U2 F M F' M' U2 D2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QFJK",
+    "inverse": "QWPL"
+  },
+  "MDWK": {
+    "algorithm": "M2 U' M U M",
+    "moves": 5,
+    "setupCommutator": "[B2 F2: [U, M']]",
+    "setupAlgorithm": "B2 F2 U M' U' M F2 B2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KBEQ",
+    "inverse": "KWDM"
+  },
+  "MVGQ": {
+    "algorithm": "S' U S' U' S2",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [S', U']]",
+    "setupAlgorithm": "L2 R2 S' U' S U R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "OBEQ",
+    "inverse": "QGVM"
+  },
+  "NRFK": {
+    "algorithm": "E2 F' E' F E'",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [F, E]]",
+    "setupAlgorithm": "L2 R2 F E F' E' R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "PLHK",
+    "inverse": "KFRN"
+  },
+  "NRWK": {
+    "algorithm": "M B' M B M2",
+    "moves": 5,
+    "setupCommutator": "[L' R: [D', M]]",
+    "setupAlgorithm": "L' R D' M D M' R' L",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "OXWK",
+    "inverse": "KWRN"
+  },
+  "QBOX": {
+    "algorithm": "S' U' S' U S2",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [S', U]]",
+    "setupAlgorithm": "L2 R2 S' U S U' R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QVMD",
+    "inverse": "XOBQ"
+  },
+  "QDGV": {
+    "algorithm": "S U S U' S2",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [S, U']]",
+    "setupAlgorithm": "L2 R2 S U' S' U R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QXEB",
+    "inverse": "VGDQ"
+  },
+  "QGVK": {
+    "algorithm": "M D M D' M2",
+    "moves": 5,
+    "setupCommutator": "[B2 F2: [M, D']]",
+    "setupAlgorithm": "B2 F2 M D' M' D F2 B2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KWXO",
+    "inverse": "KVGQ"
+  },
+  "QGVM": {
+    "algorithm": "S2 U S U' S",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [U', S']]",
+    "setupAlgorithm": "L2 R2 U' S' U S R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QEBO",
+    "inverse": "MVGQ"
+  },
+  "QHTK": {
+    "algorithm": "M2 B M B' M",
+    "moves": 5,
+    "setupCommutator": "[D2 U2: [B', M']]",
+    "setupAlgorithm": "D2 U2 B' M' B M U2 D2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "RNWQ",
+    "inverse": "KTHQ"
+  },
+  "QNRK": {
+    "algorithm": "M2 B' M B M",
+    "moves": 5,
+    "setupCommutator": "[D2 U2: [B, M']]",
+    "setupAlgorithm": "D2 U2 B M' B' M U2 D2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "THWQ",
+    "inverse": "KRNQ"
+  },
+  "QOXE": {
+    "algorithm": "S2 U' S' U S'",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [U, S]]",
+    "setupAlgorithm": "L2 R2 U S U' S' R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QMDG",
+    "inverse": "EXOQ"
+  },
+  "QOXK": {
+    "algorithm": "M D' M D M2",
+    "moves": 5,
+    "setupCommutator": "[B2 F2: [M, D]]",
+    "setupAlgorithm": "B2 F2 M D M' D' F2 B2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KWVG",
+    "inverse": "KXOQ"
+  },
+  "QWFJ": {
+    "algorithm": "M F M F' M2",
+    "moves": 5,
+    "setupCommutator": "[D2 U2: [M, F']]",
+    "setupAlgorithm": "D2 U2 M F' M' F U2 D2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KLPQ",
+    "inverse": "JFWQ"
+  },
+  "QWGV": {
+    "algorithm": "M2 D M D' M",
+    "moves": 5,
+    "setupCommutator": "[L R': [M', B]]",
+    "setupAlgorithm": "L R' M' B M B' R L'",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QWHT",
+    "inverse": "VGWQ"
+  },
+  "QWOX": {
+    "algorithm": "M2 D' M D M",
+    "moves": 5,
+    "setupCommutator": "[L R': [M', B']]",
+    "setupAlgorithm": "L R' M' B' M B R L'",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "QWNR",
+    "inverse": "XOWQ"
+  },
+  "QWPL": {
+    "algorithm": "M F' M F M2",
+    "moves": 5,
+    "setupCommutator": "[D2 U2: [M, F]]",
+    "setupAlgorithm": "D2 U2 M F M' F' U2 D2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "KJFQ",
+    "inverse": "LPWQ"
+  },
+  "VGDQ": {
+    "algorithm": "S2 U S' U' S'",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [U', S]]",
+    "setupAlgorithm": "L2 R2 U' S U S' R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "BEXQ",
+    "inverse": "QDGV"
+  },
+  "VGWQ": {
+    "algorithm": "M' D M' D' M2",
+    "moves": 5,
+    "setupCommutator": "[L R': [B, M']]",
+    "setupAlgorithm": "L R' B M' B' M R L'",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "THWQ",
+    "inverse": "QWGV"
+  },
+  "XOBQ": {
+    "algorithm": "S2 U' S U S",
+    "moves": 5,
+    "setupCommutator": "[L2 R2: [U, S']]",
+    "setupAlgorithm": "L2 R2 U S' U' S R2 L2",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "DMVQ",
+    "inverse": "QBOX"
+  },
+  "XOWQ": {
+    "algorithm": "M' D' M' D M2",
+    "moves": 5,
+    "setupCommutator": "[L R': [B', M']]",
+    "setupAlgorithm": "L R' B' M' B M R L'",
+    "setupMoves": 8,
+    "saving": 3,
+    "basealgo": "RNWQ",
+    "inverse": "QWOX"
+  },
+  "HTPS": {
+    "algorithm": "U2 B E B' U2 E'",
+    "moves": 6,
+    "setupCommutator": "[U2 B F': [B, M']]",
+    "setupAlgorithm": "U2 F' B2 M' B' M F B' U2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "THWQ",
+    "inverse": "SPTH"
+  },
+  "HTUS": {
+    "algorithm": "U2 M B' M' B U2",
+    "moves": 6,
+    "setupCommutator": "[L' R D: [M, D]]",
+    "setupAlgorithm": "L' R D M D M' D2 R' L",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "KWVG",
+    "inverse": "SUTH"
+  },
+  "NRFS": {
+    "algorithm": "U2 B' E' B U2 E",
+    "moves": 6,
+    "setupCommutator": "[U2 B' F: [B', M']]",
+    "setupAlgorithm": "U2 F B2 M' B M F' B U2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "RNWQ",
+    "inverse": "SFRN"
+  },
+  "NRUS": {
+    "algorithm": "U2 M B M' B' U2",
+    "moves": 6,
+    "setupCommutator": "[L' R D': [M, D']]",
+    "setupAlgorithm": "L' R D' M D' M' D2 R' L",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "KWXO",
+    "inverse": "SURN"
+  },
+  "SAGV": {
+    "algorithm": "F2 D' M' D M F2",
+    "moves": 6,
+    "setupCommutator": "[F2 D U2: [M, D]]",
+    "setupAlgorithm": "F2 D U2 M D M' U2 D2 F2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "KWVG",
+    "inverse": "VGAS"
+  },
+  "SAOX": {
+    "algorithm": "F2 D M' D' M F2",
+    "moves": 6,
+    "setupCommutator": "[F2 D' U2: [M, D']]",
+    "setupAlgorithm": "F2 D' U2 M D' M' U2 D2 F2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "KWXO",
+    "inverse": "XOAS"
+  },
+  "SBOX": {
+    "algorithm": "F2 S D' S' D F2",
+    "moves": 6,
+    "setupCommutator": "[F2 D' U: [M, D']]",
+    "setupAlgorithm": "F2 D' U M D' M' U' D2 F2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "KWXO",
+    "inverse": "XOBS"
+  },
+  "SDGV": {
+    "algorithm": "F2 S' D S D' F2",
+    "moves": 6,
+    "setupCommutator": "[F2 D U': [M, D]]",
+    "setupAlgorithm": "F2 D U' M D M' U D2 F2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "KWVG",
+    "inverse": "VGDS"
+  },
+  "SFRN": {
+    "algorithm": "U2 E' B' E B U2",
+    "moves": 6,
+    "setupCommutator": "[U2 B' F: [M', B']]",
+    "setupAlgorithm": "U2 B' F M' B' M F' B2 U2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "QWNR",
+    "inverse": "NRFS"
+  },
+  "SPTH": {
+    "algorithm": "U2 E B E' B' U2",
+    "moves": 6,
+    "setupCommutator": "[U2 B F': [M', B]]",
+    "setupAlgorithm": "U2 B F' M' B M F B2 U2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "QWHT",
+    "inverse": "HTPS"
+  },
+  "SURN": {
+    "algorithm": "U2 B M B' M' U2",
+    "moves": 6,
+    "setupCommutator": "[L' R D': [D', M]]",
+    "setupAlgorithm": "L' R D2 M D M' D R' L",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "OXWK",
+    "inverse": "NRUS"
+  },
+  "SUTH": {
+    "algorithm": "U2 B' M B M' U2",
+    "moves": 6,
+    "setupCommutator": "[L' R D: [D, M]]",
+    "setupAlgorithm": "L' R D2 M D' M' D' R' L",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "GVWK",
+    "inverse": "HTUS"
+  },
+  "VGAS": {
+    "algorithm": "F2 M' D' M D F2",
+    "moves": 6,
+    "setupCommutator": "[F2 D U2: [D, M]]",
+    "setupAlgorithm": "F2 U2 D2 M D' M' U2 D' F2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "GVWK",
+    "inverse": "SAGV"
+  },
+  "VGDS": {
+    "algorithm": "F2 D S' D' F2 S",
+    "moves": 6,
+    "setupCommutator": "[F2 D U': [D, M]]",
+    "setupAlgorithm": "F2 U' D2 M D' M' U D' F2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "GVWK",
+    "inverse": "SDGV"
+  },
+  "XOAS": {
+    "algorithm": "F2 M' D M D' F2",
+    "moves": 6,
+    "setupCommutator": "[F2 D' U2: [D', M]]",
+    "setupAlgorithm": "F2 U2 D2 M D M' U2 D F2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "OXWK",
+    "inverse": "SAOX"
+  },
+  "XOBS": {
+    "algorithm": "F2 D' S D F2 S'",
+    "moves": 6,
+    "setupCommutator": "[F2 D' U: [D', M]]",
+    "setupAlgorithm": "F2 U D2 M D M' U' D F2",
+    "setupMoves": 9,
+    "saving": 3,
+    "basealgo": "OXWK",
+    "inverse": "SBOX"
+  },
+  "BOXK": {
+    "algorithm": "M S D S' D' M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [E', F]]",
+    "setupAlgorithm": "L' R E' F E F' R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "TPLK",
+    "inverse": "KXOB"
+  },
+  "DGVK": {
+    "algorithm": "M S' D' S D M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [E, F']]",
+    "setupAlgorithm": "L' R E F' E' F R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "RFJK",
+    "inverse": "KVGD"
+  },
+  "EBOK": {
+    "algorithm": "M' D' M' D M S",
+    "moves": 6,
+    "setupCommutator": "[L R': [F', E']]",
+    "setupAlgorithm": "L R' F' E' F E R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "FJNK",
+    "inverse": "KOBE"
+  },
+  "EXOS": {
+    "algorithm": "F2 S' D' S D F2",
+    "moves": 6,
+    "setupCommutator": "[F2 U': [D, M]]",
+    "setupAlgorithm": "F2 U' D M D' M' U F2",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "GVWK",
+    "inverse": "SOXE"
+  },
+  "FRNQ": {
+    "algorithm": "E' M' B E B' M",
+    "moves": 6,
+    "setupCommutator": "[L R': [S, U]]",
+    "setupAlgorithm": "L R' S U S' U' R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "GDMQ",
+    "inverse": "QNRF"
+  },
+  "GDNR": {
+    "algorithm": "F' E L' E' L F",
+    "moves": 6,
+    "setupCommutator": "[R' B': [S, U]]",
+    "setupAlgorithm": "R' B' S U S' U' B R",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "GDMQ",
+    "inverse": "RNDG"
+  },
+  "GVFR": {
+    "algorithm": "U L S L' S' U'",
+    "moves": 6,
+    "setupCommutator": "[R D: [F', E]]",
+    "setupAlgorithm": "R D F' E F E' D' R'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KJFR",
+    "inverse": "RFVG"
+  },
+  "GVMK": {
+    "algorithm": "M D' S D M' S'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [F', E']]",
+    "setupAlgorithm": "L' R F' E' F E R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "FJNK",
+    "inverse": "KMVG"
+  },
+  "HLPQ": {
+    "algorithm": "E M B M B' M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [S, U]]",
+    "setupAlgorithm": "L' R S U S' U' R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "GDMQ",
+    "inverse": "QPLH"
+  },
+  "JFRQ": {
+    "algorithm": "M B' M B E' M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [U', S]]",
+    "setupAlgorithm": "L' R U' S U S' R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "BEXQ",
+    "inverse": "QRFJ"
+  },
+  "JNRS": {
+    "algorithm": "U2 E B' E' B U2",
+    "moves": 6,
+    "setupCommutator": "[U2 F': [B, M']]",
+    "setupAlgorithm": "U2 F' B M' B' M F U2",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "THWQ",
+    "inverse": "SRNJ"
+  },
+  "KBEX": {
+    "algorithm": "M' D' M D M S'",
+    "moves": 6,
+    "setupCommutator": "[L R': [F', E]]",
+    "setupAlgorithm": "L R' F' E F E' R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KJFR",
+    "inverse": "XEBK"
+  },
+  "KDMV": {
+    "algorithm": "M' D M D' M S",
+    "moves": 6,
+    "setupCommutator": "[L R': [F, E']]",
+    "setupAlgorithm": "L R' F E' F' E R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KLPT",
+    "inverse": "VMDK"
+  },
+  "KEXO": {
+    "algorithm": "M S' D S D' M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [E, F]]",
+    "setupAlgorithm": "L' R E F E' F' R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KHLP",
+    "inverse": "OXEK"
+  },
+  "KGDM": {
+    "algorithm": "M' S D M D' M",
+    "moves": 6,
+    "setupCommutator": "[L R': [E, F]]",
+    "setupAlgorithm": "L R' E F E' F' R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KHLP",
+    "inverse": "MDGK"
+  },
+  "KMVG": {
+    "algorithm": "M S D' S' D M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [E', F']]",
+    "setupAlgorithm": "L' R E' F' E F R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KNJF",
+    "inverse": "GVMK"
+  },
+  "KOBE": {
+    "algorithm": "M' S' D' M D M",
+    "moves": 6,
+    "setupCommutator": "[L R': [E', F']]",
+    "setupAlgorithm": "L R' E' F' E F R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KNJF",
+    "inverse": "EBOK"
+  },
+  "KVGD": {
+    "algorithm": "M D' S' D M' S",
+    "moves": 6,
+    "setupCommutator": "[L' R: [F', E]]",
+    "setupAlgorithm": "L' R F' E F E' R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KJFR",
+    "inverse": "DGVK"
+  },
+  "KXOB": {
+    "algorithm": "M D S D' M' S'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [F, E']]",
+    "setupAlgorithm": "L' R F E' F' E R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KLPT",
+    "inverse": "BOXK"
+  },
+  "LHTS": {
+    "algorithm": "U2 E' B E B' U2",
+    "moves": 6,
+    "setupCommutator": "[U2 F: [B', M']]",
+    "setupAlgorithm": "U2 F B' M' B M F' U2",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "RNWQ",
+    "inverse": "STHL"
+  },
+  "LPTQ": {
+    "algorithm": "M B M B' E M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [U, S']]",
+    "setupAlgorithm": "L' R U S' U' S R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "DMVQ",
+    "inverse": "QTPL"
+  },
+  "MDGK": {
+    "algorithm": "M' D M' D' M S'",
+    "moves": 6,
+    "setupCommutator": "[L R': [F, E]]",
+    "setupAlgorithm": "L R' F E F' E' R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "PLHK",
+    "inverse": "KGDM"
+  },
+  "MVGS": {
+    "algorithm": "F2 S D S' D' F2",
+    "moves": 6,
+    "setupCommutator": "[F2 U: [D', M]]",
+    "setupAlgorithm": "F2 U D' M D M' U' F2",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "OXWK",
+    "inverse": "SGVM"
+  },
+  "NJFQ": {
+    "algorithm": "E' M B' M B M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [S', U']]",
+    "setupAlgorithm": "L' R S' U' S U R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "OBEQ",
+    "inverse": "QFJN"
+  },
+  "OBHT": {
+    "algorithm": "F E' R E R' F'",
+    "moves": 6,
+    "setupCommutator": "[L B: [S', U']]",
+    "setupAlgorithm": "L B S' U' S U B' L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "OBEQ",
+    "inverse": "THBO"
+  },
+  "OXEK": {
+    "algorithm": "M D S' D' M' S",
+    "moves": 6,
+    "setupCommutator": "[L' R: [F, E]]",
+    "setupAlgorithm": "L' R F E F' E' R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "PLHK",
+    "inverse": "KEXO"
+  },
+  "OXPT": {
+    "algorithm": "U' R' S' R S U",
+    "moves": 6,
+    "setupCommutator": "[L' D': [F, E']]",
+    "setupAlgorithm": "L' D' F E' F' E D L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KLPT",
+    "inverse": "TPXO"
+  },
+  "PTHQ": {
+    "algorithm": "E M' B' E' B M",
+    "moves": 6,
+    "setupCommutator": "[L R': [S', U']]",
+    "setupAlgorithm": "L R' S' U' S U R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "OBEQ",
+    "inverse": "QHTP"
+  },
+  "QFJN": {
+    "algorithm": "M B' M' B E M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [U', S']]",
+    "setupAlgorithm": "L' R U' S' U S R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QEBO",
+    "inverse": "NJFQ"
+  },
+  "QHTP": {
+    "algorithm": "M' B' E B E' M",
+    "moves": 6,
+    "setupCommutator": "[L R': [U', S']]",
+    "setupAlgorithm": "L R' U' S' U S R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QEBO",
+    "inverse": "PTHQ"
+  },
+  "QJNR": {
+    "algorithm": "E M' B E' B' M",
+    "moves": 6,
+    "setupCommutator": "[L R': [S', U]]",
+    "setupAlgorithm": "L R' S' U S U' R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QVMD",
+    "inverse": "RNJQ"
+  },
+  "QLHT": {
+    "algorithm": "E' M' B' E B M",
+    "moves": 6,
+    "setupCommutator": "[L R': [S, U']]",
+    "setupAlgorithm": "L R' S U' S' U R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QXEB",
+    "inverse": "THLQ"
+  },
+  "QNRF": {
+    "algorithm": "M' B E' B' E M",
+    "moves": 6,
+    "setupCommutator": "[L R': [U, S]]",
+    "setupAlgorithm": "L R' U S U' S' R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QMDG",
+    "inverse": "FRNQ"
+  },
+  "QPLH": {
+    "algorithm": "M B M' B' E' M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [U, S]]",
+    "setupAlgorithm": "L' R U S U' S' R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QMDG",
+    "inverse": "HLPQ"
+  },
+  "QRFJ": {
+    "algorithm": "E M B' M' B M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [S, U']]",
+    "setupAlgorithm": "L' R S U' S' U R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QXEB",
+    "inverse": "JFRQ"
+  },
+  "QTPL": {
+    "algorithm": "E' M B M' B' M'",
+    "moves": 6,
+    "setupCommutator": "[L' R: [S', U]]",
+    "setupAlgorithm": "L' R S' U S U' R' L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QVMD",
+    "inverse": "LPTQ"
+  },
+  "RFVG": {
+    "algorithm": "U S L S' L' U'",
+    "moves": 6,
+    "setupCommutator": "[R D: [E, F']]",
+    "setupAlgorithm": "R D E F' E' F D' R'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "RFJK",
+    "inverse": "GVFR"
+  },
+  "RNDG": {
+    "algorithm": "F' L' E L E' F",
+    "moves": 6,
+    "setupCommutator": "[R' B': [U, S]]",
+    "setupAlgorithm": "R' B' U S U' S' B R",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QMDG",
+    "inverse": "GDNR"
+  },
+  "RNJQ": {
+    "algorithm": "M' B E B' E' M",
+    "moves": 6,
+    "setupCommutator": "[L R': [U, S']]",
+    "setupAlgorithm": "L R' U S' U' S R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "DMVQ",
+    "inverse": "QJNR"
+  },
+  "SGVM": {
+    "algorithm": "F2 D S D' F2 S'",
+    "moves": 6,
+    "setupCommutator": "[F2 U: [M, D']]",
+    "setupAlgorithm": "F2 U M D' M' D U' F2",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KWXO",
+    "inverse": "MVGS"
+  },
+  "SOXE": {
+    "algorithm": "F2 D' S' D F2 S",
+    "moves": 6,
+    "setupCommutator": "[F2 U': [M, D]]",
+    "setupAlgorithm": "F2 U' M D M' D' U F2",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "KWVG",
+    "inverse": "EXOS"
+  },
+  "SRNJ": {
+    "algorithm": "U2 B' E B U2 E'",
+    "moves": 6,
+    "setupCommutator": "[U2 F': [M', B]]",
+    "setupAlgorithm": "U2 F' M' B M B' F U2",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QWHT",
+    "inverse": "JNRS"
+  },
+  "STHL": {
+    "algorithm": "U2 B E' B' U2 E",
+    "moves": 6,
+    "setupCommutator": "[U2 F: [M', B']]",
+    "setupAlgorithm": "U2 F M' B' M B F' U2",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QWNR",
+    "inverse": "LHTS"
+  },
+  "THBO": {
+    "algorithm": "F R E' R' E F'",
+    "moves": 6,
+    "setupCommutator": "[L B: [U', S']]",
+    "setupAlgorithm": "L B U' S' U S B' L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "QEBO",
+    "inverse": "OBHT"
+  },
+  "THLQ": {
+    "algorithm": "M' B' E' B E M",
+    "moves": 6,
+    "setupCommutator": "[L R': [U', S]]",
+    "setupAlgorithm": "L R' U' S U S' R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "BEXQ",
+    "inverse": "QLHT"
+  },
+  "TPXO": {
+    "algorithm": "U' S' R' S R U",
+    "moves": 6,
+    "setupCommutator": "[L' D': [E', F]]",
+    "setupAlgorithm": "L' D' E' F E F' D L",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "TPLK",
+    "inverse": "OXPT"
+  },
+  "VMDK": {
+    "algorithm": "M' S' D M' D' M",
+    "moves": 6,
+    "setupCommutator": "[L R': [E', F]]",
+    "setupAlgorithm": "L R' E' F E F' R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "TPLK",
+    "inverse": "KDMV"
+  },
+  "XEBK": {
+    "algorithm": "M' S D' M' D M",
+    "moves": 6,
+    "setupCommutator": "[L R': [E, F']]",
+    "setupAlgorithm": "L R' E F' E' F R L'",
+    "setupMoves": 8,
+    "saving": 2,
+    "basealgo": "RFJK",
+    "inverse": "KBEX"
+  }
+}
