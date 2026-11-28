@@ -122,7 +122,6 @@
 }
 .pair-card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .pair-card.active-card { border-color: var(--accent); box-shadow: 0 0 10px rgba(255,138,61,0.3); background: #1a1512; }
-.pair-card.has-custom { border-left: 4px solid #4ade80; }
 .pair-card.is-fallback .pair-word { color: var(--muted); font-weight: 600; }
 .pair-letters { font-size: 1.2rem; font-weight: 800; color: var(--muted); letter-spacing: 2px; }
 .pair-word {
@@ -248,12 +247,6 @@
   border-radius: 12px;
 }
 
-.custom-badge {
-  background: rgba(34, 197, 94, 0.25);
-  color: #86efac;
-  border: 1px solid rgba(34, 197, 94, 0.4);
-}
-
 .excel-badge {
   background: rgba(77, 208, 225, 0.16);
   color: #7ee8f5;
@@ -276,7 +269,6 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
   flex-shrink: 0;
 }
 
@@ -326,60 +318,6 @@
   letter-spacing: 0.4px;
 }
 
-.image-actions {
-  display: flex;
-  gap: 6px;
-}
-
-.img-action-btn {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #d7e2f0;
-  border-radius: 6px;
-  padding: 4px 10px;
-  font-size: 0.76rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.img-action-btn:hover {
-  background: rgba(77, 208, 225, 0.16);
-  border-color: var(--accent2);
-  color: var(--accent2);
-}
-
-.img-action-btn.reset {
-  border-color: rgba(244, 67, 54, 0.45);
-  color: #fca5a5;
-}
-
-.img-action-btn.reset:hover {
-  background: rgba(244, 67, 54, 0.18);
-  color: #fecaca;
-}
-
-.image-error {
-  font-size: 0.75rem;
-  color: #fca5a5;
-}
-
-.custom-section label { display: block; font-size: 0.9rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
-.input-group { display: flex; gap: 10px; }
-.input-group input {
-  flex: 1; padding: 12px 16px; border-radius: 8px; border: 1px solid #2b3040; background: #10131c;
-  color: var(--text); font-size: 1.1rem;
-}
-.save-btn {
-  padding: 0 24px; border: none; border-radius: 8px; background: var(--accent); color: #10131c; font-weight: 700; font-size: 1rem; cursor: pointer;
-}
-.save-btn:hover { background: #ff9a4d; }
-.clear-btn {
-  padding: 0 18px; border: 1px solid #f44336; border-radius: 8px; background: rgba(244,67,54,0.1); color: #f44336; font-weight: 600; cursor: pointer;
-  font-size: 0.9rem;
-}
-.clear-btn:hover { background: rgba(244,67,54,0.2); }
-
 @media (max-width: 700px) {
   .priority-showcase {
     flex-direction: column;
@@ -392,11 +330,5 @@
     width: 100%;
     max-width: 240px;
     height: 160px;
-  }
-  .input-group {
-    flex-wrap: wrap;
-  }
-  .save-btn, .clear-btn {
-    padding: 10px 18px;
   }
 }

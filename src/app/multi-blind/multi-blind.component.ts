@@ -1,7 +1,7 @@
 import { Component, OnInit, OnDestroy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { MemoService } from '../memo-generator/memo.service';
+import { MemoService } from '../shared/memo.service';
 import { CubeEngine } from '../shared/cube-engine';
 import { BldTracer } from '../shared/bld-tracer';
 

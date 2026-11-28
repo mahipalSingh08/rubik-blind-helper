@@ -15,7 +15,7 @@ export class MemoService {
 
   cornerPairs: string[] = [];
   edgePairs: string[] = [];
-  
+
   hasGenerated: boolean = false;
 
   // Multi-Blind state
@@ -24,7 +24,7 @@ export class MemoService {
   multiCubes: CubePairs[] = [];
   hasGeneratedMulti: boolean = false;
 
-  readonly ALL_LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWX".split("");
+  readonly ALL_LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWX'.split('');
 
   constructor() {
     this.loadState();
@@ -41,7 +41,7 @@ export class MemoService {
         this.cornerPairs = state.cornerPairs || [];
         this.edgePairs = state.edgePairs || [];
         this.hasGenerated = state.hasGenerated || false;
-        
+
         this.multiCubeCount = state.multiCubeCount || 2;
         this.multiPairsEach = state.multiPairsEach || 6;
         this.multiCubes = state.multiCubes || [];
@@ -78,7 +78,7 @@ export class MemoService {
   }
 
   makePairs(bufferLetter: string, count: number): string[] {
-    const buffer = (bufferLetter || "").toUpperCase();
+    const buffer = (bufferLetter || '').toUpperCase();
     let pool = this.ALL_LETTERS.filter(l => l !== buffer);
     pool = this.shuffle(pool);
 
@@ -99,22 +99,21 @@ export class MemoService {
 
   generate() {
     const count = Math.min(11, Math.max(1, this.pairCount || 6));
-    const cornerBuffer = this.cornerBuffer || "C";
-    const edgeBuffer = this.edgeBuffer || "C";
+    const cornerBuffer = this.cornerBuffer || 'C';
+    const edgeBuffer = this.edgeBuffer || 'C';
 
     this.cornerPairs = this.makePairs(cornerBuffer, count);
     this.edgePairs = this.makePairs(edgeBuffer, count);
     this.hasGenerated = true;
-    
-    // Save to local storage after generating
+
     this.saveState();
   }
 
   generateMulti() {
     const count = Math.min(11, Math.max(1, this.multiPairsEach || 6));
     const cubes = Math.min(20, Math.max(2, this.multiCubeCount || 2));
-    const cornerBuffer = this.cornerBuffer || "C";
-    const edgeBuffer = this.edgeBuffer || "C";
+    const cornerBuffer = this.cornerBuffer || 'C';
+    const edgeBuffer = this.edgeBuffer || 'C';
 
     this.multiCubes = [];
     for (let i = 0; i < cubes; i++) {
