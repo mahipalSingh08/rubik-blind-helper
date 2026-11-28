@@ -11,7 +11,7 @@
     </div>
     <p class="subtitle">
       High-performance 5-Cycle Commutator engine powered by FastAPI & MongoDB Atlas
-      &bull; Buffers: <strong>Edges (UF)</strong> &bull; <strong>Corners (UFR)</strong>
+      &bull; Buffers: <strong>Edges (UF / Y)</strong> &bull; <strong>Corners (UFR / Y)</strong>
     </p>
   </div>
 
@@ -24,14 +24,14 @@
           [class.active]="pieceType === 'corners'" 
           (click)="changePieceType('corners')"
           class="btn btn-outline">
-          Corners (UFR)
+          Corners (UFR / Y)
         </button>
         <button 
           id="btn-edges"
           [class.active]="pieceType === 'edges'" 
           (click)="changePieceType('edges')"
           class="btn btn-outline">
-          Edges (UF)
+          Edges (UF / Y)
         </button>
       </div>
 

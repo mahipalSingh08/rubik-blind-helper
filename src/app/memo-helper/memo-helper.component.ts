@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { CORNER_POSITIONS, CUBE_LETTERS, EDGE_POSITIONS } from '../shared/letter-scheme';
 
 @Component({
   selector: 'app-memo-helper',
@@ -13,26 +14,8 @@ export class MemoHelperComponent implements OnInit {
   currentLetter = 'A';
   currentPosition = '';
   mode: 'corners' | 'edges' = 'corners';
-  
-  private letters = 'ABCDEFGHIJKLMNOPQRSTUVWX'.split('');
-  
-  private cornerPositions = [
-    'UBL', 'UBR', 'UFR', 'UFL',
-    'LUB', 'LUF', 'LDF', 'LDB',
-    'FUL', 'FUR', 'FDR', 'FDL',
-    'RUF', 'RUB', 'RDB', 'RDF',
-    'BUR', 'BUL', 'BDL', 'BDR',
-    'DFL', 'DFR', 'DBR', 'DBL'
-  ];
 
-  private edgePositions = [
-    'UB', 'UR', 'UF', 'UL',
-    'LU', 'LF', 'LD', 'LB',
-    'FU', 'FR', 'FD', 'FL',
-    'RU', 'RB', 'RD', 'RF',
-    'BU', 'BL', 'BD', 'BR',
-    'DF', 'DR', 'DB', 'DL'
-  ];
+  private letters = CUBE_LETTERS;
 
   ngOnInit() {
     this.nextCard();
@@ -47,7 +30,9 @@ export class MemoHelperComponent implements OnInit {
     this.flashcardFlipped = false;
     const idx = Math.floor(Math.random() * this.letters.length);
     this.currentLetter = this.letters[idx];
-    this.currentPosition = this.mode === 'corners' ? this.cornerPositions[idx] : this.edgePositions[idx];
+    this.currentPosition = this.mode === 'corners'
+      ? CORNER_POSITIONS[this.currentLetter]
+      : EDGE_POSITIONS[this.currentLetter];
   }
 
   flipCard() {

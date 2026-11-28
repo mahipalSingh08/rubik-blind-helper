@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { FiveStyleService, PairItem, BackendHealth } from '../shared/five-style.service';
 import { FiveStyleAlgItem } from '../shared/default5-algo';
+import { CUBE_LETTERS, DEFAULT_CORNER_BUFFER, migrateTargetKeyXtoC } from '../shared/letter-scheme';
 
 @Component({
   selector: 'app-five-style-db',
@@ -56,9 +57,9 @@ export class FiveStyleDbComponent implements OnInit {
       try {
         const state = JSON.parse(savedState);
         this.pieceType = state.pieceType || 'corners';
-        this.selectedLetter = state.selectedLetter || null;
-        this.selectedPair = state.selectedPair || null;
-        this.searchSequence = state.searchSequence || '';
+        this.selectedLetter = state.selectedLetter ? migrateTargetKeyXtoC(state.selectedLetter) : null;
+        this.selectedPair = state.selectedPair ? migrateTargetKeyXtoC(state.selectedPair) : null;
+        this.searchSequence = state.searchSequence ? migrateTargetKeyXtoC(state.searchSequence) : '';
         this.moveFilter = state.moveFilter || 'all';
         this.sortBy = state.sortBy || 'alphabetical';
 
@@ -94,8 +95,8 @@ export class FiveStyleDbComponent implements OnInit {
         this.availableLetters = res.letters || [];
       },
       error: () => {
-        // Fallback default letters
-        this.availableLetters = 'ABCDEFGHIJKLMNOPQRSTUVWX'.split('');
+        // Fallback default letters (all cube letters except Y buffer)
+        this.availableLetters = CUBE_LETTERS.filter(l => l !== DEFAULT_CORNER_BUFFER);
       }
     });
   }

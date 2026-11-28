@@ -1,17 +1,28 @@
 import { Injectable } from '@angular/core';
+import {
+  CUBE_LETTERS,
+  DEFAULT_CORNER_BUFFER,
+  DEFAULT_EDGE_BUFFER,
+  isValidCubeLetter,
+  speffzToCustom
+} from './letter-scheme';
 
 export interface CubePairs {
   cornerPairs: string[];
   edgePairs: string[];
 }
 
+const MEMO_STATE_KEY = 'bld-memo-state';
+const MEMO_SCHEME_VERSION_KEY = 'bld-memo-scheme-version';
+const CURRENT_SCHEME_VERSION = 'custom-y-v1';
+
 @Injectable({
   providedIn: 'root'
 })
 export class MemoService {
   pairCount: number = 6;
-  cornerBuffer: string = 'C';
-  edgeBuffer: string = 'C';
+  cornerBuffer: string = DEFAULT_CORNER_BUFFER;
+  edgeBuffer: string = DEFAULT_EDGE_BUFFER;
 
   cornerPairs: string[] = [];
   edgePairs: string[] = [];
@@ -24,20 +35,29 @@ export class MemoService {
   multiCubes: CubePairs[] = [];
   hasGeneratedMulti: boolean = false;
 
-  readonly ALL_LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWX'.split('');
+  readonly ALL_LETTERS = CUBE_LETTERS;
 
   constructor() {
     this.loadState();
   }
 
+  private normalizeBuffer(val: string | undefined, fallback: string, needsMigration: boolean): string {
+    const upper = (val || '').toUpperCase().trim();
+    if (!upper) return fallback;
+    const migrated = needsMigration ? speffzToCustom(upper) : upper;
+    return isValidCubeLetter(migrated) ? migrated : fallback;
+  }
+
   private loadState() {
-    const saved = localStorage.getItem('bld-memo-state');
+    const saved = localStorage.getItem(MEMO_STATE_KEY);
+    const needsMigration = localStorage.getItem(MEMO_SCHEME_VERSION_KEY) !== CURRENT_SCHEME_VERSION;
+
     if (saved) {
       try {
         const state = JSON.parse(saved);
         this.pairCount = state.pairCount || 6;
-        this.cornerBuffer = (state.cornerBuffer || 'C').toUpperCase().trim() || 'C';
-        this.edgeBuffer = (state.edgeBuffer || 'C').toUpperCase().trim() || 'C';
+        this.cornerBuffer = this.normalizeBuffer(state.cornerBuffer, DEFAULT_CORNER_BUFFER, needsMigration);
+        this.edgeBuffer = this.normalizeBuffer(state.edgeBuffer, DEFAULT_EDGE_BUFFER, needsMigration);
         this.cornerPairs = state.cornerPairs || [];
         this.edgePairs = state.edgePairs || [];
         this.hasGenerated = state.hasGenerated || false;
@@ -48,6 +68,13 @@ export class MemoService {
         this.hasGeneratedMulti = state.hasGeneratedMulti || false;
       } catch (e) {
         console.error('Failed to parse memo state from local storage', e);
+      }
+    }
+
+    if (needsMigration) {
+      localStorage.setItem(MEMO_SCHEME_VERSION_KEY, CURRENT_SCHEME_VERSION);
+      if (saved) {
+        this.saveState();
       }
     }
   }
@@ -65,7 +92,8 @@ export class MemoService {
       multiCubes: this.multiCubes,
       hasGeneratedMulti: this.hasGeneratedMulti
     };
-    localStorage.setItem('bld-memo-state', JSON.stringify(state));
+    localStorage.setItem(MEMO_STATE_KEY, JSON.stringify(state));
+    localStorage.setItem(MEMO_SCHEME_VERSION_KEY, CURRENT_SCHEME_VERSION);
   }
 
   shuffle(arr: string[]): string[] {
@@ -85,7 +113,7 @@ export class MemoService {
     const pairs: string[] = [];
     let i = 0;
     while (pairs.length < count && i + 1 < pool.length) {
-      let a = pool[i];
+      const a = pool[i];
       let b = pool[i + 1];
       if (a === b && i + 2 < pool.length) {
         b = pool[i + 2];
@@ -99,8 +127,8 @@ export class MemoService {
 
   generate() {
     const count = Math.min(11, Math.max(1, this.pairCount || 6));
-    const cornerBuffer = this.cornerBuffer || 'C';
-    const edgeBuffer = this.edgeBuffer || 'C';
+    const cornerBuffer = this.cornerBuffer || DEFAULT_CORNER_BUFFER;
+    const edgeBuffer = this.edgeBuffer || DEFAULT_EDGE_BUFFER;
 
     this.cornerPairs = this.makePairs(cornerBuffer, count);
     this.edgePairs = this.makePairs(edgeBuffer, count);
@@ -112,8 +140,8 @@ export class MemoService {
   generateMulti() {
     const count = Math.min(11, Math.max(1, this.multiPairsEach || 6));
     const cubes = Math.min(20, Math.max(2, this.multiCubeCount || 2));
-    const cornerBuffer = this.cornerBuffer || 'C';
-    const edgeBuffer = this.edgeBuffer || 'C';
+    const cornerBuffer = this.cornerBuffer || DEFAULT_CORNER_BUFFER;
+    const edgeBuffer = this.edgeBuffer || DEFAULT_EDGE_BUFFER;
 
     this.multiCubes = [];
     for (let i = 0; i < cubes; i++) {

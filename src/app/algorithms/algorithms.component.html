@@ -1,6 +1,6 @@
 <div class="tab-container">
   <h1>🔀 3-Style Commutator Database</h1>
-  <p class="subtitle">Buffers: <strong>Edges (UF)</strong> &bull; <strong>Corners (UFR)</strong></p>
+  <p class="subtitle">Buffers: <strong>Edges (UF / Y)</strong> &bull; <strong>Corners (UFR / Y)</strong></p>
 
   <div class="card" style="text-align: center;">
     <div class="toggle-group" style="margin-bottom: 20px;">
@@ -8,13 +8,13 @@
         [class.active]="pieceType === 'edges'" 
         (click)="changePieceType('edges')"
         class="btn btn-outline">
-        Edges (UF)
+        Edges (UF / Y)
       </button>
       <button 
         [class.active]="pieceType === 'corners'" 
         (click)="changePieceType('corners')"
         class="btn btn-outline">
-        Corners (UFR)
+        Corners (UFR / Y)
       </button>
       <button 
         [class.active]="pieceType === 'special'" 

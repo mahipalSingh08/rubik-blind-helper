@@ -84,15 +84,19 @@
     "algorithm": "L2 D2 U L2 U' R2 U L2 U' R2 D2 L2",
     "htm": 12,
     "derive": {
-      "inverse": "VA"
+      "inverse": "VA",
+      "mirror": "",
+      "mirror_inverse": ""
     }
   },
-  "AX": {
+  "AC": {
     "commutator": "[D2 L2 D2 : [U L2 U', R2]]",
     "algorithm": "D2 L2 D2 U L2 U' R2 U L2 U' R2 D2 L2 D2",
     "htm": 14,
     "derive": {
-      "inverse": "XA"
+      "inverse": "CA",
+      "mirror": "",
+      "mirror_inverse": ""
     }
   },
   "BD": {
@@ -101,7 +105,8 @@
     "htm": 10,
     "derive": {
       "inverse": "DB",
-      "mirror": "DB"
+      "mirror": "DB",
+      "mirror_inverse": ""
     }
   },
   "BE": {
@@ -254,14 +259,14 @@
       "mirror_inverse": "UD"
     }
   },
-  "BX": {
+  "BC": {
     "commutator": "[R' F' R, B2]",
     "algorithm": "R' F' R B2 R' F R B2",
     "htm": 8,
     "derive": {
-      "inverse": "XB",
-      "mirror": "DX",
-      "mirror_inverse": "XD"
+      "inverse": "CB",
+      "mirror": "DC",
+      "mirror_inverse": "CD"
     }
   },
   "EF": {
@@ -414,14 +419,14 @@
       "mirror_inverse": "UR"
     }
   },
-  "EX": {
+  "EC": {
     "commutator": "[L F' L', B']",
     "algorithm": "L F' L' B' L F L' B",
     "htm": 8,
     "derive": {
-      "inverse": "XE",
-      "mirror": "RX",
-      "mirror_inverse": "XR"
+      "inverse": "CE",
+      "mirror": "RC",
+      "mirror_inverse": "CR"
     }
   },
   "FG": {
@@ -500,7 +505,8 @@
     "htm": 8,
     "derive": {
       "inverse": "QF",
-      "mirror": "QF"
+      "mirror": "QF",
+      "mirror_inverse": ""
     }
   },
   "FS": {
@@ -553,14 +559,14 @@
       "mirror_inverse": "UQ"
     }
   },
-  "FX": {
+  "FC": {
     "commutator": "[U' B2 U, F]",
     "algorithm": "U' B2 U F U' B2 U F'",
     "htm": 8,
     "derive": {
-      "inverse": "XF",
-      "mirror": "QX",
-      "mirror_inverse": "XQ"
+      "inverse": "CF",
+      "mirror": "QC",
+      "mirror_inverse": "CQ"
     }
   },
   "GH": {
@@ -639,7 +645,8 @@
     "htm": 10,
     "derive": {
       "inverse": "TG",
-      "mirror": "TG"
+      "mirror": "TG",
+      "mirror_inverse": ""
     }
   },
   "GV": {
@@ -662,14 +669,14 @@
       "mirror_inverse": "UT"
     }
   },
-  "GX": {
+  "GC": {
     "commutator": "[B2: [B' D2 B, U']]",
     "algorithm": "B D2 B U' B' D2 B U B2",
     "htm": 9,
     "derive": {
-      "inverse": "XG",
-      "mirror": "TX",
-      "mirror_inverse": "XT"
+      "inverse": "CG",
+      "mirror": "TC",
+      "mirror_inverse": "CT"
     }
   },
   "HI": {
@@ -788,7 +795,8 @@
     "htm": 12,
     "derive": {
       "inverse": "NI",
-      "mirror": "NI"
+      "mirror": "NI",
+      "mirror_inverse": ""
     }
   },
   "IO": {
@@ -841,14 +849,14 @@
       "mirror_inverse": "UN"
     }
   },
-  "IX": {
+  "IC": {
     "commutator": "[L2: [U', R' D2 R]]",
     "algorithm": "L2 U' R' D2 R U R' D2 R L2",
     "htm": 10,
     "derive": {
-      "inverse": "XI",
-      "mirror": "NX",
-      "mirror_inverse": "XN"
+      "inverse": "CI",
+      "mirror": "NC",
+      "mirror_inverse": "CN"
     }
   },
   "KL": {
@@ -891,14 +899,14 @@
       "mirror_inverse": "UP"
     }
   },
-  "KX": {
+  "KC": {
     "commutator": "[U L2 U', R]",
     "algorithm": "U L2 U' R U L2 U' R'",
     "htm": 8,
     "derive": {
-      "inverse": "XK",
-      "mirror": "PX",
-      "mirror_inverse": "XP"
+      "inverse": "CK",
+      "mirror": "PC",
+      "mirror_inverse": "CP"
     }
   },
   "LO": {
@@ -907,7 +915,8 @@
     "htm": 10,
     "derive": {
       "inverse": "OL",
-      "mirror": "OL"
+      "mirror": "OL",
+      "mirror_inverse": ""
     }
   },
   "LV": {
@@ -930,14 +939,14 @@
       "mirror_inverse": "UO"
     }
   },
-  "LX": {
+  "LC": {
     "commutator": "[L, D' R2 D]",
     "algorithm": "L D' R2 D L' D' R2 D",
     "htm": 8,
     "derive": {
-      "inverse": "XL",
-      "mirror": "OX",
-      "mirror_inverse": "XO"
+      "inverse": "CL",
+      "mirror": "OC",
+      "mirror_inverse": "CO"
     }
   },
   "UV": {
@@ -956,25 +965,28 @@
     "htm": 12,
     "derive": {
       "inverse": "WU",
-      "mirror": "WU"
+      "mirror": "WU",
+      "mirror_inverse": ""
     }
   },
-  "UX": {
+  "UC": {
     "commutator": "[U' B2 U, F2]",
     "algorithm": "U' B2 U F2 U' B2 U F2",
     "htm": 8,
     "derive": {
-      "inverse": "XU",
-      "mirror": "WX",
-      "mirror_inverse": "XW"
+      "inverse": "CU",
+      "mirror": "WC",
+      "mirror_inverse": "CW"
     }
   },
-  "VX": {
+  "VC": {
     "commutator": "[D' : [R2, U' R2 D R2 U]]",
     "algorithm": "D' R2 U' R2 D R2 U R2 U' R2 D' R2 U D",
     "htm": 14,
     "derive": {
-      "inverse": "XV"
+      "inverse": "CV",
+      "mirror": "",
+      "mirror_inverse": ""
     }
   }
 }

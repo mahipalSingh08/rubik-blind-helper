@@ -1,8 +1,9 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { LearnService, LearnedAlg } from './learn.service';
+import { LearnService } from './learn.service';
 import { CommutatorService } from '../shared/commutator.service';
+import { CORNER_POSITIONS, EDGE_POSITIONS } from '../shared/letter-scheme';
 
 @Component({
   selector: 'app-learn',
@@ -14,27 +15,9 @@ import { CommutatorService } from '../shared/commutator.service';
 export class LearnComponent implements OnInit {
   searchType: 'edges' | 'corners' = 'edges';
   searchPair: string = '';
-  
+
   filterType: 'all' | 'edges' | 'corners' = 'all';
   showOpposites: boolean = true;
-
-  private cornerPositions = [
-    'UBL', 'UBR', 'UFR', 'UFL',
-    'LUB', 'LUF', 'LDF', 'LDB',
-    'FUL', 'FUR', 'FDR', 'FDL',
-    'RUF', 'RUB', 'RDB', 'RDF',
-    'BUR', 'BUL', 'BDL', 'BDR',
-    'DFL', 'DFR', 'DBR', 'DBL'
-  ];
-
-  private edgePositions = [
-    'UB', 'UR', 'UF', 'UL',
-    'LU', 'LF', 'LD', 'LB',
-    'FU', 'FR', 'FD', 'FL',
-    'RU', 'RB', 'RD', 'RF',
-    'BU', 'BL', 'BD', 'BR',
-    'DF', 'DR', 'DB', 'DL'
-  ];
 
   constructor(
     public learnService: LearnService,
@@ -56,7 +39,7 @@ export class LearnComponent implements OnInit {
   get currentSearchResult() {
     if (this.searchPair.length !== 2) return null;
     const pair = this.searchPair.toUpperCase();
-    
+
     let algText = '';
     let algLongText = '';
     if (this.searchType === 'edges') {
@@ -80,17 +63,19 @@ export class LearnComponent implements OnInit {
   }
 
   getCycleString(type: 'edges' | 'corners', pair: string): string {
-    const l1 = pair.charCodeAt(0) - 65;
-    const l2 = pair.charCodeAt(1) - 65;
-    if (l1 < 0 || l1 > 23 || l2 < 0 || l2 > 23) return '';
-    
+    if (pair.length !== 2) return '';
+    const c1 = pair[0].toUpperCase();
+    const c2 = pair[1].toUpperCase();
+
     if (type === 'edges') {
-      const p1 = this.edgePositions[l1];
-      const p2 = this.edgePositions[l2];
+      const p1 = EDGE_POSITIONS[c1];
+      const p2 = EDGE_POSITIONS[c2];
+      if (!p1 || !p2) return '';
       return `UF -> ${p1} -> ${p2}`;
     } else {
-      const p1 = this.cornerPositions[l1];
-      const p2 = this.cornerPositions[l2];
+      const p1 = CORNER_POSITIONS[c1];
+      const p2 = CORNER_POSITIONS[c2];
+      if (!p1 || !p2) return '';
       return `UFR -> ${p1} -> ${p2}`;
     }
   }
@@ -114,10 +99,10 @@ export class LearnComponent implements OnInit {
       let oppositeLong = '';
 
       if (oppositePair) {
-        const a = alg.type === 'edges' 
-          ? this.commutatorService.getEdgeAlg(oppositePair) 
+        const a = alg.type === 'edges'
+          ? this.commutatorService.getEdgeAlg(oppositePair)
           : this.commutatorService.getCornerAlg(oppositePair);
-        
+
         if (a) {
           oppositeShort = a.short;
           oppositeLong = a.long;
