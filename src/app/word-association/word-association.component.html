@@ -3,36 +3,22 @@
     <div class="header-top">
       <div class="header-titles">
         <h1>📖 Word Dictionary</h1>
-        <p class="subtitle">Customize your single letter-pair word associations for 3BLD memo</p>
-      </div>
-      <div class="mode-selector">
-        <button 
-          class="mode-tab" 
-          [class.active]="dictionary.isHindiMode()" 
-          (click)="dictionary.setMode('hindi')">
-          🇮🇳 Hindi Words (A–X)
-        </button>
-        <button 
-          class="mode-tab" 
-          [class.active]="!dictionary.isHindiMode()" 
-          (click)="dictionary.setMode('english')">
-          🇬🇧 English Wiki
-        </button>
+        <p class="subtitle">Your Roman Room letter-pair words & visual associations (A–Z)</p>
       </div>
     </div>
   </div>
 
   <div class="main-content">
-    
+
     <!-- Search Bar -->
     <div class="search-container">
-      <input 
-        type="text" 
+      <input
+        type="text"
         class="search-input"
-        [(ngModel)]="searchPair" 
-        (input)="onSearch()" 
+        [(ngModel)]="searchPair"
+        (input)="onSearch()"
         (keydown.enter)="focusCustomInput()"
-        placeholder="e.g. CD" 
+        placeholder="e.g. LK or ZQ"
         maxlength="2"
         autocomplete="off"
         spellcheck="false">
@@ -43,7 +29,7 @@
     </div>
 
     <div *ngIf="!searchError && !activePair && (!searchPair || searchPair.length !== 2)" class="search-hint">
-      Type a letter pair above (e.g. <code>CD</code>) or pick a letter below to view & edit words
+      Type a letter pair above (e.g. <code>LK</code> or <code>ZQ</code>) or pick a letter below to view & edit words
     </div>
 
     <!-- Editor Panel -->
@@ -51,50 +37,59 @@
       <div class="editor-header">
         <div class="pair-nav">
           <button class="nav-btn prev" (click)="prevPair()" title="Previous Pair (Left Arrow)">◀ Prev</button>
-          <h2>Editing Pair: <span class="highlight">{{ activePair }}</span> 
+          <h2>Editing Pair: <span class="highlight">{{ activePair }}</span>
             <span class="pair-counter" *ngIf="getPairIndexInfo().current">({{ getPairIndexInfo().current }} / {{ getPairIndexInfo().total }})</span>
           </h2>
           <button class="nav-btn next" (click)="nextPair()" title="Next Pair (Right Arrow)">Next ▶</button>
         </div>
         <button class="close-btn" (click)="closeEditor()" title="Close editor">✖</button>
       </div>
-      
-      <div class="editor-body">
-        <!-- Showcase for the single Priority Word (in Green) -->
-        <div class="priority-showcase">
-          <div class="priority-label">Priority Word to Imagine:</div>
-          <div class="priority-value-row">
-            <span class="priority-value">{{ dictionary.getWord(activePair) }}</span>
-            <span class="hindi-devanagari-badge" *ngIf="dictionary.isHindiMode() && dictionary.getHindiEntry(activePair) as h">
-              {{ h.devanagari }}
-            </span>
-          </div>
-          <div class="priority-meaning-row" *ngIf="dictionary.isHindiMode() && dictionary.getHindiEntry(activePair) as h">
-            <span class="meaning-label">Meaning:</span> 
-            <span class="meaning-value">{{ h.meaning }}</span>
-          </div>
-          <div class="priority-source">
-            <span *ngIf="dictionary.hasCustomWord(activePair)" class="badge custom-badge">✓ Custom Word Active</span>
-            <span *ngIf="!dictionary.hasCustomWord(activePair) && dictionary.isHindiMode()" class="badge hindi-badge">🇮🇳 Default Hindi Word</span>
-            <span *ngIf="!dictionary.hasCustomWord(activePair) && !dictionary.isHindiMode()" class="badge default-badge">🇬🇧 Default English Wiki Word</span>
-            <span class="nav-hint">Tip: Use ◀ / ▶ arrow keys or buttons to review pairs</span>
-          </div>
-        </div>
 
-        <!-- Wiki / Hindi Suggestions Section -->
-        <div class="suggestions-section">
-          <label>{{ dictionary.isHindiMode() ? 'Suggestions & Alternatives' : 'Wiki Suggestions' }} (Click any word to make it your priority):</label>
-          <div class="chips">
-            <div class="chip" 
-                 *ngFor="let sug of dictionary.getSuggestions(activePair)"
-                 [class.priority]="isPriorityWord(sug)"
-                 (click)="useSuggestion(sug)">
-              <span class="chip-check" *ngIf="isPriorityWord(sug)">✓</span>
-              {{ sug }}
+      <div class="editor-body">
+        <!-- Showcase for Priority Word + Roman Room Image -->
+        <div class="priority-showcase">
+          <div class="priority-info">
+            <div class="priority-label">Priority Word to Imagine:</div>
+            <div class="priority-value-row">
+              <span class="priority-value" [class.fallback-word]="!dictionary.hasCustomWord(activePair) && !dictionary.hasDefaultWord(activePair)">
+                {{ dictionary.getWord(activePair) }}
+              </span>
             </div>
-            <div class="no-suggestions" *ngIf="dictionary.getSuggestions(activePair).length === 0">
-              No suggestions available for this pair.
+            <div class="priority-source">
+              <span *ngIf="dictionary.hasCustomWord(activePair)" class="badge custom-badge">✓ Custom Word Active</span>
+              <span *ngIf="!dictionary.hasCustomWord(activePair) && dictionary.hasDefaultWord(activePair)" class="badge excel-badge">🖼️ Roman Room Word</span>
+              <span *ngIf="!dictionary.hasCustomWord(activePair) && !dictionary.hasDefaultWord(activePair)" class="badge fallback-badge">🔤 Pair Fallback (No Word)</span>
+              <span class="nav-hint">Tip: Use ◀ / ▶ arrow keys or buttons to review pairs</span>
             </div>
+          </div>
+
+          <div class="priority-image-panel">
+            <div class="image-frame" [class.empty]="!getPairImageUrl(activePair)">
+              <img
+                *ngIf="getPairImageUrl(activePair) as imgUrl"
+                [src]="imgUrl"
+                [alt]="dictionary.getWord(activePair)"
+                loading="lazy"
+                (error)="onImageError(activePair)" />
+              <div *ngIf="!getPairImageUrl(activePair)" class="image-placeholder">
+                <span class="placeholder-pair">{{ activePair }}</span>
+                <span class="placeholder-text">No image yet</span>
+              </div>
+            </div>
+            <div class="image-actions">
+              <input #imageUploadInput type="file" accept="image/*" hidden (change)="onImageFileSelected($event)" />
+              <button type="button" class="img-action-btn" (click)="imageUploadInput.click()">
+                {{ getPairImageUrl(activePair) ? 'Change Image' : 'Upload Image' }}
+              </button>
+              <button
+                type="button"
+                class="img-action-btn reset"
+                *ngIf="pairImage.hasCustomImage(activePair)"
+                (click)="resetCustomImage()">
+                Reset
+              </button>
+            </div>
+            <div class="image-error" *ngIf="imageUploadError">{{ imageUploadError }}</div>
           </div>
         </div>
 
@@ -112,35 +107,32 @@
 
     <!-- Letter Picker -->
     <div class="letter-picker">
-      <div class="letter-btn" 
-           *ngFor="let letter of letters" 
+      <div class="letter-btn"
+           *ngFor="let letter of letters"
            [class.active]="selectedLetter === letter"
            (click)="selectLetter(letter)">
         {{ letter }}
       </div>
     </div>
 
-    <!-- Pair Grid (Excludes impossible AA, BB, CC pairs) -->
+    <!-- Pair Grid (Excludes same-letter AA, BB, CC pairs) -->
     <div class="pair-grid-container" *ngIf="selectedLetter">
       <div class="grid-header">
         <h2>Valid pairs starting with {{ selectedLetter }} ({{ getValidSecondLetters(selectedLetter).length }} pairs)</h2>
-        <span class="grid-hint">Impossible same-letter pair {{ selectedLetter }}{{ selectedLetter }} is excluded</span>
+        <span class="grid-hint">Same-letter pair {{ selectedLetter }}{{ selectedLetter }} is excluded</span>
       </div>
       <div class="pair-grid">
-        <div class="pair-card" 
+        <div class="pair-card"
              *ngFor="let second of getValidSecondLetters(selectedLetter)"
              [class.active-card]="activePair === selectedLetter + second"
              [class.has-custom]="dictionary.hasCustomWord(selectedLetter + second)"
+             [class.is-fallback]="!dictionary.hasCustomWord(selectedLetter + second) && !dictionary.hasDefaultWord(selectedLetter + second)"
              (click)="selectPair(selectedLetter + second, true)">
           <div class="pair-letters">{{ selectedLetter }}{{ second }}</div>
           <div class="pair-word">{{ dictionary.getWord(selectedLetter + second) }}</div>
-          <div class="pair-devanagari" *ngIf="dictionary.isHindiMode() && dictionary.getHindiEntry(selectedLetter + second) as h">
-            {{ h.devanagari }}
-          </div>
         </div>
       </div>
     </div>
 
   </div>
 </div>
-

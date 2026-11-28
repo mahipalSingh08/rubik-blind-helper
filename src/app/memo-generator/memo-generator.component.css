@@ -207,13 +207,6 @@ footer {
   gap: 6px;
 }
 
-.word-devanagari {
-  font-size: 0.95rem;
-  color: #ff9e58;
-  font-weight: 600;
-  font-family: 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
-}
-
 .alg-section {
   width: 100%;
 }

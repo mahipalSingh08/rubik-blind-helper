@@ -2,6 +2,7 @@ import { Component, OnInit, HostListener } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { DictionaryService } from '../shared/dictionary.service';
+import { PairImageService } from '../shared/pair-image.service';
 
 @Component({
   selector: 'app-word-association',
@@ -11,14 +12,19 @@ import { DictionaryService } from '../shared/dictionary.service';
   styleUrls: ['./word-association.component.css']
 })
 export class WordAssociationComponent implements OnInit {
-  letters = 'ABCDEFGHIJKLMNOPQRSTUVWX'.split('');
+  letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
   selectedLetter: string | null = null;
   activePair: string | null = null;
   searchPair: string = '';
   searchError: string = '';
   customInput: string = '';
+  failedImages = new Set<string>();
+  imageUploadError: string = '';
 
-  constructor(public dictionary: DictionaryService) {}
+  constructor(
+    public dictionary: DictionaryService,
+    public pairImage: PairImageService
+  ) {}
 
   ngOnInit() {
     const saved = localStorage.getItem('word-dict-search-state');
@@ -41,7 +47,7 @@ export class WordAssociationComponent implements OnInit {
     return this.letters.filter(second => second !== first);
   }
 
-  // All 552 valid cube pairs
+  // All 650 valid off-diagonal letter pairs (A-Z)
   getAllValidPairs(): string[] {
     const pairs: string[] = [];
     for (const first of this.letters) {
@@ -55,8 +61,8 @@ export class WordAssociationComponent implements OnInit {
   }
 
   getPairIndexInfo(): { current: number; total: number } {
-    if (!this.activePair) return { current: 0, total: 552 };
     const all = this.getAllValidPairs();
+    if (!this.activePair) return { current: 0, total: all.length };
     const idx = all.indexOf(this.activePair);
     return { current: idx >= 0 ? idx + 1 : 0, total: all.length };
   }
@@ -105,12 +111,12 @@ export class WordAssociationComponent implements OnInit {
 
   onSearch() {
     this.searchError = '';
-    this.searchPair = this.searchPair.toUpperCase().replace(/[^A-X]/g, '');
+    this.searchPair = this.searchPair.toUpperCase().replace(/[^A-Z]/g, '');
     if (this.searchPair.length === 2) {
       const first = this.searchPair[0];
       const second = this.searchPair[1];
       if (first === second) {
-        this.searchError = `${this.searchPair} is an impossible cube pair (a sticker cannot pair with itself).`;
+        this.searchError = `${this.searchPair} is a same-letter pair and is not used.`;
         this.activePair = null;
         return;
       }
@@ -154,6 +160,7 @@ export class WordAssociationComponent implements OnInit {
     this.selectedLetter = pair[0];
     this.customInput = this.dictionary.getCustomWord(pair);
     this.searchError = '';
+    this.imageUploadError = '';
     this.saveState();
     if (shouldScroll) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -164,6 +171,7 @@ export class WordAssociationComponent implements OnInit {
     this.activePair = null;
     this.searchPair = '';
     this.searchError = '';
+    this.imageUploadError = '';
     this.saveState();
   }
 
@@ -172,7 +180,7 @@ export class WordAssociationComponent implements OnInit {
       this.dictionary.setCustomWord(this.activePair, this.customInput);
     }
   }
-  
+
   clearCustomWord() {
     if (this.activePair) {
       this.dictionary.setCustomWord(this.activePair, '');
@@ -180,15 +188,35 @@ export class WordAssociationComponent implements OnInit {
     }
   }
 
-  useSuggestion(word: string) {
-    if (!this.activePair) return;
-    this.customInput = word;
-    this.saveCustomWord();
+  getPairImageUrl(pair: string): string | null {
+    if (this.failedImages.has(pair)) return null;
+    return this.pairImage.getImageUrl(pair);
   }
 
-  isPriorityWord(word: string): boolean {
-    if (!this.activePair) return false;
-    const currentPriority = this.dictionary.getWord(this.activePair);
-    return currentPriority.trim().toLowerCase() === word.trim().toLowerCase();
+  onImageError(pair: string) {
+    this.failedImages.add(pair);
+  }
+
+  async onImageFileSelected(event: Event) {
+    const input = event.target as HTMLInputElement;
+    const file = input.files?.[0];
+    if (!file || !this.activePair) return;
+
+    this.imageUploadError = '';
+    try {
+      this.failedImages.delete(this.activePair);
+      await this.pairImage.saveCustomImage(this.activePair, file);
+    } catch {
+      this.imageUploadError = 'Could not load that image file.';
+    } finally {
+      input.value = '';
+    }
+  }
+
+  async resetCustomImage() {
+    if (!this.activePair) return;
+    this.failedImages.delete(this.activePair);
+    this.imageUploadError = '';
+    await this.pairImage.removeCustomImage(this.activePair);
   }
 }
