@@ -63,16 +63,28 @@
 
           <div class="priority-image-panel">
             <div class="image-frame" [class.empty]="!getPairImageUrl(activePair)">
-              <img
-                *ngIf="getPairImageUrl(activePair) as imgUrl"
-                [src]="imgUrl"
-                [alt]="dictionary.getWord(activePair)"
-                loading="lazy"
-                (error)="onImageError(activePair)" />
-              <div *ngIf="!getPairImageUrl(activePair)" class="image-placeholder">
-                <span class="placeholder-pair">{{ activePair }}</span>
-                <span class="placeholder-text">No image yet</span>
-              </div>
+              @if (getPairImageUrl(activePair); as imgUrl) {
+                @for (pair of [activePair]; track pair) {
+                  <img
+                    [src]="imgUrl"
+                    [alt]="dictionary.getWord(pair)"
+                    [class.is-loading]="imageLoading"
+                    decoding="sync"
+                    fetchpriority="high"
+                    (load)="onImageLoad(pair)"
+                    (error)="onImageError(pair)" />
+                }
+                @if (imageLoading) {
+                  <div class="image-loading-overlay" aria-label="Loading image">
+                    <span class="image-spinner"></span>
+                  </div>
+                }
+              } @else {
+                <div class="image-placeholder">
+                  <span class="placeholder-pair">{{ activePair }}</span>
+                  <span class="placeholder-text">No image yet</span>
+                </div>
+              }
             </div>
           </div>
         </div>
