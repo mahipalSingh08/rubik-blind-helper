@@ -116,6 +116,12 @@ export class CubeEngine {
     }
   }
 
+  private static readonly MOVE_AXIS: Record<string, string> = {
+    U: 'Y', D: 'Y',
+    F: 'Z', B: 'Z',
+    R: 'X', L: 'X', M: 'X',
+  };
+
   static generateScramble(moveSet: string = 'standard', scrambleLength: number = 20): string {
     let moves = ['U', 'D', 'F', 'B', 'L', 'R'];
 
@@ -124,17 +130,28 @@ export class CubeEngine {
     else if (moveSet === 'ruf') moves = ['R', 'U', 'F'];
 
     const suffixes = ['', "'", '2'];
-    const scramble = [];
+    const scramble: string[] = [];
     let lastMove = '';
+    let secondLastMove = '';
 
     let mNetRotation = 0; // track M slice net rotation
     let uNetRotation = 0; // track U face net rotation
 
     for (let i = 0; i < scrambleLength; i++) {
-      let nextMove = moves[Math.floor(Math.random() * moves.length)];
-      while (nextMove === lastMove) {
-        nextMove = moves[Math.floor(Math.random() * moves.length)];
-      }
+      const sameAxisPair =
+        secondLastMove !== '' &&
+        CubeEngine.MOVE_AXIS[lastMove] === CubeEngine.MOVE_AXIS[secondLastMove];
+
+      const validMoves = moves.filter(candidate => {
+        if (candidate === lastMove) return false;
+        if (sameAxisPair && CubeEngine.MOVE_AXIS[candidate] === CubeEngine.MOVE_AXIS[lastMove]) {
+          return false;
+        }
+        return true;
+      });
+
+      const nextMove = validMoves[Math.floor(Math.random() * validMoves.length)];
+      secondLastMove = lastMove;
       lastMove = nextMove;
       const suffix = suffixes[Math.floor(Math.random() * suffixes.length)];
       scramble.push(nextMove + suffix);
