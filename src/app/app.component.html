@@ -1,12 +1,31 @@
-<nav class="top-nav">
+<nav class="top-nav" aria-label="Main navigation">
   <div class="nav-brand-container">
-    <div class="nav-brand">BLD Tools</div>
+    <a class="nav-brand" routerLink="/" (click)="closeMobileMenu()">
+      <span class="brand-icon" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <rect x="2" y="2" width="7" height="7" rx="1.8" fill="#ff8a3d" />
+          <rect x="11" y="2" width="7" height="7" rx="1.8" fill="#4dd0e1" />
+          <rect x="2" y="11" width="7" height="7" rx="1.8" fill="#4dd0e1" opacity="0.55" />
+          <rect x="11" y="11" width="7" height="7" rx="1.8" fill="#ff8a3d" opacity="0.75" />
+        </svg>
+      </span>
+      <span class="brand-text">BLD Tools</span>
+    </a>
   </div>
-  <button class="mobile-menu-btn" (click)="toggleMobileMenu()" aria-label="Toggle navigation menu">
+
+  <span class="nav-divider" aria-hidden="true"></span>
+
+  <button
+    class="mobile-menu-btn"
+    type="button"
+    (click)="toggleMobileMenu()"
+    [attr.aria-expanded]="isMobileMenuOpen"
+    aria-label="Toggle navigation menu">
     <span class="hamburger-line" [class.open]="isMobileMenuOpen"></span>
     <span class="hamburger-line" [class.open]="isMobileMenuOpen"></span>
     <span class="hamburger-line" [class.open]="isMobileMenuOpen"></span>
   </button>
+
   <div class="nav-links" [class.mobile-open]="isMobileMenuOpen">
     <a routerLink="/word-association" routerLinkActive="active" (click)="closeMobileMenu()">Word Dictionary</a>
     <a routerLink="/cube-visualizer" routerLinkActive="active" (click)="closeMobileMenu()">2D/3D Cube</a>
