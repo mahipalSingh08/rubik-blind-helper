@@ -46,4 +46,30 @@ describe('WordAssociationComponent', () => {
     expect(component.activePair).toBeNull();
     expect(component.searchError).toContain('ZZ');
   });
+
+  it('should preload neighboring pairs on selection and mark preloaded images ready immediately', () => {
+    const preloadSpy = spyOn(component.pairImage, 'preloadPairs').and.callThrough();
+
+    component.pairImage.markLoaded('SO');
+    component.selectPair('SN');
+
+    expect(preloadSpy).toHaveBeenCalled();
+    const firstBatch = preloadSpy.calls.mostRecent().args[0] as string[];
+    expect(firstBatch).toContain('SO');
+    expect(firstBatch).toContain('SM');
+
+    component.nextPair();
+    expect(component.activePair).toBe('SO');
+    expect(component.imageLoading).toBeFalse();
+  });
+
+  it('should track imageLoading until onImageLoad or onImageError completes for uncached pairs', () => {
+    component.selectPair('QA');
+    if (!component.pairImage.isLoaded('QA')) {
+      expect(component.imageLoading).toBeTrue();
+    }
+    component.onImageLoad('QA');
+    expect(component.imageLoading).toBeFalse();
+    expect(component.pairImage.isLoaded('QA')).toBeTrue();
+  });
 });
